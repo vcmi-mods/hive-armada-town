@@ -1,7 +1,10 @@
 // Only the picture, shot and sound of the town's wall towers (config/faction/siege.json). Damage comes from the town, not from here.
 {
 	"wallCannon" : {
-		"name" : { "singular" : "Plasma Cannon", "plural" : "Plasma Cannons" },
+		"name" : {
+			"singular" : "Plasma Cannon",
+			"plural" : "Plasma Cannons"
+		},
 		"description" : "The cannon on the towers of a Hive Armada town. It cannot be recruited.",
 		"faction" : "hive-armada",
 		"special" : true,
@@ -9,30 +12,83 @@
 		"level" : 5,
 		"attack" : 10,
 		"defense" : 10,
-		"damage" : { "min" : 2, "max" : 3 },
+		"damage" : {
+			"min" : 2,
+			"max" : 3
+		},
 		"hitPoints" : 250,
 		"speed" : 0,
 		"growth" : 0,
-		"cost" : { "gold" : 2500 },
+		"cost" : {
+			"gold" : 2500
+		},
 		"aiValue" : 600,
 		"fightValue" : 650,
-		"advMapAmount" : { "min" : 0, "max" : 0 },
+		"advMapAmount" : {
+			"min" : 0,
+			"max" : 0
+		},
 		"doubleWide" : true,
 		"shots" : 24,
-		"abilities" : { "siegeWeapon" : { "type" : "SIEGE_WEAPON" }, "shooter" : { "type" : "SHOOTER" }, "cpuControlled" : { "type" : "CPU_CONTROLLED" } },
+		"abilities" : {
+			"siegeWeapon" : {
+				"type" : "SIEGE_WEAPON"
+			},
+			"shooter" : {
+				"type" : "SHOOTER"
+			},
+			"cpuControlled" : {
+				"type" : "CPU_CONTROLLED"
+			}
+		},
 		"graphics" : {
 			"animation" : "hiveArmada/wallCannon/battle",
 			"iconLarge" : "hiveArmada/wallCannon/icon_large.png",
 			"iconSmall" : "hiveArmada/wallCannon/icon_small.png",
 			"timeBetweenFidgets" : 1.0,
-			"animationTime" : { "walk" : 1.0, "idle" : 10.0, "attack" : 1.0 },
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
+			},
 			"missile" : {
 				"projectile" : "hiveArmada/projectiles/plasma_cannon",
-				"frameAngles" : [ 90.0, 80.0, 70.0, 60.0, 50.0, 40.0, 30.0, 20.0, 10.0, 0.0, -10.0, -20.0, -30.0, -40.0, -50.0, -60.0, -70.0, -80.0, -90.0 ],
-				"offset" : { "upperX" : 96, "upperY" : -117, "middleX" : 107, "middleY" : -86, "lowerX" : 101, "lowerY" : -55 },
+				"frameAngles" : [
+					90.0,
+					80.0,
+					70.0,
+					60.0,
+					50.0,
+					40.0,
+					30.0,
+					20.0,
+					10.0,
+					0.0,
+					-10.0,
+					-20.0,
+					-30.0,
+					-40.0,
+					-50.0,
+					-60.0,
+					-70.0,
+					-80.0,
+					-90.0
+				],
+				"offset" : {
+					"upperX" : 96,
+					"upperY" : -117,
+					"middleX" : 107,
+					"middleY" : -86,
+					"lowerX" : 101,
+					"lowerY" : -55
+				},
 				"attackClimaxFrame" : 5
 			}
 		},
-		"sound" : { "killed" : "hiveArmada/plasmaTurret/killed.wav", "shoot" : "hiveArmada/plasmaTurret/shoot.wav", "wince" : "hiveArmada/plasmaTurret/wince.wav" }
+		"sound" : {
+			"killed" : "hiveArmada/plasmaTurret/killed.wav",
+			"shoot" : "hiveArmada/plasmaTurret/shoot.wav",
+			"wince" : "hiveArmada/plasmaTurret/wince.wav"
+		}
 	}
 }

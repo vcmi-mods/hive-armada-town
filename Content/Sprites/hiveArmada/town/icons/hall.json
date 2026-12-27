@@ -1,40 +1,148 @@
 {
 	"images" : [
-		{ "frame" : 0, "file" : "hiveArmada/town/icons/hall/00.png" },
-		{ "frame" : 1, "file" : "hiveArmada/town/icons/hall/01.png" },
-		{ "frame" : 2, "file" : "hiveArmada/town/icons/hall/02.png" },
-		{ "frame" : 3, "file" : "hiveArmada/town/icons/hall/03.png" },
-		{ "frame" : 4, "file" : "hiveArmada/town/icons/hall/04.png" },
-		{ "frame" : 5, "file" : "hiveArmada/town/icons/hall/05.png" },
-		{ "frame" : 7, "file" : "hiveArmada/town/icons/hall/07.png" },
-		{ "frame" : 8, "file" : "hiveArmada/town/icons/hall/08.png" },
-		{ "frame" : 9, "file" : "hiveArmada/town/icons/hall/09.png" },
-		{ "frame" : 10, "file" : "hiveArmada/town/icons/hall/10.png" },
-		{ "frame" : 11, "file" : "hiveArmada/town/icons/hall/11.png" },
-		{ "frame" : 12, "file" : "hiveArmada/town/icons/hall/12.png" },
-		{ "frame" : 13, "file" : "hiveArmada/town/icons/hall/13.png" },
-		{ "frame" : 14, "file" : "hiveArmada/town/icons/hall/14.png" },
-		{ "frame" : 15, "file" : "hiveArmada/town/icons/hall/15.png" },
-		{ "frame" : 16, "file" : "hiveArmada/town/icons/hall/16.png" },
-		{ "frame" : 17, "file" : "hiveArmada/town/icons/hall/17.png" },
-		{ "frame" : 18, "file" : "hiveArmada/town/icons/hall/18.png" },
-		{ "frame" : 19, "file" : "hiveArmada/town/icons/hall/19.png" },
-		{ "frame" : 22, "file" : "hiveArmada/town/icons/hall/22.png" },
-		{ "frame" : 23, "file" : "hiveArmada/town/icons/hall/23.png" },
-		{ "frame" : 26, "file" : "hiveArmada/town/icons/hall/26.png" },
-		{ "frame" : 30, "file" : "hiveArmada/town/icons/hall/30.png" },
-		{ "frame" : 31, "file" : "hiveArmada/town/icons/hall/31.png" },
-		{ "frame" : 32, "file" : "hiveArmada/town/icons/hall/32.png" },
-		{ "frame" : 33, "file" : "hiveArmada/town/icons/hall/33.png" },
-		{ "frame" : 34, "file" : "hiveArmada/town/icons/hall/34.png" },
-		{ "frame" : 35, "file" : "hiveArmada/town/icons/hall/35.png" },
-		{ "frame" : 36, "file" : "hiveArmada/town/icons/hall/36.png" },
-		{ "frame" : 37, "file" : "hiveArmada/town/icons/hall/37.png" },
-		{ "frame" : 38, "file" : "hiveArmada/town/icons/hall/38.png" },
-		{ "frame" : 39, "file" : "hiveArmada/town/icons/hall/39.png" },
-		{ "frame" : 40, "file" : "hiveArmada/town/icons/hall/40.png" },
-		{ "frame" : 41, "file" : "hiveArmada/town/icons/hall/41.png" },
-		{ "frame" : 42, "file" : "hiveArmada/town/icons/hall/42.png" },
-		{ "frame" : 43, "file" : "hiveArmada/town/icons/hall/43.png" }
+		{
+			"frame" : 0,
+			"file" : "hiveArmada/town/icons/hall/00.png"
+		},
+		{
+			"frame" : 1,
+			"file" : "hiveArmada/town/icons/hall/01.png"
+		},
+		{
+			"frame" : 2,
+			"file" : "hiveArmada/town/icons/hall/02.png"
+		},
+		{
+			"frame" : 3,
+			"file" : "hiveArmada/town/icons/hall/03.png"
+		},
+		{
+			"frame" : 4,
+			"file" : "hiveArmada/town/icons/hall/04.png"
+		},
+		{
+			"frame" : 5,
+			"file" : "hiveArmada/town/icons/hall/05.png"
+		},
+		{
+			"frame" : 7,
+			"file" : "hiveArmada/town/icons/hall/07.png"
+		},
+		{
+			"frame" : 8,
+			"file" : "hiveArmada/town/icons/hall/08.png"
+		},
+		{
+			"frame" : 9,
+			"file" : "hiveArmada/town/icons/hall/09.png"
+		},
+		{
+			"frame" : 10,
+			"file" : "hiveArmada/town/icons/hall/10.png"
+		},
+		{
+			"frame" : 11,
+			"file" : "hiveArmada/town/icons/hall/11.png"
+		},
+		{
+			"frame" : 12,
+			"file" : "hiveArmada/town/icons/hall/12.png"
+		},
+		{
+			"frame" : 13,
+			"file" : "hiveArmada/town/icons/hall/13.png"
+		},
+		{
+			"frame" : 14,
+			"file" : "hiveArmada/town/icons/hall/14.png"
+		},
+		{
+			"frame" : 15,
+			"file" : "hiveArmada/town/icons/hall/15.png"
+		},
+		{
+			"frame" : 16,
+			"file" : "hiveArmada/town/icons/hall/16.png"
+		},
+		{
+			"frame" : 17,
+			"file" : "hiveArmada/town/icons/hall/17.png"
+		},
+		{
+			"frame" : 18,
+			"file" : "hiveArmada/town/icons/hall/18.png"
+		},
+		{
+			"frame" : 19,
+			"file" : "hiveArmada/town/icons/hall/19.png"
+		},
+		{
+			"frame" : 22,
+			"file" : "hiveArmada/town/icons/hall/22.png"
+		},
+		{
+			"frame" : 23,
+			"file" : "hiveArmada/town/icons/hall/23.png"
+		},
+		{
+			"frame" : 26,
+			"file" : "hiveArmada/town/icons/hall/26.png"
+		},
+		{
+			"frame" : 30,
+			"file" : "hiveArmada/town/icons/hall/30.png"
+		},
+		{
+			"frame" : 31,
+			"file" : "hiveArmada/town/icons/hall/31.png"
+		},
+		{
+			"frame" : 32,
+			"file" : "hiveArmada/town/icons/hall/32.png"
+		},
+		{
+			"frame" : 33,
+			"file" : "hiveArmada/town/icons/hall/33.png"
+		},
+		{
+			"frame" : 34,
+			"file" : "hiveArmada/town/icons/hall/34.png"
+		},
+		{
+			"frame" : 35,
+			"file" : "hiveArmada/town/icons/hall/35.png"
+		},
+		{
+			"frame" : 36,
+			"file" : "hiveArmada/town/icons/hall/36.png"
+		},
+		{
+			"frame" : 37,
+			"file" : "hiveArmada/town/icons/hall/37.png"
+		},
+		{
+			"frame" : 38,
+			"file" : "hiveArmada/town/icons/hall/38.png"
+		},
+		{
+			"frame" : 39,
+			"file" : "hiveArmada/town/icons/hall/39.png"
+		},
+		{
+			"frame" : 40,
+			"file" : "hiveArmada/town/icons/hall/40.png"
+		},
+		{
+			"frame" : 41,
+			"file" : "hiveArmada/town/icons/hall/41.png"
+		},
+		{
+			"frame" : 42,
+			"file" : "hiveArmada/town/icons/hall/42.png"
+		},
+		{
+			"frame" : 43,
+			"file" : "hiveArmada/town/icons/hall/43.png"
+		}
 	]
 }

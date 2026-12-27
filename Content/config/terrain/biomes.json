@@ -1,96 +1,96 @@
 {
- "crashMountain": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "mountain"
-  },
-  "templates": [
-   "crash_cliff1",
-   "crash_cliff2",
-   "crash_cliff3",
-   "crash_cliff4",
-   "crash_cliff5"
-  ]
- },
- "crashTree": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "tree"
-  },
-  "templates": [
-   "crash_deadTree",
-   "crash_deadTree2"
-  ]
- },
- "crashLake": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "lake"
-  },
-  "templates": [
-   "crash_gooLake",
-   "crash_gooPool"
-  ]
- },
- "crashCrater": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "crater"
-  },
-  "templates": [
-   "crash_fissure"
-  ]
- },
- "crashRock": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "rock"
-  },
-  "templates": [
-   "crash_rocks1",
-   "crash_rocks2",
-   "crash_rocks3",
-   "crash_spire"
-  ]
- },
- "crashPlant": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "plant"
-  },
-  "templates": [
-   "crash_bush1",
-   "crash_bush2"
-  ]
- },
- "crashStructure": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "structure"
-  },
-  "templates": [
-   "crash_hullPart",
-   "crash_engine",
-   "crash_scrap"
-  ]
- },
- "crashAnimal": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "animal"
-  },
-  "templates": [
-   "crash_ribs",
-   "crash_skull"
-  ]
- },
- "crashOther": {
-  "biome": {
-   "terrain": "crashCanyon",
-   "objectType": "other"
-  },
-  "templates": [
-   "crash_eggs"
-  ]
- }
+	"crashMountain" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "mountain"
+		},
+		"templates" : [
+			"crash_cliff1",
+			"crash_cliff2",
+			"crash_cliff3",
+			"crash_cliff4",
+			"crash_cliff5"
+		]
+	},
+	"crashTree" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "tree"
+		},
+		"templates" : [
+			"crash_deadTree",
+			"crash_deadTree2"
+		]
+	},
+	"crashLake" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "lake"
+		},
+		"templates" : [
+			"crash_gooLake",
+			"crash_gooPool"
+		]
+	},
+	"crashCrater" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "crater"
+		},
+		"templates" : [
+			"crash_fissure"
+		]
+	},
+	"crashRock" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "rock"
+		},
+		"templates" : [
+			"crash_rocks1",
+			"crash_rocks2",
+			"crash_rocks3",
+			"crash_spire"
+		]
+	},
+	"crashPlant" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "plant"
+		},
+		"templates" : [
+			"crash_bush1",
+			"crash_bush2"
+		]
+	},
+	"crashStructure" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "structure"
+		},
+		"templates" : [
+			"crash_hullPart",
+			"crash_engine",
+			"crash_scrap"
+		]
+	},
+	"crashAnimal" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "animal"
+		},
+		"templates" : [
+			"crash_ribs",
+			"crash_skull"
+		]
+	},
+	"crashOther" : {
+		"biome" : {
+			"terrain" : "crashCanyon",
+			"objectType" : "other"
+		},
+		"templates" : [
+			"crash_eggs"
+		]
+	}
 }

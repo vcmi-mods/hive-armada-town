@@ -9,7 +9,9 @@
 		"defaultGainChance" : 0,
 		"gainChance" : {},
 		"animation" : {},
-		"sounds" : { "cast" : "hiveArmada/hiveQueen/spawn.ogg" },
+		"sounds" : {
+			"cast" : "hiveArmada/hiveQueen/spawn.ogg"
+		},
 		"graphics" : {
 			"iconEffect" : "hiveArmada/spells/spawn_larvae.png"
 		},
@@ -48,7 +50,9 @@
 		"defaultGainChance" : 0,
 		"gainChance" : {},
 		"animation" : {},
-		"sounds" : { "cast" : "hiveArmada/hiveEmpress/spawn.ogg" },
+		"sounds" : {
+			"cast" : "hiveArmada/hiveEmpress/spawn.ogg"
+		},
 		"graphics" : {
 			"iconEffect" : "hiveArmada/spells/spawn_burrowers.png"
 		},
@@ -257,7 +261,9 @@
 		"gainChance" : {},
 		"canCastWithoutSkip" : true,
 		"animation" : {},
-		"sounds" : { "cast" : "hiveArmada/voidBlade/arm.ogg" },
+		"sounds" : {
+			"cast" : "hiveArmada/voidBlade/arm.ogg"
+		},
 		"graphics" : {
 			"iconEffect" : "hiveArmada/spells/rockets.png"
 		},
@@ -310,7 +316,9 @@
 		"gainChance" : {},
 		"canCastWithoutSkip" : true,
 		"animation" : {},
-		"sounds" : { "cast" : "hiveArmada/burrower/burrow.ogg" },
+		"sounds" : {
+			"cast" : "hiveArmada/burrower/burrow.ogg"
+		},
 		"graphics" : {
 			"iconEffect" : "hiveArmada/spells/burrow.png"
 		},
@@ -368,7 +376,9 @@
 				}
 			]
 		},
-		"sounds" : { "cast" : "hiveArmada/cloakedHunter/cloak.ogg" },
+		"sounds" : {
+			"cast" : "hiveArmada/cloakedHunter/cloak.ogg"
+		},
 		"graphics" : {
 			"iconEffect" : "hiveArmada/spells/hunters_cloak.png"
 		},

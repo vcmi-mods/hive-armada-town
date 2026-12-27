@@ -1,6 +1,8 @@
 {
 	"plasmaTurret" : {
-		"type" : [ "HERO" ],
+		"type" : [
+			"HERO"
+		],
 		"class" : "SPECIAL",
 		"slot" : "MACH1",
 		"value" : 2500,
@@ -10,10 +12,16 @@
 			"description" : "{Plasma Turret}\n\nFires plasma at the enemy in battle. Takes the place of a Ballista.",
 			"event" : "You find a working Plasma Turret in the wreckage."
 		},
-		"graphics" : { "image" : "hiveArmada/plasmaTurret/artifact.png", "scenarioBonus" : "TWCRPORT.DEF:0:148", "map" : "hiveArmada/plasmaTurret/artifact_map" }
+		"graphics" : {
+			"image" : "hiveArmada/plasmaTurret/artifact.png",
+			"scenarioBonus" : "TWCRPORT.DEF:0:148",
+			"map" : "hiveArmada/plasmaTurret/artifact_map"
+		}
 	},
 	"huntersTrophy" : {
-		"type" : [ "HERO" ],
+		"type" : [
+			"HERO"
+		],
 		"class" : "SPECIAL",
 		"slot" : "MISC",
 		"value" : 1000,
@@ -22,7 +30,23 @@
 			"description" : "{Hunter's Trophy Belt}\n\nGains a new skull each time its wearer wins a battle: +1 attack per victory.",
 			"event" : "You find a belt made for hanging trophies."
 		},
-		"graphics" : { "image" : "hiveArmada/trophyBelt/artifact.png", "scenarioBonus" : "TWCRPORT.DEF:0:80", "map" : "hiveArmada/trophyBelt/artifact_map" },
-		"growing" : { "bonusesPerLevel" : [ { "level" : 1, "bonus" : { "type" : "PRIMARY_SKILL", "subtype" : "primarySkill.attack", "val" : 1, "valueType" : "BASE_NUMBER" } } ] }
+		"graphics" : {
+			"image" : "hiveArmada/trophyBelt/artifact.png",
+			"scenarioBonus" : "TWCRPORT.DEF:0:80",
+			"map" : "hiveArmada/trophyBelt/artifact_map"
+		},
+		"growing" : {
+			"bonusesPerLevel" : [
+				{
+					"level" : 1,
+					"bonus" : {
+						"type" : "PRIMARY_SKILL",
+						"subtype" : "primarySkill.attack",
+						"val" : 1,
+						"valueType" : "BASE_NUMBER"
+					}
+				}
+			]
+		}
 	}
 }

@@ -1,299 +1,299 @@
 {
- "core:mountain": {
-  "types": {
-   "crashMountain": {
-    "name": "Canyon Cliffs",
-    "templates": {
-     "crash_cliff1": {
-      "animation": "hiveArmada/terrain/objects/cliff1",
-      "mask": [
-       "00VV0",
-       "0VBB0",
-       "VBBBB",
-       "BBBBB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_cliff2": {
-      "animation": "hiveArmada/terrain/objects/cliff2",
-      "mask": [
-       "0VV0",
-       "VBBV",
-       "VBBB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_cliff3": {
-      "animation": "hiveArmada/terrain/objects/cliff3",
-      "mask": [
-       "VBV",
-       "BBB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_cliff4": {
-      "animation": "hiveArmada/terrain/objects/cliff4",
-      "mask": [
-       "0VV",
-       "VBB",
-       "VBB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_cliff5": {
-      "animation": "hiveArmada/terrain/objects/cliff5",
-      "mask": [
-       "0VV0VV",
-       "VBBBBB",
-       "VBBBBB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:deadVegetation": {
-  "types": {
-   "crashDeadVegetation": {
-    "name": "Dead Trees",
-    "templates": {
-     "crash_deadTree": {
-      "animation": "hiveArmada/terrain/objects/deadTree",
-      "mask": [
-       "VV",
-       "VB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_deadTree2": {
-      "animation": "hiveArmada/terrain/objects/deadTree2",
-      "mask": [
-       "0V",
-       "VB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:lake": {
-  "types": {
-   "crashLake": {
-    "name": "Goo Pool",
-    "templates": {
-     "crash_gooLake": {
-      "animation": "hiveArmada/terrain/objects/gooLake",
-      "mask": [
-       "BBB",
-       "BBB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_gooPool": {
-      "animation": "hiveArmada/terrain/objects/gooPool",
-      "mask": [
-       "BB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:canyon": {
-  "types": {
-   "crashCanyon": {
-    "name": "Fissure",
-    "templates": {
-     "crash_fissure": {
-      "animation": "hiveArmada/terrain/objects/fissure",
-      "mask": [
-       "0VB",
-       "BBV"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:rock": {
-  "types": {
-   "crashRock": {
-    "name": "Canyon Rocks",
-    "templates": {
-     "crash_rocks1": {
-      "animation": "hiveArmada/terrain/objects/rocks1",
-      "mask": [
-       "VV",
-       "BB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_rocks2": {
-      "animation": "hiveArmada/terrain/objects/rocks2",
-      "mask": [
-       "BB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_rocks3": {
-      "animation": "hiveArmada/terrain/objects/rocks3",
-      "mask": [
-       "VB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_spire": {
-      "animation": "hiveArmada/terrain/objects/spire",
-      "mask": [
-       "V",
-       "B"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:shrub": {
-  "types": {
-   "crashShrub": {
-    "name": "Dry Bushes",
-    "templates": {
-     "crash_bush1": {
-      "animation": "hiveArmada/terrain/objects/bush1",
-      "mask": [
-       "B"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_bush2": {
-      "animation": "hiveArmada/terrain/objects/bush2",
-      "mask": [
-       "B"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:mound": {
-  "types": {
-   "crashMound": {
-    "name": "Wreckage",
-    "templates": {
-     "crash_hullPart": {
-      "animation": "hiveArmada/terrain/objects/hullPart",
-      "mask": [
-       "VVV",
-       "BBB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_engine": {
-      "animation": "hiveArmada/terrain/objects/engine",
-      "mask": [
-       "VV",
-       "BB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_scrap": {
-      "animation": "hiveArmada/terrain/objects/scrap",
-      "mask": [
-       "BB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:skull": {
-  "types": {
-   "crashSkull": {
-    "name": "Beast Bones",
-    "templates": {
-     "crash_ribs": {
-      "animation": "hiveArmada/terrain/objects/ribs",
-      "mask": [
-       "BB"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     },
-     "crash_skull": {
-      "animation": "hiveArmada/terrain/objects/skull",
-      "mask": [
-       "B"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- },
- "core:hole": {
-  "types": {
-   "crashHole": {
-    "name": "Hive Eggs",
-    "templates": {
-     "crash_eggs": {
-      "animation": "hiveArmada/terrain/objects/eggs",
-      "mask": [
-       "B"
-      ],
-      "allowedTerrains": [
-       "crashCanyon"
-      ]
-     }
-    }
-   }
-  }
- }
+	"core:mountain" : {
+		"types" : {
+			"crashMountain" : {
+				"name" : "Canyon Cliffs",
+				"templates" : {
+					"crash_cliff1" : {
+						"animation" : "hiveArmada/terrain/objects/cliff1",
+						"mask" : [
+							"00VV0",
+							"0VBB0",
+							"VBBBB",
+							"BBBBB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_cliff2" : {
+						"animation" : "hiveArmada/terrain/objects/cliff2",
+						"mask" : [
+							"0VV0",
+							"VBBV",
+							"VBBB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_cliff3" : {
+						"animation" : "hiveArmada/terrain/objects/cliff3",
+						"mask" : [
+							"VBV",
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_cliff4" : {
+						"animation" : "hiveArmada/terrain/objects/cliff4",
+						"mask" : [
+							"0VV",
+							"VBB",
+							"VBB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_cliff5" : {
+						"animation" : "hiveArmada/terrain/objects/cliff5",
+						"mask" : [
+							"0VV0VV",
+							"VBBBBB",
+							"VBBBBB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:deadVegetation" : {
+		"types" : {
+			"crashDeadVegetation" : {
+				"name" : "Dead Trees",
+				"templates" : {
+					"crash_deadTree" : {
+						"animation" : "hiveArmada/terrain/objects/deadTree",
+						"mask" : [
+							"VV",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_deadTree2" : {
+						"animation" : "hiveArmada/terrain/objects/deadTree2",
+						"mask" : [
+							"0V",
+							"VB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:lake" : {
+		"types" : {
+			"crashLake" : {
+				"name" : "Goo Pool",
+				"templates" : {
+					"crash_gooLake" : {
+						"animation" : "hiveArmada/terrain/objects/gooLake",
+						"mask" : [
+							"BBB",
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_gooPool" : {
+						"animation" : "hiveArmada/terrain/objects/gooPool",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:canyon" : {
+		"types" : {
+			"crashCanyon" : {
+				"name" : "Fissure",
+				"templates" : {
+					"crash_fissure" : {
+						"animation" : "hiveArmada/terrain/objects/fissure",
+						"mask" : [
+							"0VB",
+							"BBV"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:rock" : {
+		"types" : {
+			"crashRock" : {
+				"name" : "Canyon Rocks",
+				"templates" : {
+					"crash_rocks1" : {
+						"animation" : "hiveArmada/terrain/objects/rocks1",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_rocks2" : {
+						"animation" : "hiveArmada/terrain/objects/rocks2",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_rocks3" : {
+						"animation" : "hiveArmada/terrain/objects/rocks3",
+						"mask" : [
+							"VB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_spire" : {
+						"animation" : "hiveArmada/terrain/objects/spire",
+						"mask" : [
+							"V",
+							"B"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:shrub" : {
+		"types" : {
+			"crashShrub" : {
+				"name" : "Dry Bushes",
+				"templates" : {
+					"crash_bush1" : {
+						"animation" : "hiveArmada/terrain/objects/bush1",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_bush2" : {
+						"animation" : "hiveArmada/terrain/objects/bush2",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:mound" : {
+		"types" : {
+			"crashMound" : {
+				"name" : "Wreckage",
+				"templates" : {
+					"crash_hullPart" : {
+						"animation" : "hiveArmada/terrain/objects/hullPart",
+						"mask" : [
+							"VVV",
+							"BBB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_engine" : {
+						"animation" : "hiveArmada/terrain/objects/engine",
+						"mask" : [
+							"VV",
+							"BB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_scrap" : {
+						"animation" : "hiveArmada/terrain/objects/scrap",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:skull" : {
+		"types" : {
+			"crashSkull" : {
+				"name" : "Beast Bones",
+				"templates" : {
+					"crash_ribs" : {
+						"animation" : "hiveArmada/terrain/objects/ribs",
+						"mask" : [
+							"BB"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					},
+					"crash_skull" : {
+						"animation" : "hiveArmada/terrain/objects/skull",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:hole" : {
+		"types" : {
+			"crashHole" : {
+				"name" : "Hive Eggs",
+				"templates" : {
+					"crash_eggs" : {
+						"animation" : "hiveArmada/terrain/objects/eggs",
+						"mask" : [
+							"B"
+						],
+						"allowedTerrains" : [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	}
 }

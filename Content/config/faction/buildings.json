@@ -2,97 +2,242 @@
 	"hive-armada" : {
 		"town" : {
 			"buildings" : {
-				"villageHall" : { "name" : "Crash Site Camp", "description" : "The survivors' camp. Earns your kingdom 500 gold per day." },
-				"townHall" : { "name" : "Command Post", "description" : "A bunker of rock and hull plates. Earns your kingdom 1000 gold per day.", "cost" : { "gold" : 2500 } },
-				"cityHall" : { "name" : "Bridge Deck", "description" : "The ship's bridge, working again. Earns your kingdom 2000 gold per day.", "cost" : { "gold" : 5000 } },
-				"capitol" : { "name" : "Armada Throne", "description" : "Hive and ship rule as one. Earns your kingdom 4000 gold per day.", "cost" : { "gold" : 10000 } },
-				"fort" : { "name" : "Hull Breach", "description" : "A gun tower on the fallen hull, and walls of welded plates. Protects the town.", "cost" : { "wood" : 20, "ore" : 20, "gold" : 5000 } },
-				"citadel" : { "name" : "Armoured Hull", "description" : "Adds a keep and a moat, and increases base creature growth by 50%.", "cost" : { "ore" : 5, "gold" : 2500 } },
+				"villageHall" : {
+					"name" : "Crash Site Camp",
+					"description" : "The survivors' camp. Earns your kingdom 500 gold per day."
+				},
+				"townHall" : {
+					"name" : "Command Post",
+					"description" : "A bunker of rock and hull plates. Earns your kingdom 1000 gold per day.",
+					"cost" : {
+						"gold" : 2500
+					}
+				},
+				"cityHall" : {
+					"name" : "Bridge Deck",
+					"description" : "The ship's bridge, working again. Earns your kingdom 2000 gold per day.",
+					"cost" : {
+						"gold" : 5000
+					}
+				},
+				"capitol" : {
+					"name" : "Armada Throne",
+					"description" : "Hive and ship rule as one. Earns your kingdom 4000 gold per day.",
+					"cost" : {
+						"gold" : 10000
+					}
+				},
+				"fort" : {
+					"name" : "Hull Breach",
+					"description" : "A gun tower on the fallen hull, and walls of welded plates. Protects the town.",
+					"cost" : {
+						"wood" : 20,
+						"ore" : 20,
+						"gold" : 5000
+					}
+				},
+				"citadel" : {
+					"name" : "Armoured Hull",
+					"description" : "Adds a keep and a moat, and increases base creature growth by 50%.",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 2500
+					}
+				},
 				"castle" : {
 					"name" : "Starfortress",
 					"description" : "Adds gun turrets and stronger walls, and doubles base creature growth.",
-					"cost" : { "wood" : 10, "ore" : 10, "gold" : 5000 }
+					"cost" : {
+						"wood" : 10,
+						"ore" : 10,
+						"gold" : 5000
+					}
 				},
 				"tavern" : {
 					"name" : "Cargo Hold Cantina",
 					"description" : "A cargo container with a bar and warm light. Hire heroes here. Also raises the morale of troops defending the town.",
-					"cost" : { "wood" : 5, "gold" : 500 }
+					"cost" : {
+						"wood" : 5,
+						"gold" : 500
+					}
 				},
 				"blacksmith" : {
 					"name" : "Med Bay",
 					"description" : "The ship's sickbay, still sealed and clean. Sells First Aid Tents. Plasma Turrets are sold in the Salvage Yard.",
-					"cost" : { "wood" : 5, "gold" : 1000 },
+					"cost" : {
+						"wood" : 5,
+						"gold" : 1000
+					},
 					"warMachine" : "firstAidTent"
 				},
-				"marketplace" : { "name" : "Salvage Market", "description" : "Four stalls, no questions asked. Trade resources here. Owning more markets improves the rates.", "cost" : { "wood" : 5, "gold" : 500 } },
+				"marketplace" : {
+					"name" : "Salvage Market",
+					"description" : "Four stalls, no questions asked. Trade resources here. Owning more markets improves the rates.",
+					"cost" : {
+						"wood" : 5,
+						"gold" : 500
+					}
+				},
 				"resourceSilo" : {
 					"name" : "Reactor Silo",
 					"description" : "Crystals grow in the glowing coolant of the ship's reactor. Gives 1 crystal per day.",
-					"cost" : { "ore" : 5, "gold" : 5000 },
-					"produce" : { "crystal" : 1 }
+					"cost" : {
+						"ore" : 5,
+						"gold" : 5000
+					},
+					"produce" : {
+						"crystal" : 1
+					}
 				},
 				"mageGuild1" : {
 					"name" : "Data Core Level 1",
 					"description" : "The ship's glowing computer core. Visiting heroes learn its spells.",
-					"cost" : { "wood" : 5, "ore" : 5, "gold" : 2000 }
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 2000
+					}
 				},
 				"mageGuild2" : {
 					"name" : "Data Core Level 2",
 					"description" : "Another deck of servers. Adds level 2 spells.",
-					"cost" : { "wood" : 5, "ore" : 5, "mercury" : 4, "sulfur" : 4, "crystal" : 4, "gems" : 4, "gold" : 1000 }
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 4,
+						"sulfur" : 4,
+						"crystal" : 4,
+						"gems" : 4,
+						"gold" : 1000
+					}
 				},
 				"mageGuild3" : {
 					"name" : "Data Core Level 3",
 					"description" : "Another deck of servers. Adds level 3 spells.",
-					"cost" : { "wood" : 5, "ore" : 5, "mercury" : 6, "sulfur" : 6, "crystal" : 6, "gems" : 6, "gold" : 1000 }
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 6,
+						"sulfur" : 6,
+						"crystal" : 6,
+						"gems" : 6,
+						"gold" : 1000
+					}
 				},
 				"mageGuild4" : {
 					"name" : "Data Core Level 4",
 					"description" : "Another deck of servers. Adds level 4 spells.",
-					"cost" : { "wood" : 5, "ore" : 5, "mercury" : 8, "sulfur" : 8, "crystal" : 8, "gems" : 8, "gold" : 1000 }
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 8,
+						"sulfur" : 8,
+						"crystal" : 8,
+						"gems" : 8,
+						"gold" : 1000
+					}
 				},
 				"mageGuild5" : {
 					"name" : "Data Core Level 5",
 					"description" : "Another deck of servers. Adds level 5 spells.",
-					"cost" : { "wood" : 5, "ore" : 5, "mercury" : 10, "sulfur" : 10, "crystal" : 10, "gems" : 10, "gold" : 1000 }
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"mercury" : 10,
+						"sulfur" : 10,
+						"crystal" : 10,
+						"gems" : 10,
+						"gold" : 1000
+					}
 				},
 				"special4" : {
 					"name" : "Trophy Hall",
 					"description" : "Gives each visiting hero a Trophy Belt. While it is worn, the hero gains +1 attack for every battle won.",
-					"cost" : { "wood" : 5, "ore" : 5, "gold" : 2000 },
-					"requires" : [ "tavern" ],
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 2000
+					},
+					"requires" : [
+						"tavern"
+					],
 					"configuration" : {
 						"visitMode" : "hero",
-						"rewards" : [ { "message" : "The hunters hang an empty belt over your shoulder. \"Fill it.\"", "artifacts" : [ "huntersTrophy" ] } ]
+						"rewards" : [
+							{
+								"message" : "The hunters hang an empty belt over your shoulder. \"Fill it.\"",
+								"artifacts" : [
+									"huntersTrophy"
+								]
+							}
+						]
 					}
 				},
 				"special3" : {
 					"name" : "Hive Nursery",
 					"description" : "Eggs pulse green in the dark. Grows 5 more Parasite Larvae and 3 more Troopers per week.",
-					"cost" : { "ore" : 5, "gold" : 2000 },
-					"requires" : [ "allOf", [ "dwellingLvl1" ], [ "dwellingLvl2" ] ],
-					"bonuses" : [ { "type" : "CREATURE_GROWTH", "subtype" : "creatureLevel1", "val" : 5, "description" : "@building.hive-armada.hive-armada.special3.name" }, { "type" : "CREATURE_GROWTH", "subtype" : "creatureLevel2", "val" : 3, "description" : "@building.hive-armada.hive-armada.special3.name" } ]
+					"cost" : {
+						"ore" : 5,
+						"gold" : 2000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl2"
+						]
+					],
+					"bonuses" : [
+						{
+							"type" : "CREATURE_GROWTH",
+							"subtype" : "creatureLevel1",
+							"val" : 5,
+							"description" : "@building.hive-armada.hive-armada.special3.name"
+						},
+						{
+							"type" : "CREATURE_GROWTH",
+							"subtype" : "creatureLevel2",
+							"val" : 3,
+							"description" : "@building.hive-armada.hive-armada.special3.name"
+						}
+					]
 				},
 				"special1" : {
 					"name" : "Salvage Yard",
 					"description" : "Sells Plasma Turrets and recovers 1 crystal per day from the wreck.",
-					"cost" : { "wood" : 5, "ore" : 10, "gold" : 4000 },
-					"requires" : [ "blacksmith" ],
+					"cost" : {
+						"wood" : 5,
+						"ore" : 10,
+						"gold" : 4000
+					},
+					"requires" : [
+						"blacksmith"
+					],
 					"warMachine" : "plasmaTurret",
-					"produce" : { "crystal" : 1 }
+					"produce" : {
+						"crystal" : 1
+					}
 				},
 				"horde1" : {
 					"name" : "Spawning Pools",
 					"description" : "Slime pools full of eggs, in front of the hive. They grow 7 more Parasite Larvae per week.",
-					"cost" : { "gold" : 1000 },
+					"cost" : {
+						"gold" : 1000
+					},
 					"upgrades" : "dwellingLvl1"
 				},
 				"horde1Upgr" : {
 					"name" : "Spawning Pools",
 					"description" : "Slime pools full of eggs, in front of the hive. They grow 7 more Burrowers per week.",
-					"cost" : { "gold" : 1000 },
+					"cost" : {
+						"gold" : 1000
+					},
 					"upgrades" : "dwellingUpLvl1",
-					"requires" : [ "horde1" ]
+					"requires" : [
+						"horde1"
+					]
 				},
 				"grail" : {
 					"name" : "Rift Gate",
@@ -104,80 +249,187 @@
 							"val" : 2,
 							"propagator" : "PLAYER",
 							"description" : "Rift Gate +2",
-							"limiters" : [ "CREATURES_ONLY", { "type" : "CREATURE_FACTION_LIMITER", "faction" : "hive-armada" } ]
+							"limiters" : [
+								"CREATURES_ONLY",
+								{
+									"type" : "CREATURE_FACTION_LIMITER",
+									"faction" : "hive-armada"
+								}
+							]
 						}
 					]
 				},
-				"dwellingLvl1" : { "name" : "Larva Pit", "description" : "Allows you to recruit Parasite Larvae.", "cost" : { "ore" : 10, "gold" : 400 }, "requires" : [ "fort" ] },
+				"dwellingLvl1" : {
+					"name" : "Larva Pit",
+					"description" : "Allows you to recruit Parasite Larvae.",
+					"cost" : {
+						"ore" : 10,
+						"gold" : 400
+					},
+					"requires" : [
+						"fort"
+					]
+				},
 				"dwellingLvl2" : {
 					"name" : "Crew Barracks",
 					"description" : "Allows you to recruit Troopers.",
-					"cost" : { "wood" : 5, "ore" : 5, "gold" : 1000 },
-					"requires" : [ "dwellingLvl1" ]
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"requires" : [
+						"dwellingLvl1"
+					]
 				},
-				"dwellingLvl3" : { "name" : "Slug Den", "description" : "Allows you to recruit Big Slugs.", "cost" : { "ore" : 5, "gold" : 1000 }, "requires" : [ "dwellingLvl1" ] },
+				"dwellingLvl3" : {
+					"name" : "Slug Den",
+					"description" : "Allows you to recruit Big Slugs.",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"requires" : [
+						"dwellingLvl1"
+					]
+				},
 				"dwellingLvl4" : {
 					"name" : "Hunters' Camp",
 					"description" : "Allows you to recruit Cloaked Hunters.",
-					"cost" : { "wood" : 10, "ore" : 5, "gold" : 2000 },
-					"requires" : [ "dwellingLvl3" ]
+					"cost" : {
+						"wood" : 10,
+						"ore" : 5,
+						"gold" : 2000
+					},
+					"requires" : [
+						"dwellingLvl3"
+					]
 				},
 				"dwellingLvl5" : {
 					"name" : "Droid Bay",
 					"description" : "Allows you to recruit Droids.",
-					"cost" : { "ore" : 10, "crystal" : 5, "gold" : 3000 },
-					"requires" : [ "allOf", [ "dwellingLvl2" ], [ "blacksmith" ] ]
+					"cost" : {
+						"ore" : 10,
+						"crystal" : 5,
+						"gold" : 3000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"blacksmith"
+						]
+					]
 				},
 				"dwellingLvl6" : {
 					"name" : "Jet Hangar",
 					"description" : "Allows you to recruit Jet Troopers.",
-					"cost" : { "wood" : 10, "ore" : 10, "crystal" : 5, "gold" : 5000 },
-					"requires" : [ "allOf", [ "dwellingLvl4" ], [ "dwellingLvl5" ] ]
+					"cost" : {
+						"wood" : 10,
+						"ore" : 10,
+						"crystal" : 5,
+						"gold" : 5000
+					},
+					"requires" : [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"dwellingLvl5"
+						]
+					]
 				},
 				"dwellingLvl7" : {
 					"name" : "Queen's Chamber",
 					"description" : "Allows you to recruit Hive Queens.",
-					"cost" : { "wood" : 15, "ore" : 15, "crystal" : 20, "gold" : 15000 },
-					"requires" : [ "dwellingLvl6" ]
+					"cost" : {
+						"wood" : 15,
+						"ore" : 15,
+						"crystal" : 20,
+						"gold" : 15000
+					},
+					"requires" : [
+						"dwellingLvl6"
+					]
 				},
-				"dwellingUpLvl1" : { "name" : "Burrow Tunnels", "description" : "Allows you to recruit Burrowers.", "cost" : { "ore" : 5, "gold" : 1000 }, "upgrades" : "dwellingLvl1" },
+				"dwellingUpLvl1" : {
+					"name" : "Burrow Tunnels",
+					"description" : "Allows you to recruit Burrowers.",
+					"cost" : {
+						"ore" : 5,
+						"gold" : 1000
+					},
+					"upgrades" : "dwellingLvl1"
+				},
 				"dwellingUpLvl2" : {
 					"name" : "Shock Barracks",
 					"description" : "Allows you to recruit Shock Troopers.",
-					"cost" : { "wood" : 5, "ore" : 5, "gold" : 1000 },
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 1000
+					},
 					"upgrades" : "dwellingLvl2"
 				},
 				"dwellingUpLvl3" : {
 					"name" : "The Don's Court",
 					"description" : "Allows you to recruit Dune Dons.",
-					"cost" : { "ore" : 5, "crystal" : 2, "gold" : 1500 },
+					"cost" : {
+						"ore" : 5,
+						"crystal" : 2,
+						"gold" : 1500
+					},
 					"upgrades" : "dwellingLvl3"
 				},
 				"dwellingUpLvl4" : {
 					"name" : "Elder Hunters' Camp",
 					"description" : "Allows you to recruit Elder Hunters.",
-					"cost" : { "wood" : 5, "ore" : 5, "gold" : 2000 },
+					"cost" : {
+						"wood" : 5,
+						"ore" : 5,
+						"gold" : 2000
+					},
 					"upgrades" : "dwellingLvl4"
 				},
 				"dwellingUpLvl5" : {
 					"name" : "War Droid Bay",
 					"description" : "Allows you to recruit Battle Droids.",
-					"cost" : { "ore" : 5, "crystal" : 5, "gold" : 2500 },
+					"cost" : {
+						"ore" : 5,
+						"crystal" : 5,
+						"gold" : 2500
+					},
 					"upgrades" : "dwellingLvl5",
-					"requires" : [ "mageGuild1" ]
+					"requires" : [
+						"mageGuild1"
+					]
 				},
 				"dwellingUpLvl6" : {
 					"name" : "Void Hangar",
 					"description" : "Allows you to recruit Void Blades.",
-					"cost" : { "ore" : 10, "crystal" : 5, "gold" : 4000 },
+					"cost" : {
+						"ore" : 10,
+						"crystal" : 5,
+						"gold" : 4000
+					},
 					"upgrades" : "dwellingLvl6"
 				},
 				"dwellingUpLvl7" : {
 					"name" : "Empress's Chamber",
 					"description" : "Allows you to recruit Hive Empresses.",
-					"cost" : { "wood" : 15, "ore" : 15, "crystal" : 20, "gold" : 15000 },
+					"cost" : {
+						"wood" : 15,
+						"ore" : 15,
+						"crystal" : 20,
+						"gold" : 15000
+					},
 					"upgrades" : "dwellingLvl7",
-					"requires" : [ "special3" ]
+					"requires" : [
+						"special3"
+					]
 				}
 			}
 		}

@@ -1,18 +1,32 @@
 {
-	"crashCanyon" :
-	{
+	"crashCanyon" : {
 		"text" : "Crash Canyon",
 		"shortIdentifier" : "cc",
 		"moveCost" : 175,
-		"minimapUnblocked" : [ 112, 62, 46 ],
-		"minimapBlocked" : [ 78, 43, 32 ],
-		"music" : [ "Rough.mp3" ],
+		"minimapUnblocked" : [
+			112,
+			62,
+			46
+		],
+		"minimapBlocked" : [
+			78,
+			43,
+			32
+		],
+		"music" : [
+			"Rough.mp3"
+		],
 		"tiles" : "hiveArmada/terrain/crashCanyon",
 		"terrainViewPatterns" : "hota",
 		"type" : [],
-		"allowedLayers" : [ "surface" ],
+		"allowedLayers" : [
+			"surface"
+		],
 		"river" : "mudRiver",
-		"battleFields" : [ "crashCanyon", "crashCanyonWreck" ],
+		"battleFields" : [
+			"crashCanyon",
+			"crashCanyonWreck"
+		],
 		"horseSound" : "horse05",
 		"horseSoundPenalty" : "horse25"
 	}

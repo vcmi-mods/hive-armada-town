@@ -4,7 +4,9 @@
 	"russian" : {
 		"name" : "Армада Улья",
 		"description" : "Разбившаяся звёздная армада и инопланетный улей, выросший вокруг неё: экипаж, улей и охотники под одним знаменем.\n\nНовый город с анимированным экраном, своей музыкой, осадой и постройкой Грааля. 14 существ с активными способностями: рытьё, двойной выстрел, ракеты, призыв выводка, невидимые охотники. 17 героев двух классов. Плазменная турель вместо баллисты. Собственная земля, Каньон Крушения, в том числе на случайных картах. Английский и русский языки. Проверено с VCMI 1.7.5 и 1.8.0.\n\nСделано с помощью ИИ, и мы этого не скрываем: идеи, история и решения принадлежат человеку; код, 3D-скрипты, тексты и перевод сделаны с помощью Claude, портреты и картина города с помощью Gemini.\n\nАвторы моделей: Королева и Императрица улья сделаны на основе 'Vampirical Blight Queen' и 'Fireborne Blight Queen', автор HighPolyDensity (sketchfab.com/HighPolyDensity), CC BY 4.0 (creativecommons.org/licenses/by/4.0), изменено. Все источники в CREDITS.md.",
-		"translations" : [ "translation/russian.json" ]
+		"translations" : [
+			"translation/russian.json"
+		]
 	},
 	"author" : "ArkadiDoktor",
 	"version" : "1.0.0",
@@ -65,6 +67,9 @@
 		"config/terrain/biomes.json"
 	],
 	"changelog" : {
-		"1.0.0" : [ "First public version", "Works with VCMI 1.7.5 and 1.8.0" ]
+		"1.0.0" : [
+			"First public version",
+			"Works with VCMI 1.7.5 and 1.8.0"
+		]
 	}
 }

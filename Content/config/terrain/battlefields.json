@@ -1,10 +1,10 @@
 {
-	"crashCanyon": {
-		"name": "Crash Canyon",
-		"graphics": "hiveArmada/terrain/battlefield_canyon.png"
+	"crashCanyon" : {
+		"name" : "Crash Canyon",
+		"graphics" : "hiveArmada/terrain/battlefield_canyon.png"
 	},
-	"crashCanyonWreck": {
-		"name": "Crash Canyon",
-		"graphics": "hiveArmada/terrain/battlefield_wreck.png"
+	"crashCanyonWreck" : {
+		"name" : "Crash Canyon",
+		"graphics" : "hiveArmada/terrain/battlefield_wreck.png"
 	}
 }

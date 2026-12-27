@@ -1,13 +1,13 @@
 {
- "basepath": "hiveArmada/town/map/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "citadel.png"
-   ],
-   "generateShadow": 0,
-   "generateOverlay": 0
-  }
- ]
+	"basepath" : "hiveArmada/town/map/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"citadel.png"
+			],
+			"generateShadow" : 0,
+			"generateOverlay" : 0
+		}
+	]
 }

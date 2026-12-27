@@ -1,74 +1,74 @@
 {
- "crashBoulders": {
-  "allowedTerrains": [
-   "crashCanyon"
-  ],
-  "width": 3,
-  "height": 2,
-  "blockedTiles": [
-   0,
-   1,
-   -16,
-   -15
-  ],
-  "animation": "hiveArmada/terrain/obstacles/boulders",
-  "foreground": true,
-  "absolute": false
- },
- "crashDeadTree": {
-  "allowedTerrains": [
-   "crashCanyon"
-  ],
-  "width": 2,
-  "height": 2,
-  "blockedTiles": [
-   0,
-   1
-  ],
-  "animation": "hiveArmada/terrain/obstacles/deadTree",
-  "foreground": true,
-  "absolute": false
- },
- "crashScrap": {
-  "allowedTerrains": [
-   "crashCanyon"
-  ],
-  "width": 3,
-  "height": 2,
-  "blockedTiles": [
-   0,
-   1,
-   2
-  ],
-  "animation": "hiveArmada/terrain/obstacles/scrap",
-  "foreground": true,
-  "absolute": false
- },
- "crashSkull": {
-  "allowedTerrains": [
-   "crashCanyon"
-  ],
-  "width": 2,
-  "height": 1,
-  "blockedTiles": [
-   0,
-   1
-  ],
-  "animation": "hiveArmada/terrain/obstacles/skull",
-  "foreground": true,
-  "absolute": false
- },
- "crashSpire": {
-  "allowedTerrains": [
-   "crashCanyon"
-  ],
-  "width": 1,
-  "height": 2,
-  "blockedTiles": [
-   0
-  ],
-  "animation": "hiveArmada/terrain/obstacles/spire",
-  "foreground": true,
-  "absolute": false
- }
+	"crashBoulders" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 3,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1,
+			-16,
+			-15
+		],
+		"animation" : "hiveArmada/terrain/obstacles/boulders",
+		"foreground" : true,
+		"absolute" : false
+	},
+	"crashDeadTree" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 2,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1
+		],
+		"animation" : "hiveArmada/terrain/obstacles/deadTree",
+		"foreground" : true,
+		"absolute" : false
+	},
+	"crashScrap" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 3,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1,
+			2
+		],
+		"animation" : "hiveArmada/terrain/obstacles/scrap",
+		"foreground" : true,
+		"absolute" : false
+	},
+	"crashSkull" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 2,
+		"height" : 1,
+		"blockedTiles" : [
+			0,
+			1
+		],
+		"animation" : "hiveArmada/terrain/obstacles/skull",
+		"foreground" : true,
+		"absolute" : false
+	},
+	"crashSpire" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 1,
+		"height" : 2,
+		"blockedTiles" : [
+			0
+		],
+		"animation" : "hiveArmada/terrain/obstacles/spire",
+		"foreground" : true,
+		"absolute" : false
+	}
 }

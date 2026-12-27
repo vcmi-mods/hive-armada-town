@@ -1,13 +1,13 @@
 {
- "basepath": "hiveArmada/wallCannon/map/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "00.png",
-    "01.png"
-   ],
-   "generateShadow": 0
-  }
- ]
+	"basepath" : "hiveArmada/wallCannon/map/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"00.png",
+				"01.png"
+			],
+			"generateShadow" : 0
+		}
+	]
 }

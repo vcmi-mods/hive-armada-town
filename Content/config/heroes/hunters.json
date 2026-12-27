@@ -1,11 +1,43 @@
 {
 	"kragg" : {
 		"class" : "hunter",
-		"skills" : [ { "skill" : "offence", "level" : "basic" }, { "skill" : "tactics", "level" : "basic" } ],
-		"specialty" : { "creature" : "cloakedHunter" },
-		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"skills" : [
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			},
+			{
+				"skill" : "tactics",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"creature" : "cloakedHunter"
+		},
+		"army" : [
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "bigSlug",
+				"min" : 2,
+				"max" : 3
+			}
+		],
 		"battleImage" : "hiveArmada/heroes/kragg/battle",
-		"images" : { "large" : "hiveArmada/heroes/kragg/portrait_large.png", "small" : "hiveArmada/heroes/kragg/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/specialties/cloakedHunter_large.png", "specialtySmall" : "hiveArmada/cloakedHunter/icon_small.png" },
+		"images" : {
+			"large" : "hiveArmada/heroes/kragg/portrait_large.png",
+			"small" : "hiveArmada/heroes/kragg/portrait_small.png",
+			"specialtyLarge" : "hiveArmada/heroes/specialties/cloakedHunter_large.png",
+			"specialtySmall" : "hiveArmada/cloakedHunter/icon_small.png"
+		},
 		"texts" : {
 			"name" : "Kragg",
 			"biography" : "Kragg watched the great ship fall and was the first to set foot in its shadow. The skull he wears belonged to the thing that killed his hunting party that same night. He has never said how long the fight lasted. The young hunters only know that he went in with nine warriors and came out alone, wearing it.",
@@ -18,25 +50,93 @@
 	},
 	"vexTalon" : {
 		"class" : "hunter",
-		"skills" : [ { "skill" : "archery", "level" : "basic" }, { "skill" : "pathfinding", "level" : "basic" } ],
-		"specialty" : { "secondary" : "archery" },
-		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"skills" : [
+			{
+				"skill" : "archery",
+				"level" : "basic"
+			},
+			{
+				"skill" : "pathfinding",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"secondary" : "archery"
+		},
+		"army" : [
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "bigSlug",
+				"min" : 2,
+				"max" : 3
+			}
+		],
 		"battleImage" : "hiveArmada/heroes/vexTalon/battle",
-		"images" : { "large" : "hiveArmada/heroes/vexTalon/portrait_large.png", "small" : "hiveArmada/heroes/vexTalon/portrait_small.png", "specialtyLarge" : "UN44.DEF:0:0", "specialtySmall" : "UN32.DEF:0:0" },
+		"images" : {
+			"large" : "hiveArmada/heroes/vexTalon/portrait_large.png",
+			"small" : "hiveArmada/heroes/vexTalon/portrait_small.png",
+			"specialtyLarge" : "UN44.DEF:0:0",
+			"specialtySmall" : "UN32.DEF:0:0"
+		},
 		"texts" : {
 			"name" : "Vex Talon",
 			"biography" : "Vex Talon does not run with the pack. From the cliffs above Crashfall he can pick a single trooper out of a marching column and be gone before the body hits the ground. The rifle on his back was the ship's; the patience is his own.",
-			"specialty" : { "name" : "Archery", "description" : "{Archery}\n\nReceives a 5% per level bonus to the Archery skill.", "tooltip" : "Specialty: Archery" }
+			"specialty" : {
+				"name" : "Archery",
+				"description" : "{Archery}\n\nReceives a 5% per level bonus to the Archery skill.",
+				"tooltip" : "Specialty: Archery"
+			}
 		}
 	},
 	"ulra" : {
 		"class" : "hunter",
 		"female" : true,
 		"battleImage" : "hiveArmada/heroes/ulra/battle",
-		"skills" : [ { "skill" : "offence", "level" : "basic" }, { "skill" : "logistics", "level" : "basic" } ],
-		"specialty" : { "creature" : "jetTrooper" },
-		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
-		"images" : { "large" : "hiveArmada/heroes/ulra/portrait_large.png", "small" : "hiveArmada/heroes/ulra/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/specialties/jetTrooper_large.png", "specialtySmall" : "hiveArmada/jetTrooper/icon_small.png" },
+		"skills" : [
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			},
+			{
+				"skill" : "logistics",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"creature" : "jetTrooper"
+		},
+		"army" : [
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "bigSlug",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"images" : {
+			"large" : "hiveArmada/heroes/ulra/portrait_large.png",
+			"small" : "hiveArmada/heroes/ulra/portrait_small.png",
+			"specialtyLarge" : "hiveArmada/heroes/specialties/jetTrooper_large.png",
+			"specialtySmall" : "hiveArmada/jetTrooper/icon_small.png"
+		},
 		"texts" : {
 			"name" : "Ulra",
 			"biography" : "Ulra came to the wreck with a warrant for its captain and a ship of her own. She lost the ship in the first week and burned the warrant for warmth in the second. The hunters let her stay after she held a breach in the hull alone, with that dent in her helmet to prove it.",
@@ -49,11 +149,43 @@
 	},
 	"morrowSkane" : {
 		"class" : "hunter",
-		"skills" : [ { "skill" : "leadership", "level" : "basic" }, { "skill" : "offence", "level" : "basic" } ],
-		"specialty" : { "creature" : "bigSlug" },
-		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"skills" : [
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"creature" : "bigSlug"
+		},
+		"army" : [
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "bigSlug",
+				"min" : 2,
+				"max" : 3
+			}
+		],
 		"battleImage" : "hiveArmada/heroes/morrowSkane/battle",
-		"images" : { "large" : "hiveArmada/heroes/morrowSkane/portrait_large.png", "small" : "hiveArmada/heroes/morrowSkane/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/specialties/bigSlug_large.png", "specialtySmall" : "hiveArmada/bigSlug/icon_small.png" },
+		"images" : {
+			"large" : "hiveArmada/heroes/morrowSkane/portrait_large.png",
+			"small" : "hiveArmada/heroes/morrowSkane/portrait_small.png",
+			"specialtyLarge" : "hiveArmada/heroes/specialties/bigSlug_large.png",
+			"specialtySmall" : "hiveArmada/bigSlug/icon_small.png"
+		},
 		"texts" : {
 			"name" : "Morrow Skane",
 			"biography" : "There is nothing in Crashfall that Morrow Skane cannot get you, and nothing he will not sell twice. He owes the Dune Don more gold than the wreck is worth, which is why the Don keeps him alive, and why Morrow always knows a way out.",
@@ -68,40 +200,146 @@
 		"class" : "hunter",
 		"female" : true,
 		"battleImage" : "hiveArmada/heroes/thessaKain/battle",
-		"skills" : [ { "skill" : "logistics", "level" : "basic" }, { "skill" : "scouting", "level" : "basic" } ],
-		"specialty" : { "secondary" : "logistics" },
-		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
-		"images" : { "large" : "hiveArmada/heroes/thessaKain/portrait_large.png", "small" : "hiveArmada/heroes/thessaKain/portrait_small.png", "specialtyLarge" : "UN44.DEF:0:85", "specialtySmall" : "UN32.DEF:0:85" },
+		"skills" : [
+			{
+				"skill" : "logistics",
+				"level" : "basic"
+			},
+			{
+				"skill" : "scouting",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"secondary" : "logistics"
+		},
+		"army" : [
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "bigSlug",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"images" : {
+			"large" : "hiveArmada/heroes/thessaKain/portrait_large.png",
+			"small" : "hiveArmada/heroes/thessaKain/portrait_small.png",
+			"specialtyLarge" : "UN44.DEF:0:85",
+			"specialtySmall" : "UN32.DEF:0:85"
+		},
 		"texts" : {
 			"name" : "Thessa Kain",
 			"biography" : "Thessa Kain mapped the canyon on foot when everyone else was still hiding from it. She follows tracks over bare rock and reads the dust like others read letters. She came looking for a missing brother. She found his trail once, leading into the hive, and has not spoken of it since.",
-			"specialty" : { "name" : "Logistics", "description" : "{Logistics}\n\nReceives a 5% per level bonus to the Logistics skill.", "tooltip" : "Specialty: Logistics" }
+			"specialty" : {
+				"name" : "Logistics",
+				"description" : "{Logistics}\n\nReceives a 5% per level bonus to the Logistics skill.",
+				"tooltip" : "Specialty: Logistics"
+			}
 		}
 	},
 	"grull" : {
 		"class" : "hunter",
 		"battleImage" : "hiveArmada/heroes/grull/battle",
-		"skills" : [ { "skill" : "tactics", "level" : "basic" }, { "skill" : "armorer", "level" : "basic" } ],
-		"specialty" : { "bonuses" : { "main" : { "type" : "BEFORE_BATTLE_REPOSITION", "val" : 2, "valueType" : "BASE_NUMBER" } } },
-		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
-		"images" : { "large" : "hiveArmada/heroes/grull/portrait_large.png", "small" : "hiveArmada/heroes/grull/portrait_small.png", "specialtyLarge" : "UN44.DEF:0:32", "specialtySmall" : "UN32.DEF:0:32" },
+		"skills" : [
+			{
+				"skill" : "tactics",
+				"level" : "basic"
+			},
+			{
+				"skill" : "armorer",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"main" : {
+					"type" : "BEFORE_BATTLE_REPOSITION",
+					"val" : 2,
+					"valueType" : "BASE_NUMBER"
+				}
+			}
+		},
+		"army" : [
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "bigSlug",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"images" : {
+			"large" : "hiveArmada/heroes/grull/portrait_large.png",
+			"small" : "hiveArmada/heroes/grull/portrait_small.png",
+			"specialtyLarge" : "UN44.DEF:0:32",
+			"specialtySmall" : "UN32.DEF:0:32"
+		},
 		"texts" : {
 			"name" : "Grull",
 			"biography" : "Grull's helmet is made from the armour of three champions who each believed they would be the one to stop him. He is slower than other hunters and does not mind. He simply chooses the ground, stands on it, and waits for the enemy to make the mistake of coming closer.",
-			"specialty" : { "name" : "Tactics", "description" : "{Tactics}\n\nCan place troops 2 hexes further forward during the Tactics phase.", "tooltip" : "Specialty: Tactics" }
+			"specialty" : {
+				"name" : "Tactics",
+				"description" : "{Tactics}\n\nCan place troops 2 hexes further forward during the Tactics phase.",
+				"tooltip" : "Specialty: Tactics"
+			}
 		}
 	},
 	"rixDaro" : {
 		"class" : "hunter",
-		"skills" : [ { "skill" : "artillery", "level" : "basic" }, { "skill" : "offence", "level" : "basic" } ],
-		"specialty" : { "creature" : "plasmaTurret" },
+		"skills" : [
+			{
+				"skill" : "artillery",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"creature" : "plasmaTurret"
+		},
 		"army" : [
-			{ "creature" : "parasiteLarva", "min" : 12, "max" : 22 },
-			{ "creature" : "plasmaTurret", "min" : 1, "max" : 1 },
-			{ "creature" : "trooper", "min" : 4, "max" : 7 }
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "plasmaTurret",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			}
 		],
 		"battleImage" : "hiveArmada/heroes/rixDaro/battle",
-		"images" : { "large" : "hiveArmada/heroes/rixDaro/portrait_large.png", "small" : "hiveArmada/heroes/rixDaro/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/specialties/plasmaTurret_large.png", "specialtySmall" : "hiveArmada/plasmaTurret/icon_small.png" },
+		"images" : {
+			"large" : "hiveArmada/heroes/rixDaro/portrait_large.png",
+			"small" : "hiveArmada/heroes/rixDaro/portrait_small.png",
+			"specialtyLarge" : "hiveArmada/heroes/specialties/plasmaTurret_large.png",
+			"specialtySmall" : "hiveArmada/plasmaTurret/icon_small.png"
+		},
 		"texts" : {
 			"name" : "Rix Daro",
 			"biography" : "Rix Daro was a gunner on the lower decks when the ship came down. The fire took his eye and his crew. He pulled the last working turret out of the wreck with his own hands and built its sight into his skull. He says it still sees them.",
@@ -116,33 +354,127 @@
 		"class" : "hunter",
 		"female" : true,
 		"battleImage" : "hiveArmada/heroes/nyx/battle",
-		"skills" : [ { "skill" : "estates", "level" : "basic" }, { "skill" : "offence", "level" : "basic" } ],
-		"specialty" : { "bonuses" : { "main" : { "type" : "GENERATE_RESOURCE", "subtype" : "resource.gold", "val" : 350 } } },
-		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
-		"images" : { "large" : "hiveArmada/heroes/nyx/portrait_large.png", "small" : "hiveArmada/heroes/nyx/portrait_small.png", "specialtyLarge" : "UN44.DEF:0:84", "specialtySmall" : "UN32.DEF:0:84" },
+		"skills" : [
+			{
+				"skill" : "estates",
+				"level" : "basic"
+			},
+			{
+				"skill" : "offence",
+				"level" : "basic"
+			}
+		],
+		"specialty" : {
+			"bonuses" : {
+				"main" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "resource.gold",
+					"val" : 350
+				}
+			}
+		},
+		"army" : [
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			},
+			{
+				"creature" : "bigSlug",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"images" : {
+			"large" : "hiveArmada/heroes/nyx/portrait_large.png",
+			"small" : "hiveArmada/heroes/nyx/portrait_small.png",
+			"specialtyLarge" : "UN44.DEF:0:84",
+			"specialtySmall" : "UN32.DEF:0:84"
+		},
 		"texts" : {
 			"name" : "Nyx",
 			"biography" : "Every coin on Nyx's brow is a contract fulfilled. She has never drawn a weapon in Crashfall; she only writes the names, sets the price and lets others go hungry for it. Hunters, crew and hive have all paid her at one time or another, and none of them know about the others.",
-			"specialty" : { "name" : "Gold", "description" : "{Gold}\n\nIncreases the kingdom's gold production by 350 per day.", "tooltip" : "Specialty: Gold" }
+			"specialty" : {
+				"name" : "Gold",
+				"description" : "{Gold}\n\nIncreases the kingdom's gold production by 350 per day.",
+				"tooltip" : "Specialty: Gold"
+			}
 		}
 	},
 	"tati" : {
 		"class" : "hunter",
 		"female" : true,
 		"battleImage" : "hiveArmada/heroes/tati/battle",
-		"skills" : [ { "skill" : "firstAid", "level" : "basic" }, { "skill" : "leadership", "level" : "basic" } ],
+		"skills" : [
+			{
+				"skill" : "firstAid",
+				"level" : "basic"
+			},
+			{
+				"skill" : "leadership",
+				"level" : "basic"
+			}
+		],
 		"specialty" : {
 			"bonuses" : {
-				"health" : { "type" : "STACK_HEALTH", "val" : 1, "valueType" : "ADDITIVE_VALUE", "limiters" : [ "CREATURES_ONLY" ] },
-				"healthPerLevel" : { "type" : "STACK_HEALTH", "val" : 1, "valueType" : "ADDITIVE_VALUE", "limiters" : [ "CREATURES_ONLY" ], "updater" : { "type" : "TIMES_HERO_LEVEL", "stepSize" : 6 } }
+				"health" : {
+					"type" : "STACK_HEALTH",
+					"val" : 1,
+					"valueType" : "ADDITIVE_VALUE",
+					"limiters" : [
+						"CREATURES_ONLY"
+					]
+				},
+				"healthPerLevel" : {
+					"type" : "STACK_HEALTH",
+					"val" : 1,
+					"valueType" : "ADDITIVE_VALUE",
+					"limiters" : [
+						"CREATURES_ONLY"
+					],
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 6
+					}
+				}
 			}
 		},
-		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "core:firstAidTent", "min" : 1, "max" : 1 }, { "creature" : "trooper", "min" : 4, "max" : 7 } ],
-		"images" : { "large" : "hiveArmada/heroes/tati/portrait_large.png", "small" : "hiveArmada/heroes/tati/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/tati/specialty_large.png", "specialtySmall" : "hiveArmada/heroes/tati/specialty_small.png" },
+		"army" : [
+			{
+				"creature" : "parasiteLarva",
+				"min" : 12,
+				"max" : 22
+			},
+			{
+				"creature" : "core:firstAidTent",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "trooper",
+				"min" : 4,
+				"max" : 7
+			}
+		],
+		"images" : {
+			"large" : "hiveArmada/heroes/tati/portrait_large.png",
+			"small" : "hiveArmada/heroes/tati/portrait_small.png",
+			"specialtyLarge" : "hiveArmada/heroes/tati/specialty_large.png",
+			"specialtySmall" : "hiveArmada/heroes/tati/specialty_small.png"
+		},
 		"texts" : {
 			"name" : "Tati",
 			"biography" : "Before the crash, Tati was a nurse in the Armada's newborn ward. When the ship fell, she carried every child out of the wreck alive. The hunters, who honour courage above all, gave her a mask and a place at their fire. She never wears the mask: the little ones like to see her face.",
-			"specialty" : { "name" : "Newborn Care", "description" : "{Newborn Care}\n\nAll creatures in the hero's army have +1 health, and +1 more for every 6 levels of the hero.", "tooltip" : "Specialty: Newborn Care" }
+			"specialty" : {
+				"name" : "Newborn Care",
+				"description" : "{Newborn Care}\n\nAll creatures in the hero's army have +1 health, and +1 more for every 6 levels of the hero.",
+				"tooltip" : "Specialty: Newborn Care"
+			}
 		}
 	}
 }

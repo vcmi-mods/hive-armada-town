@@ -1,73 +1,73 @@
 {
-	"hive-armada:plasmaTurret": {
-		"abilities": {
-			"heroAttackDamage": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "ballistaDamage",
-				"val": 1
+	"hive-armada:plasmaTurret" : {
+		"abilities" : {
+			"heroAttackDamage" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "ballistaDamage",
+				"val" : 1
 			}
 		}
 	},
-	"hive-armada:cloakedHunter": {
-		"abilities": {
-			"cloak": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "enchanted",
-				"addInfo": {
-					"spell": "hive-armada:huntersCloak"
+	"hive-armada:cloakedHunter" : {
+		"abilities" : {
+			"cloak" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "hive-armada:huntersCloak"
 				}
 			},
-			"cloakUsed": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "enchanted",
-				"addInfo": {
-					"spell": "hive-armada:huntersCloakUsed"
+			"cloakUsed" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "hive-armada:huntersCloakUsed"
 				}
 			},
-			"cloakFaded": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "enchanted",
-				"addInfo": {
-					"spell": "hive-armada:huntersCloakFaded"
+			"cloakFaded" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "hive-armada:huntersCloakFaded"
 				}
 			},
-			"cloakSpent": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "enchanted",
-				"addInfo": {
-					"spell": "hive-armada:huntersCloakSpent"
+			"cloakSpent" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "hive-armada:huntersCloakSpent"
 				}
 			}
 		}
 	},
-	"hive-armada:elderHunter": {
-		"abilities": {
-			"cloak": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "enchanted",
-				"addInfo": {
-					"spell": "hive-armada:huntersCloak"
+	"hive-armada:elderHunter" : {
+		"abilities" : {
+			"cloak" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "hive-armada:huntersCloak"
 				}
 			},
-			"cloakUsed": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "enchanted",
-				"addInfo": {
-					"spell": "hive-armada:huntersCloakUsed"
+			"cloakUsed" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "hive-armada:huntersCloakUsed"
 				}
 			},
-			"cloakFaded": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "enchanted",
-				"addInfo": {
-					"spell": "hive-armada:huntersCloakFaded"
+			"cloakFaded" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "hive-armada:huntersCloakFaded"
 				}
 			},
-			"cloakSpent": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "enchanted",
-				"addInfo": {
-					"spell": "hive-armada:huntersCloakSpent"
+			"cloakSpent" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
+				"addInfo" : {
+					"spell" : "hive-armada:huntersCloakSpent"
 				}
 			}
 		}

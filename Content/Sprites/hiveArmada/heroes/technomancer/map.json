@@ -1,145 +1,145 @@
 {
- "basepath": "hiveArmada/heroes/technomancer/map/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "00_00.png",
-    "00_01.png",
-    "00_02.png",
-    "00_03.png",
-    "00_04.png",
-    "00_05.png",
-    "00_06.png",
-    "00_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 1,
-   "frames": [
-    "01_00.png",
-    "01_01.png",
-    "01_02.png",
-    "01_03.png",
-    "01_04.png",
-    "01_05.png",
-    "01_06.png",
-    "01_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 2,
-   "frames": [
-    "02_00.png",
-    "02_01.png",
-    "02_02.png",
-    "02_03.png",
-    "02_04.png",
-    "02_05.png",
-    "02_06.png",
-    "02_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 3,
-   "frames": [
-    "03_00.png",
-    "03_01.png",
-    "03_02.png",
-    "03_03.png",
-    "03_04.png",
-    "03_05.png",
-    "03_06.png",
-    "03_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 4,
-   "frames": [
-    "04_00.png",
-    "04_01.png",
-    "04_02.png",
-    "04_03.png",
-    "04_04.png",
-    "04_05.png",
-    "04_06.png",
-    "04_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 5,
-   "frames": [
-    "05_00.png",
-    "05_01.png",
-    "05_02.png",
-    "05_03.png",
-    "05_04.png",
-    "05_05.png",
-    "05_06.png",
-    "05_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 6,
-   "frames": [
-    "06_00.png",
-    "06_01.png",
-    "06_02.png",
-    "06_03.png",
-    "06_04.png",
-    "06_05.png",
-    "06_06.png",
-    "06_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 7,
-   "frames": [
-    "07_00.png",
-    "07_01.png",
-    "07_02.png",
-    "07_03.png",
-    "07_04.png",
-    "07_05.png",
-    "07_06.png",
-    "07_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 8,
-   "frames": [
-    "08_00.png",
-    "08_01.png",
-    "08_02.png",
-    "08_03.png",
-    "08_04.png",
-    "08_05.png",
-    "08_06.png",
-    "08_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 9,
-   "frames": [
-    "09_00.png",
-    "09_01.png",
-    "09_02.png",
-    "09_03.png",
-    "09_04.png",
-    "09_05.png",
-    "09_06.png",
-    "09_07.png"
-   ],
-   "generateShadow": 0
-  }
- ]
+	"basepath" : "hiveArmada/heroes/technomancer/map/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"00_00.png",
+				"00_01.png",
+				"00_02.png",
+				"00_03.png",
+				"00_04.png",
+				"00_05.png",
+				"00_06.png",
+				"00_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 1,
+			"frames" : [
+				"01_00.png",
+				"01_01.png",
+				"01_02.png",
+				"01_03.png",
+				"01_04.png",
+				"01_05.png",
+				"01_06.png",
+				"01_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 2,
+			"frames" : [
+				"02_00.png",
+				"02_01.png",
+				"02_02.png",
+				"02_03.png",
+				"02_04.png",
+				"02_05.png",
+				"02_06.png",
+				"02_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 3,
+			"frames" : [
+				"03_00.png",
+				"03_01.png",
+				"03_02.png",
+				"03_03.png",
+				"03_04.png",
+				"03_05.png",
+				"03_06.png",
+				"03_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 4,
+			"frames" : [
+				"04_00.png",
+				"04_01.png",
+				"04_02.png",
+				"04_03.png",
+				"04_04.png",
+				"04_05.png",
+				"04_06.png",
+				"04_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 5,
+			"frames" : [
+				"05_00.png",
+				"05_01.png",
+				"05_02.png",
+				"05_03.png",
+				"05_04.png",
+				"05_05.png",
+				"05_06.png",
+				"05_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 6,
+			"frames" : [
+				"06_00.png",
+				"06_01.png",
+				"06_02.png",
+				"06_03.png",
+				"06_04.png",
+				"06_05.png",
+				"06_06.png",
+				"06_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 7,
+			"frames" : [
+				"07_00.png",
+				"07_01.png",
+				"07_02.png",
+				"07_03.png",
+				"07_04.png",
+				"07_05.png",
+				"07_06.png",
+				"07_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 8,
+			"frames" : [
+				"08_00.png",
+				"08_01.png",
+				"08_02.png",
+				"08_03.png",
+				"08_04.png",
+				"08_05.png",
+				"08_06.png",
+				"08_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 9,
+			"frames" : [
+				"09_00.png",
+				"09_01.png",
+				"09_02.png",
+				"09_03.png",
+				"09_04.png",
+				"09_05.png",
+				"09_06.png",
+				"09_07.png"
+			],
+			"generateShadow" : 0
+		}
+	]
 }

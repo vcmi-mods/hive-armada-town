@@ -1,74 +1,121 @@
 {
-	"crashCanyonRocks": {
-		"allowedTerrains": [ "crashCanyon" ],
-		"width": 2,
-		"height": 2,
-		"blockedTiles": [ 0, 1 ],
-		"animation": "hiveArmada/terrain/obstacles/rocks",
-		"foreground": true,
-		"absolute": false
+	"crashCanyonRocks" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 2,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1
+		],
+		"animation" : "hiveArmada/terrain/obstacles/rocks",
+		"foreground" : true,
+		"absolute" : false
 	},
-	"crashCanyonLedge": {
-		"allowedTerrains": [ "crashCanyon" ],
-		"width": 3,
-		"height": 2,
-		"blockedTiles": [ 0, 1, 2 ],
-		"animation": "hiveArmada/terrain/obstacles/ledge",
-		"foreground": true,
-		"absolute": false
+	"crashCanyonLedge" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 3,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1,
+			2
+		],
+		"animation" : "hiveArmada/terrain/obstacles/ledge",
+		"foreground" : true,
+		"absolute" : false
 	},
-	"crashCanyonHull": {
-		"allowedTerrains": [ "crashCanyon" ],
-		"width": 3,
-		"height": 2,
-		"blockedTiles": [ 0, 1, 2 ],
-		"animation": "hiveArmada/terrain/obstacles/hull",
-		"foreground": true,
-		"absolute": false
+	"crashCanyonHull" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 3,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1,
+			2
+		],
+		"animation" : "hiveArmada/terrain/obstacles/hull",
+		"foreground" : true,
+		"absolute" : false
 	},
-	"crashCanyonEngine": {
-		"allowedTerrains": [ "crashCanyon" ],
-		"width": 2,
-		"height": 2,
-		"blockedTiles": [ 0, 1 ],
-		"animation": "hiveArmada/terrain/obstacles/engine",
-		"foreground": true,
-		"absolute": false
+	"crashCanyonEngine" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 2,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1
+		],
+		"animation" : "hiveArmada/terrain/obstacles/engine",
+		"foreground" : true,
+		"absolute" : false
 	},
-	"crashCanyonRibs": {
-		"allowedTerrains": [ "crashCanyon" ],
-		"width": 3,
-		"height": 2,
-		"blockedTiles": [ 0, 1, 2 ],
-		"animation": "hiveArmada/terrain/obstacles/ribs",
-		"foreground": true,
-		"absolute": false
+	"crashCanyonRibs" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 3,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1,
+			2
+		],
+		"animation" : "hiveArmada/terrain/obstacles/ribs",
+		"foreground" : true,
+		"absolute" : false
 	},
-	"crashCanyonEggs": {
-		"allowedTerrains": [ "crashCanyon" ],
-		"width": 2,
-		"height": 2,
-		"blockedTiles": [ 0, 1 ],
-		"animation": "hiveArmada/terrain/obstacles/eggs",
-		"foreground": true,
-		"absolute": false
+	"crashCanyonEggs" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 2,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1
+		],
+		"animation" : "hiveArmada/terrain/obstacles/eggs",
+		"foreground" : true,
+		"absolute" : false
 	},
-	"crashCanyonGooPool": {
-		"allowedTerrains": [ "crashCanyon" ],
-		"width": 3,
-		"height": 2,
-		"blockedTiles": [ 0, 1, 2, -16, -15 ],
-		"animation": "hiveArmada/terrain/obstacles/gooPool",
-		"foreground": false,
-		"absolute": false
+	"crashCanyonGooPool" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 3,
+		"height" : 2,
+		"blockedTiles" : [
+			0,
+			1,
+			2,
+			-16,
+			-15
+		],
+		"animation" : "hiveArmada/terrain/obstacles/gooPool",
+		"foreground" : false,
+		"absolute" : false
 	},
-	"crashCanyonCrack": {
-		"allowedTerrains": [ "crashCanyon" ],
-		"width": 3,
-		"height": 1,
-		"blockedTiles": [ 0, 1, 2 ],
-		"animation": "hiveArmada/terrain/obstacles/crack",
-		"foreground": false,
-		"absolute": false
+	"crashCanyonCrack" : {
+		"allowedTerrains" : [
+			"crashCanyon"
+		],
+		"width" : 3,
+		"height" : 1,
+		"blockedTiles" : [
+			0,
+			1,
+			2
+		],
+		"animation" : "hiveArmada/terrain/obstacles/crack",
+		"foreground" : false,
+		"absolute" : false
 	}
 }

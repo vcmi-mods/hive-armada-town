@@ -3,14 +3,59 @@
 	"core:artillery" : {
 		"base" : {
 			"effects" : {
-				"turretMain" : { "type" : "BONUS_DAMAGE_CHANCE", "subtype" : "creature.plasmaTurret", "valueType" : "BASE_NUMBER" },
-				"turretAttacks" : { "type" : "HERO_GRANTS_ATTACKS", "subtype" : "creature.plasmaTurret", "valueType" : "BASE_NUMBER" },
-				"turretControl" : { "type" : "MANUAL_CONTROL", "subtype" : "creature.plasmaTurret", "val" : 100, "valueType" : "BASE_NUMBER" },
-				"turretPower" : { "type" : "BONUS_DAMAGE_PERCENTAGE", "subtype" : "creature.plasmaTurret", "val" : 100, "valueType" : "BASE_NUMBER" }
+				"turretMain" : {
+					"type" : "BONUS_DAMAGE_CHANCE",
+					"subtype" : "creature.plasmaTurret",
+					"valueType" : "BASE_NUMBER"
+				},
+				"turretAttacks" : {
+					"type" : "HERO_GRANTS_ATTACKS",
+					"subtype" : "creature.plasmaTurret",
+					"valueType" : "BASE_NUMBER"
+				},
+				"turretControl" : {
+					"type" : "MANUAL_CONTROL",
+					"subtype" : "creature.plasmaTurret",
+					"val" : 100,
+					"valueType" : "BASE_NUMBER"
+				},
+				"turretPower" : {
+					"type" : "BONUS_DAMAGE_PERCENTAGE",
+					"subtype" : "creature.plasmaTurret",
+					"val" : 100,
+					"valueType" : "BASE_NUMBER"
+				}
 			}
 		},
-		"basic" : { "effects" : { "turretMain" : { "val" : 50 }, "turretAttacks" : { "val" : 0 } } },
-		"advanced" : { "effects" : { "turretMain" : { "val" : 75 }, "turretAttacks" : { "val" : 1 } } },
-		"expert" : { "effects" : { "turretMain" : { "val" : 100 }, "turretAttacks" : { "val" : 1 } } }
+		"basic" : {
+			"effects" : {
+				"turretMain" : {
+					"val" : 50
+				},
+				"turretAttacks" : {
+					"val" : 0
+				}
+			}
+		},
+		"advanced" : {
+			"effects" : {
+				"turretMain" : {
+					"val" : 75
+				},
+				"turretAttacks" : {
+					"val" : 1
+				}
+			}
+		},
+		"expert" : {
+			"effects" : {
+				"turretMain" : {
+					"val" : 100
+				},
+				"turretAttacks" : {
+					"val" : 1
+				}
+			}
+		}
 	}
 }

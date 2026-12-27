@@ -1,85 +1,85 @@
 {
- "basepath": "hiveArmada/heroes/tati/battle/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "00_00.png",
-    "00_01.png",
-    "00_02.png",
-    "00_03.png",
-    "00_04.png",
-    "00_05.png",
-    "00_06.png",
-    "00_07.png",
-    "00_08.png",
-    "00_09.png",
-    "00_10.png",
-    "00_11.png",
-    "00_12.png",
-    "00_13.png",
-    "00_14.png",
-    "00_15.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 1,
-   "frames": [
-    "01_00.png",
-    "01_01.png",
-    "01_02.png",
-    "01_03.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 2,
-   "frames": [
-    "02_00.png",
-    "02_01.png",
-    "02_02.png",
-    "02_03.png",
-    "02_04.png",
-    "02_05.png",
-    "02_06.png",
-    "02_07.png",
-    "02_08.png",
-    "02_09.png",
-    "02_10.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 3,
-   "frames": [
-    "03_00.png",
-    "03_01.png",
-    "03_02.png",
-    "03_03.png",
-    "03_04.png",
-    "03_05.png",
-    "03_06.png",
-    "03_07.png",
-    "03_08.png",
-    "03_09.png",
-    "03_10.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 4,
-   "frames": [
-    "04_00.png",
-    "04_01.png",
-    "04_02.png",
-    "04_03.png",
-    "04_04.png",
-    "04_05.png",
-    "04_06.png",
-    "04_07.png"
-   ],
-   "generateShadow": 0
-  }
- ]
+	"basepath" : "hiveArmada/heroes/tati/battle/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"00_00.png",
+				"00_01.png",
+				"00_02.png",
+				"00_03.png",
+				"00_04.png",
+				"00_05.png",
+				"00_06.png",
+				"00_07.png",
+				"00_08.png",
+				"00_09.png",
+				"00_10.png",
+				"00_11.png",
+				"00_12.png",
+				"00_13.png",
+				"00_14.png",
+				"00_15.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 1,
+			"frames" : [
+				"01_00.png",
+				"01_01.png",
+				"01_02.png",
+				"01_03.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 2,
+			"frames" : [
+				"02_00.png",
+				"02_01.png",
+				"02_02.png",
+				"02_03.png",
+				"02_04.png",
+				"02_05.png",
+				"02_06.png",
+				"02_07.png",
+				"02_08.png",
+				"02_09.png",
+				"02_10.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 3,
+			"frames" : [
+				"03_00.png",
+				"03_01.png",
+				"03_02.png",
+				"03_03.png",
+				"03_04.png",
+				"03_05.png",
+				"03_06.png",
+				"03_07.png",
+				"03_08.png",
+				"03_09.png",
+				"03_10.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 4,
+			"frames" : [
+				"04_00.png",
+				"04_01.png",
+				"04_02.png",
+				"04_03.png",
+				"04_04.png",
+				"04_05.png",
+				"04_06.png",
+				"04_07.png"
+			],
+			"generateShadow" : 0
+		}
+	]
 }

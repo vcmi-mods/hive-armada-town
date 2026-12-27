@@ -1,110 +1,110 @@
 {
- "basepath": "hiveArmada/heroes/hunter/map/",
- "sequences": [
-  {
-   "group": 0,
-   "frames": [
-    "00_00.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 1,
-   "frames": [
-    "01_00.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 2,
-   "frames": [
-    "02_00.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 3,
-   "frames": [
-    "03_00.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 4,
-   "frames": [
-    "04_00.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 5,
-   "frames": [
-    "05_00.png",
-    "05_01.png",
-    "05_02.png",
-    "05_03.png",
-    "05_04.png",
-    "05_05.png",
-    "05_06.png",
-    "05_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 6,
-   "frames": [
-    "06_00.png",
-    "06_01.png",
-    "06_02.png",
-    "06_03.png",
-    "06_04.png",
-    "06_05.png",
-    "06_06.png",
-    "06_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 7,
-   "frames": [
-    "07_00.png",
-    "07_01.png",
-    "07_02.png",
-    "07_03.png",
-    "07_04.png",
-    "07_05.png",
-    "07_06.png",
-    "07_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 8,
-   "frames": [
-    "08_00.png",
-    "08_01.png",
-    "08_02.png",
-    "08_03.png",
-    "08_04.png",
-    "08_05.png",
-    "08_06.png",
-    "08_07.png"
-   ],
-   "generateShadow": 0
-  },
-  {
-   "group": 9,
-   "frames": [
-    "09_00.png",
-    "09_01.png",
-    "09_02.png",
-    "09_03.png",
-    "09_04.png",
-    "09_05.png",
-    "09_06.png",
-    "09_07.png"
-   ],
-   "generateShadow": 0
-  }
- ]
+	"basepath" : "hiveArmada/heroes/hunter/map/",
+	"sequences" : [
+		{
+			"group" : 0,
+			"frames" : [
+				"00_00.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 1,
+			"frames" : [
+				"01_00.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 2,
+			"frames" : [
+				"02_00.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 3,
+			"frames" : [
+				"03_00.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 4,
+			"frames" : [
+				"04_00.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 5,
+			"frames" : [
+				"05_00.png",
+				"05_01.png",
+				"05_02.png",
+				"05_03.png",
+				"05_04.png",
+				"05_05.png",
+				"05_06.png",
+				"05_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 6,
+			"frames" : [
+				"06_00.png",
+				"06_01.png",
+				"06_02.png",
+				"06_03.png",
+				"06_04.png",
+				"06_05.png",
+				"06_06.png",
+				"06_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 7,
+			"frames" : [
+				"07_00.png",
+				"07_01.png",
+				"07_02.png",
+				"07_03.png",
+				"07_04.png",
+				"07_05.png",
+				"07_06.png",
+				"07_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 8,
+			"frames" : [
+				"08_00.png",
+				"08_01.png",
+				"08_02.png",
+				"08_03.png",
+				"08_04.png",
+				"08_05.png",
+				"08_06.png",
+				"08_07.png"
+			],
+			"generateShadow" : 0
+		},
+		{
+			"group" : 9,
+			"frames" : [
+				"09_00.png",
+				"09_01.png",
+				"09_02.png",
+				"09_03.png",
+				"09_04.png",
+				"09_05.png",
+				"09_06.png",
+				"09_07.png"
+			],
+			"generateShadow" : 0
+		}
+	]
 }

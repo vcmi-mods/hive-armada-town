@@ -2,7 +2,16 @@
 	// See-through look of a cloaked Hunter. It stays for as long as the effect of the spell "huntersCloak" lasts.
 	"colorMuxers" : {
 		"huntersCloak" : [
-			{ "time" : 0.0, "color" : [ 0.35, 0.75, 1.0, 0.55 ], "alpha" : 0.45 }
+			{
+				"time" : 0.0,
+				"color" : [
+					0.35,
+					0.75,
+					1.0,
+					0.55
+				],
+				"alpha" : 0.45
+			}
 		]
 	}
 }

@@ -1,6 +1,6 @@
 {
-	"hive-armada:hive-armada": {
-		"nativeTerrain": [
+	"hive-armada:hive-armada" : {
+		"nativeTerrain" : [
 			"hive-armada:crashCanyon"
 		]
 	}

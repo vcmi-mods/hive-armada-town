@@ -1,9 +1,9 @@
 {
-	"basepath": "hiveArmada/terrain/crashCanyon/",
-	"sequences": [
+	"basepath" : "hiveArmada/terrain/crashCanyon/",
+	"sequences" : [
 		{
-			"group": 0,
-			"frames": [
+			"group" : 0,
+			"frames" : [
 				"000.png",
 				"001.png",
 				"002.png",

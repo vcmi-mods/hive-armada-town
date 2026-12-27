@@ -1,44 +1,152 @@
 {
 	"cloakedHunter" : {
-		"name" : { "singular" : "Cloaked Hunter", "plural" : "Cloaked Hunters" },
+		"name" : {
+			"singular" : "Cloaked Hunter",
+			"plural" : "Cloaked Hunters"
+		},
 		"description" : "A tall armoured hunter in a tusked mask, hidden by a light-bending cloak. Until it strikes, or for 3 rounds, no enemy can attack it.",
 		"faction" : "hive-armada",
 		"level" : 4,
 		"attack" : 11,
 		"defense" : 9,
-		"damage" : { "min" : 6, "max" : 9 },
+		"damage" : {
+			"min" : 6,
+			"max" : 9
+		},
 		"hitPoints" : 32,
 		"speed" : 6,
 		"growth" : 4,
-		"cost" : { "gold" : 330 },
+		"cost" : {
+			"gold" : 330
+		},
 		"aiValue" : 500,
 		"fightValue" : 455,
-		"advMapAmount" : { "min" : 10, "max" : 20 },
-		"upgrades" : [ "elderHunter" ],
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 20
+		},
+		"upgrades" : [
+			"elderHunter"
+		],
 		"abilities" : {
 			"cloak" : {
-				"type" : "ENCHANTED", "subtype" : "spell.huntersCloak", "val" : 0, "icon" : "hiveArmada/abilities/cloak.png",
+				"type" : "ENCHANTED",
+				"subtype" : "spell.huntersCloak",
+				"val" : 0,
+				"icon" : "hiveArmada/abilities/cloak.png",
 				"description" : "{Cloak}\nCannot be attacked or cursed. Ends after its first attack, or after 3 rounds.",
-				"limiters" : [ "noneOf",
-					{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloakUsed" },
-					{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloakSpent" },
-					{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.clone" } ]
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.huntersCloakUsed"
+					},
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.huntersCloakSpent"
+					},
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.clone"
+					}
+				]
 			},
-			"cloakUsed" : { "type" : "ENCHANTED", "subtype" : "spell.huntersCloakUsed", "val" : 0, "hidden" : true },
+			"cloakUsed" : {
+				"type" : "ENCHANTED",
+				"subtype" : "spell.huntersCloakUsed",
+				"val" : 0,
+				"hidden" : true
+			},
 			"cloakFaded" : {
-				"type" : "ENCHANTED", "subtype" : "spell.huntersCloakFaded", "val" : 0, "hidden" : true,
-				"limiters" : [ "allOf",
-					{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloakSpent" },
-					[ "noneOf", { "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloak" }, { "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloakFaded" }, { "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.clone" } ] ]
+				"type" : "ENCHANTED",
+				"subtype" : "spell.huntersCloakFaded",
+				"val" : 0,
+				"hidden" : true,
+				"limiters" : [
+					"allOf",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.huntersCloakSpent"
+					},
+					[
+						"noneOf",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "spell.huntersCloak"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "spell.huntersCloakFaded"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "spell.clone"
+						}
+					]
+				]
 			},
-			"cloakSpent" : { "type" : "ENCHANTED", "subtype" : "spell.huntersCloakSpent", "val" : 0, "hidden" : true },
+			"cloakSpent" : {
+				"type" : "ENCHANTED",
+				"subtype" : "spell.huntersCloakSpent",
+				"val" : 0,
+				"hidden" : true
+			},
 			"cloakLastStrike" : {
-				"type" : "ON_COMBAT_EVENT", "subtype" : "combatEventBeforeAttack", "hidden" : true,
-				"addInfo" : { "effect" : [ { "action" : "bonus", "targetEnemy" : false, "bonus" : { "type" : "BLOCKS_RETALIATION", "duration" : [ "STACK_GETS_TURN", "N_TURNS" ], "turns" : 1, "hidden" : true } },
-					{ "action" : "bonus", "targetEnemy" : false, "bonus" : { "type" : "STACKS_SPEED", "val" : 0, "duration" : "ONE_BATTLE", "sourceType" : "SPELL_EFFECT", "sourceID" : "spell.huntersCloakFaded", "hidden" : true } } ] },
-				"limiters" : [ { "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloak" } ]
+				"type" : "ON_COMBAT_EVENT",
+				"subtype" : "combatEventBeforeAttack",
+				"hidden" : true,
+				"addInfo" : {
+					"effect" : [
+						{
+							"action" : "bonus",
+							"targetEnemy" : false,
+							"bonus" : {
+								"type" : "BLOCKS_RETALIATION",
+								"duration" : [
+									"STACK_GETS_TURN",
+									"N_TURNS"
+								],
+								"turns" : 1,
+								"hidden" : true
+							}
+						},
+						{
+							"action" : "bonus",
+							"targetEnemy" : false,
+							"bonus" : {
+								"type" : "STACKS_SPEED",
+								"val" : 0,
+								"duration" : "ONE_BATTLE",
+								"sourceType" : "SPELL_EFFECT",
+								"sourceID" : "spell.huntersCloakFaded",
+								"hidden" : true
+							}
+						}
+					]
+				},
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.huntersCloak"
+					}
+				]
 			},
-			"cloakShownAtStart" : { "type" : "OPENING_BATTLE_SPELL", "subtype" : "spell.huntersCloak", "val" : 1, "addInfo" : 1, "propagator" : "BATTLE_WIDE", "hidden" : true }
+			"cloakShownAtStart" : {
+				"type" : "OPENING_BATTLE_SPELL",
+				"subtype" : "spell.huntersCloak",
+				"val" : 1,
+				"addInfo" : 1,
+				"propagator" : "BATTLE_WIDE",
+				"hidden" : true
+			}
 		},
 		"graphics" : {
 			"animation" : "hiveArmada/cloakedHunter/battle",
@@ -48,57 +156,183 @@
 			"iconLarge" : "hiveArmada/cloakedHunter/icon_large.png",
 			"iconSmall" : "hiveArmada/cloakedHunter/icon_small.png",
 			"timeBetweenFidgets" : 1.0,
-			"animationTime" : { "walk" : 1.05, "idle" : 10.0, "attack" : 1.0 }
+			"animationTime" : {
+				"walk" : 1.05,
+				"idle" : 10.0,
+				"attack" : 1.0
+			}
 		},
-		"sound" : { "attack" : "hiveArmada/cloakedHunter/attack.ogg", "defend" : "hiveArmada/cloakedHunter/defend.ogg", "killed" : "hiveArmada/cloakedHunter/killed.ogg", "move" : "hiveArmada/cloakedHunter/move.wav", "wince" : "hiveArmada/cloakedHunter/wince.ogg" }
+		"sound" : {
+			"attack" : "hiveArmada/cloakedHunter/attack.ogg",
+			"defend" : "hiveArmada/cloakedHunter/defend.ogg",
+			"killed" : "hiveArmada/cloakedHunter/killed.ogg",
+			"move" : "hiveArmada/cloakedHunter/move.wav",
+			"wince" : "hiveArmada/cloakedHunter/wince.ogg"
+		}
 	},
 	"elderHunter" : {
-		"name" : { "singular" : "Elder Hunter", "plural" : "Elder Hunters" },
+		"name" : {
+			"singular" : "Elder Hunter",
+			"plural" : "Elder Hunters"
+		},
 		"description" : "A veteran of a hundred hunts, hung with trophy skulls. Cloaked until its first strike, or for 3 rounds. Deadliest when it strikes from behind.",
 		"faction" : "hive-armada",
 		"level" : 4,
 		"attack" : 13,
 		"defense" : 11,
-		"damage" : { "min" : 7, "max" : 10 },
+		"damage" : {
+			"min" : 7,
+			"max" : 10
+		},
 		"hitPoints" : 37,
 		"speed" : 7,
 		"growth" : 4,
-		"cost" : { "gold" : 450 },
+		"cost" : {
+			"gold" : 450
+		},
 		"aiValue" : 700,
 		"fightValue" : 600,
-		"advMapAmount" : { "min" : 10, "max" : 16 },
+		"advMapAmount" : {
+			"min" : 10,
+			"max" : 16
+		},
 		"abilities" : {
 			"cloak" : {
-				"type" : "ENCHANTED", "subtype" : "spell.huntersCloak", "val" : 0, "icon" : "hiveArmada/abilities/cloak.png",
+				"type" : "ENCHANTED",
+				"subtype" : "spell.huntersCloak",
+				"val" : 0,
+				"icon" : "hiveArmada/abilities/cloak.png",
 				"description" : "{Cloak}\nCannot be attacked or cursed. Ends after its first attack, or after 3 rounds.",
-				"limiters" : [ "noneOf",
-					{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloakUsed" },
-					{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloakSpent" },
-					{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.clone" } ]
+				"limiters" : [
+					"noneOf",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.huntersCloakUsed"
+					},
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.huntersCloakSpent"
+					},
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.clone"
+					}
+				]
 			},
-			"cloakUsed" : { "type" : "ENCHANTED", "subtype" : "spell.huntersCloakUsed", "val" : 0, "hidden" : true },
+			"cloakUsed" : {
+				"type" : "ENCHANTED",
+				"subtype" : "spell.huntersCloakUsed",
+				"val" : 0,
+				"hidden" : true
+			},
 			"cloakFaded" : {
-				"type" : "ENCHANTED", "subtype" : "spell.huntersCloakFaded", "val" : 0, "hidden" : true,
-				"limiters" : [ "allOf",
-					{ "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloakSpent" },
-					[ "noneOf", { "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloak" }, { "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloakFaded" }, { "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.clone" } ] ]
+				"type" : "ENCHANTED",
+				"subtype" : "spell.huntersCloakFaded",
+				"val" : 0,
+				"hidden" : true,
+				"limiters" : [
+					"allOf",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.huntersCloakSpent"
+					},
+					[
+						"noneOf",
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "spell.huntersCloak"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "spell.huntersCloakFaded"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType" : "SPELL_EFFECT",
+							"bonusSourceID" : "spell.clone"
+						}
+					]
+				]
 			},
-			"cloakSpent" : { "type" : "ENCHANTED", "subtype" : "spell.huntersCloakSpent", "val" : 0, "hidden" : true },
+			"cloakSpent" : {
+				"type" : "ENCHANTED",
+				"subtype" : "spell.huntersCloakSpent",
+				"val" : 0,
+				"hidden" : true
+			},
 			"cloakLastStrike" : {
-				"type" : "ON_COMBAT_EVENT", "subtype" : "combatEventBeforeAttack", "icon" : "hiveArmada/abilities/backAttack.png",
+				"type" : "ON_COMBAT_EVENT",
+				"subtype" : "combatEventBeforeAttack",
+				"icon" : "hiveArmada/abilities/backAttack.png",
 				"description" : "{Back attack}\nDeals 50% more damage when attacking from behind.",
-				"addInfo" : { "effect" : [ { "action" : "bonus", "targetEnemy" : false, "bonus" : { "type" : "BLOCKS_RETALIATION", "duration" : [ "STACK_GETS_TURN", "N_TURNS" ], "turns" : 1, "hidden" : true } },
-					{ "action" : "bonus", "targetEnemy" : false, "bonus" : { "type" : "STACKS_SPEED", "val" : 0, "duration" : "ONE_BATTLE", "sourceType" : "SPELL_EFFECT", "sourceID" : "spell.huntersCloakFaded", "hidden" : true } } ] },
-				"limiters" : [ { "type" : "HAS_ANOTHER_BONUS_LIMITER", "bonusSourceType" : "SPELL_EFFECT", "bonusSourceID" : "spell.huntersCloak" } ]
+				"addInfo" : {
+					"effect" : [
+						{
+							"action" : "bonus",
+							"targetEnemy" : false,
+							"bonus" : {
+								"type" : "BLOCKS_RETALIATION",
+								"duration" : [
+									"STACK_GETS_TURN",
+									"N_TURNS"
+								],
+								"turns" : 1,
+								"hidden" : true
+							}
+						},
+						{
+							"action" : "bonus",
+							"targetEnemy" : false,
+							"bonus" : {
+								"type" : "STACKS_SPEED",
+								"val" : 0,
+								"duration" : "ONE_BATTLE",
+								"sourceType" : "SPELL_EFFECT",
+								"sourceID" : "spell.huntersCloakFaded",
+								"hidden" : true
+							}
+						}
+					]
+				},
+				"limiters" : [
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType" : "SPELL_EFFECT",
+						"bonusSourceID" : "spell.huntersCloak"
+					}
+				]
 			},
-			"cloakShownAtStart" : { "type" : "OPENING_BATTLE_SPELL", "subtype" : "spell.huntersCloak", "val" : 1, "addInfo" : 1, "propagator" : "BATTLE_WIDE", "hidden" : true },
+			"cloakShownAtStart" : {
+				"type" : "OPENING_BATTLE_SPELL",
+				"subtype" : "spell.huntersCloak",
+				"val" : 1,
+				"addInfo" : 1,
+				"propagator" : "BATTLE_WIDE",
+				"hidden" : true
+			},
 			"backAttack" : {
 				"type" : "ON_COMBAT_EVENT",
 				"subtype" : "combatEventBeforeAttack",
 				"icon" : "hiveArmada/abilities/backAttack.png",
 				"description" : "{Back attack}\nDeals 50% more damage when attacking from behind.",
 				"addInfo" : {
-					"effect" : [ { "action" : "bonus", "targetEnemy" : true, "bonus" : { "type" : "VULNERABLE_FROM_BACK", "val" : 50, "duration" : "UNTIL_BEING_ATTACKED" } } ]
+					"effect" : [
+						{
+							"action" : "bonus",
+							"targetEnemy" : true,
+							"bonus" : {
+								"type" : "VULNERABLE_FROM_BACK",
+								"val" : 50,
+								"duration" : "UNTIL_BEING_ATTACKED"
+							}
+						}
+					]
 				}
 			}
 		},
@@ -110,8 +344,18 @@
 			"iconLarge" : "hiveArmada/elderHunter/icon_large.png",
 			"iconSmall" : "hiveArmada/elderHunter/icon_small.png",
 			"timeBetweenFidgets" : 1.0,
-			"animationTime" : { "walk" : 1.05, "idle" : 10.0, "attack" : 1.0 }
+			"animationTime" : {
+				"walk" : 1.05,
+				"idle" : 10.0,
+				"attack" : 1.0
+			}
 		},
-		"sound" : { "attack" : "hiveArmada/elderHunter/attack.ogg", "defend" : "hiveArmada/elderHunter/defend.ogg", "killed" : "hiveArmada/elderHunter/killed.ogg", "move" : "hiveArmada/elderHunter/move.wav", "wince" : "hiveArmada/elderHunter/wince.ogg" }
+		"sound" : {
+			"attack" : "hiveArmada/elderHunter/attack.ogg",
+			"defend" : "hiveArmada/elderHunter/defend.ogg",
+			"killed" : "hiveArmada/elderHunter/killed.ogg",
+			"move" : "hiveArmada/elderHunter/move.wav",
+			"wince" : "hiveArmada/elderHunter/wince.ogg"
+		}
 	}
 }

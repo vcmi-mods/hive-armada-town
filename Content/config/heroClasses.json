@@ -5,9 +5,24 @@
 		"affinity" : "might",
 		"commander" : "orcChieftain",
 		"defaultTavern" : 5,
-		"primarySkills" : { "attack" : 3, "defence" : 1, "spellpower" : 1, "knowledge" : 1 },
-		"lowLevelChance" : { "attack" : 45, "defence" : 35, "spellpower" : 10, "knowledge" : 10 },
-		"highLevelChance" : { "attack" : 30, "defence" : 30, "spellpower" : 20, "knowledge" : 20 },
+		"primarySkills" : {
+			"attack" : 3,
+			"defence" : 1,
+			"spellpower" : 1,
+			"knowledge" : 1
+		},
+		"lowLevelChance" : {
+			"attack" : 45,
+			"defence" : 35,
+			"spellpower" : 10,
+			"knowledge" : 10
+		},
+		"highLevelChance" : {
+			"attack" : 30,
+			"defence" : 30,
+			"spellpower" : 20,
+			"knowledge" : 20
+		},
 		"secondarySkills" : {
 			"pathfinding" : 8,
 			"archery" : 10,
@@ -38,9 +53,31 @@
 			"resistance" : 6,
 			"firstAid" : 3
 		},
-		"tavern" : { "castle" : 4, "rampart" : 4, "tower" : 5, "inferno" : 6, "necropolis" : 5, "dungeon" : 6, "stronghold" : 6, "fortress" : 6, "conflux" : 4 },
-		"mapObject" : { "templates" : { "default" : { "animation" : "hiveArmada/heroes/hunter/map", "editorAnimation" : "hiveArmada/heroes/hunter/editor" } } },
-		"animation" : { "battle" : { "male" : "hiveArmada/heroes/hunter/battle_m", "female" : "hiveArmada/heroes/hunter/battle_f" } }
+		"tavern" : {
+			"castle" : 4,
+			"rampart" : 4,
+			"tower" : 5,
+			"inferno" : 6,
+			"necropolis" : 5,
+			"dungeon" : 6,
+			"stronghold" : 6,
+			"fortress" : 6,
+			"conflux" : 4
+		},
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "hiveArmada/heroes/hunter/map",
+					"editorAnimation" : "hiveArmada/heroes/hunter/editor"
+				}
+			}
+		},
+		"animation" : {
+			"battle" : {
+				"male" : "hiveArmada/heroes/hunter/battle_m",
+				"female" : "hiveArmada/heroes/hunter/battle_f"
+			}
+		}
 	},
 	"technomancer" : {
 		"name" : "Technomancer",
@@ -48,9 +85,24 @@
 		"affinity" : "magic",
 		"commander" : "archMage",
 		"defaultTavern" : 5,
-		"primarySkills" : { "attack" : 0, "defence" : 1, "spellpower" : 2, "knowledge" : 2 },
-		"lowLevelChance" : { "attack" : 10, "defence" : 15, "spellpower" : 35, "knowledge" : 40 },
-		"highLevelChance" : { "attack" : 20, "defence" : 20, "spellpower" : 30, "knowledge" : 30 },
+		"primarySkills" : {
+			"attack" : 0,
+			"defence" : 1,
+			"spellpower" : 2,
+			"knowledge" : 2
+		},
+		"lowLevelChance" : {
+			"attack" : 10,
+			"defence" : 15,
+			"spellpower" : 35,
+			"knowledge" : 40
+		},
+		"highLevelChance" : {
+			"attack" : 20,
+			"defence" : 20,
+			"spellpower" : 30,
+			"knowledge" : 30
+		},
 		"secondarySkills" : {
 			"pathfinding" : 3,
 			"archery" : 3,
@@ -81,8 +133,30 @@
 			"resistance" : 2,
 			"firstAid" : 5
 		},
-		"tavern" : { "castle" : 4, "rampart" : 4, "tower" : 6, "inferno" : 5, "necropolis" : 6, "dungeon" : 6, "stronghold" : 4, "fortress" : 5, "conflux" : 6 },
-		"mapObject" : { "templates" : { "default" : { "animation" : "hiveArmada/heroes/technomancer/map", "editorAnimation" : "hiveArmada/heroes/technomancer/editor" } } },
-		"animation" : { "battle" : { "male" : "hiveArmada/heroes/technomancer/battle_m", "female" : "hiveArmada/heroes/technomancer/battle_f" } }
+		"tavern" : {
+			"castle" : 4,
+			"rampart" : 4,
+			"tower" : 6,
+			"inferno" : 5,
+			"necropolis" : 6,
+			"dungeon" : 6,
+			"stronghold" : 4,
+			"fortress" : 5,
+			"conflux" : 6
+		},
+		"mapObject" : {
+			"templates" : {
+				"default" : {
+					"animation" : "hiveArmada/heroes/technomancer/map",
+					"editorAnimation" : "hiveArmada/heroes/technomancer/editor"
+				}
+			}
+		},
+		"animation" : {
+			"battle" : {
+				"male" : "hiveArmada/heroes/technomancer/battle_m",
+				"female" : "hiveArmada/heroes/technomancer/battle_f"
+			}
+		}
 	}
 }
