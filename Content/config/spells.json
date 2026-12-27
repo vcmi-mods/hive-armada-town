@@ -398,7 +398,7 @@
 									"UNTIL_OWN_ATTACK",
 									"N_TURNS"
 								],
-								"turns" : 4
+								"turns" : 3
 							},
 							"untouchable" : {
 								"type" : "INVINCIBLE",
@@ -406,7 +406,7 @@
 									"UNTIL_OWN_ATTACK",
 									"N_TURNS"
 								],
-								"turns" : 4
+								"turns" : 3
 							}
 						}
 					}

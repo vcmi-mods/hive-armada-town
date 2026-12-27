@@ -29,6 +29,11 @@
 		"doubleWide" : true,
 		"shots" : 24,
 		"abilities" : {
+			"heroAttackDamage" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "ballistaDamage",
+				"val" : 1
+			},
 			"siegeWeapon" : {
 				"type" : "SIEGE_WEAPON"
 			},
