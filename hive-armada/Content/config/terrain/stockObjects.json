@@ -1,0 +1,836 @@
+{
+	"core:pandoraBox": {
+		"types": {
+			"object": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVA0128.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:campfire": {
+		"types": {
+			"campfire": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "adcfra.def",
+						"visitableFrom": [
+							"+++",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"A"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:cartographer": {
+		"types": {
+			"cartographerLand": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXmaps0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"VV",
+							"AB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:swanPond": {
+		"types": {
+			"swanPond": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVSclvd0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:creatureBank": {
+		"types": {
+			"medusaStore": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXbnk50.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"AB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:corpse": {
+		"types": {
+			"corpse": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXskds0.def",
+						"visitableFrom": [
+							"+++",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:faerieRing": {
+		"types": {
+			"faerieRing": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVSring0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:fountainOfFortune": {
+		"types": {
+			"fountainOfFortune": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVSfntn0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:fountainOfYouth": {
+		"types": {
+			"fountainOfYouth": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXfyth0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VBA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:gardenOfRevelation": {
+		"types": {
+			"gardenOfRevelation": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVSgrdn0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:hillFort": {
+		"types": {
+			"object": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXhild0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:leanTo": {
+		"types": {
+			"leanTo": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMlean0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"BA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:lighthouse": {
+		"types": {
+			"lighthouse": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXlths0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"VVV",
+							"VVA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:magicSpring": {
+		"types": {
+			"magicSpring": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXmags0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:magicWell": {
+		"types": {
+			"magicWell": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXwelr0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:mine": {
+		"types": {
+			"sawmill": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMsawr0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVVVV",
+							"VVVBB",
+							"VBBAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			},
+			"alchemistLab": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMalch0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			},
+			"orePit": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMorro0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"BBB",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			},
+			"sulfurDune": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMsulf0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			},
+			"crystalCavern": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMcrrf0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			},
+			"gemPond": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMgerf0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"BBB",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			},
+			"goldMine": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMgorf0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			},
+			"abandoned": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXabnd0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVVV",
+							"VBAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:mysticalGarden": {
+		"types": {
+			"mysticalGarden": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVTmyst0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:oasis": {
+		"types": {
+			"oasis": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXosis0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:redwoodObservatory": {
+		"types": {
+			"redwoodObservatory": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AvXRedW.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:pillarOfFire": {
+		"types": {
+			"pillarOfFire": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXpllr0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"VV",
+							"VA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:pyramid": {
+		"types": {
+			"pyramid": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXprmd0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VV",
+							"BA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:crypt": {
+		"types": {
+			"crypt": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXgyne0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:sign": {
+		"types": {
+			"object": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXsnds0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"A"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:stables": {
+		"types": {
+			"stables": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXstbl0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:tradingPostDUPLICATE": {
+		"types": {
+			"object": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXpstr0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:treeOfKnowledge": {
+		"types": {
+			"treeOfKnowledge": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXtrek0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:wagon": {
+		"types": {
+			"wagon": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVTwagn0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:waterWheel": {
+		"types": {
+			"waterWheel": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVMwwhl0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BBB",
+							"BBA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:wateringHole": {
+		"types": {
+			"wateringHole": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXwtrh0.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVVV",
+							"AAAA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:tradingPost": {
+		"types": {
+			"object": {
+				"templates": {
+					"crashCanyon": {
+						"animation": "AVXpsSn.def",
+						"visitableFrom": [
+							"---",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VVV",
+							"VBA"
+						],
+						"allowedTerrains": [
+							"crashCanyon"
+						]
+					}
+				}
+			}
+		}
+	}
+}

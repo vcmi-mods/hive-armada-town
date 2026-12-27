@@ -1,0 +1,101 @@
+{
+	"bigSlug" : {
+		"name" : { "singular" : "Big Slug", "plural" : "Big Slugs" },
+		"description" : "A bloated alien slug that drags itself across the battlefield. Allied troops fight harder under its gaze.",
+		"faction" : "hive-armada",
+		"level" : 3,
+		"attack" : 8,
+		"defense" : 9,
+		"damage" : { "min" : 3, "max" : 6 },
+		"hitPoints" : 30,
+		"speed" : 4,
+		"growth" : 7,
+		"cost" : { "gold" : 220 },
+		"aiValue" : 360,
+		"fightValue" : 320,
+		"advMapAmount" : { "min" : 12, "max" : 25 },
+		"upgrades" : [ "duneDon" ],
+		"doubleWide" : true,
+		"abilities" : {
+			"attackAura" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "primarySkill.attack",
+				"val" : 20,
+				"valueType" : "PERCENT_TO_ALL",
+				"propagator" : "ARMY",
+				"limiters" : [ "CREATURES_ONLY" ],
+				"stacking" : "hiveArmadaSlugAttack",
+				"icon" : "hiveArmada/abilities/slugOrders.png",
+				"description" : "Crime lord's orders: +20% attack"
+			}
+		},
+		"graphics" : {
+			"animation" : "hiveArmada/bigSlug/battle",
+			"map" : "hiveArmada/bigSlug/map",
+			"mapAttackFromLeft" : "hiveArmada/bigSlug/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/bigSlug/map_attack_right.png",
+			"iconLarge" : "hiveArmada/bigSlug/icon_large.png",
+			"iconSmall" : "hiveArmada/bigSlug/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.0, "idle" : 10.0, "attack" : 1.0 }
+		},
+		"sound" : { "attack" : "hiveArmada/bigSlug/attack.ogg", "defend" : "hiveArmada/bigSlug/defend.ogg", "killed" : "hiveArmada/bigSlug/killed.ogg", "move" : "hiveArmada/bigSlug/move.wav", "wince" : "hiveArmada/bigSlug/wince.ogg" }
+	},
+	"duneDon" : {
+		"name" : { "singular" : "The Dune Don", "plural" : "Dune Dons" },
+		"description" : "The crime lord itself, dripping with gold rings. Hookah haze rolls over the enemy lines.",
+		"faction" : "hive-armada",
+		"level" : 3,
+		"attack" : 9,
+		"defense" : 10,
+		"damage" : { "min" : 4, "max" : 6 },
+		"hitPoints" : 35,
+		"speed" : 5,
+		"growth" : 7,
+		"cost" : { "gold" : 300 },
+		"aiValue" : 480,
+		"fightValue" : 380,
+		"advMapAmount" : { "min" : 12, "max" : 20 },
+		"doubleWide" : true,
+		"abilities" : {
+			"attackAura" : {
+				"type" : "PRIMARY_SKILL",
+				"subtype" : "primarySkill.attack",
+				"val" : 20,
+				"valueType" : "PERCENT_TO_ALL",
+				"propagator" : "ARMY",
+				"limiters" : [ "CREATURES_ONLY" ],
+				"stacking" : "hiveArmadaSlugAttack",
+				"icon" : "hiveArmada/abilities/slugOrders.png",
+				"description" : "Crime lord's orders: +20% attack"
+			},
+			"slowsEnemies" : {
+				"type" : "STACKS_SPEED",
+				"val" : -20,
+				"valueType" : "PERCENT_TO_ALL",
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [ "OPPOSITE_SIDE" ],
+				"stacking" : "hiveArmadaSlugSlow"
+			},
+			"hazeText" : {
+				"type" : "SIGHT_RADIUS",
+				"val" : 0,
+				"propagator" : "BATTLE_WIDE",
+				"icon" : "hiveArmada/abilities/hookahHaze.png",
+				"description" : "{Hookah haze}\nEnemies are 20% slower."
+			}
+		},
+		"graphics" : {
+			"animation" : "hiveArmada/duneDon/battle",
+			"map" : "hiveArmada/duneDon/map",
+			"mapAttackFromLeft" : "hiveArmada/duneDon/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/duneDon/map_attack_right.png",
+			"iconLarge" : "hiveArmada/duneDon/icon_large.png",
+			"iconSmall" : "hiveArmada/duneDon/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.0, "idle" : 10.0, "attack" : 1.0 }
+		},
+		"sound" : { "attack" : "hiveArmada/duneDon/attack.ogg", "defend" : "hiveArmada/duneDon/defend.ogg", "killed" : "hiveArmada/duneDon/killed.ogg", "move" : "hiveArmada/duneDon/move.wav", "wince" : "hiveArmada/duneDon/wince.ogg" }
+	}
+}

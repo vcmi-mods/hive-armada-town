@@ -1,0 +1,73 @@
+{
+	"droid" : {
+		"name" : { "singular" : "Droid", "plural" : "Droids" },
+		"description" : "A hulking ship-security robot with two arm cannons.",
+		"faction" : "hive-armada",
+		"level" : 5,
+		"attack" : 12,
+		"defense" : 9,
+		"damage" : { "min" : 9, "max" : 11 },
+		"hitPoints" : 35,
+		"speed" : 4,
+		"growth" : 3,
+		"cost" : { "gold" : 380 },
+		"aiValue" : 490,
+		"fightValue" : 480,
+		"advMapAmount" : { "min" : 8, "max" : 16 },
+		"upgrades" : [ "battleDroid" ],
+		"shots" : 12,
+		"abilities" : { "shooter" : { "type" : "SHOOTER" } },
+		"graphics" : {
+			"animation" : "hiveArmada/droid/battle",
+			"map" : "hiveArmada/droid/map",
+			"mapAttackFromLeft" : "hiveArmada/droid/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/droid/map_attack_right.png",
+			"iconLarge" : "hiveArmada/droid/icon_large.png",
+			"iconSmall" : "hiveArmada/droid/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.2, "idle" : 10.0, "attack" : 1.0 },
+			"missile" : {
+				"projectile" : "hiveArmada/projectiles/plasma",
+				"frameAngles" : [ 90.0, 80.0, 70.0, 60.0, 50.0, 40.0, 30.0, 20.0, 10.0, 0.0, -10.0, -20.0, -30.0, -40.0, -50.0, -60.0, -70.0, -80.0, -90.0 ],
+				"offset" : { "upperX" : 34, "upperY" : -65, "middleX" : 40, "middleY" : -47, "lowerX" : 38, "lowerY" : -33 },
+				"attackClimaxFrame" : 4
+			}
+		},
+		"sound" : { "attack" : "hiveArmada/droid/attack.ogg", "defend" : "hiveArmada/droid/defend.ogg", "killed" : "hiveArmada/droid/killed.ogg", "move" : "hiveArmada/droid/move.wav", "shoot" : "hiveArmada/droid/shoot.ogg", "wince" : "hiveArmada/droid/wince.ogg" }
+	},
+	"battleDroid" : {
+		"name" : { "singular" : "Battle Droid", "plural" : "Battle Droids" },
+		"description" : "A rebuilt war machine whose targeting computer ignores distance and walls.",
+		"faction" : "hive-armada",
+		"level" : 5,
+		"attack" : 13,
+		"defense" : 10,
+		"damage" : { "min" : 10, "max" : 12 },
+		"hitPoints" : 35,
+		"speed" : 5,
+		"growth" : 3,
+		"cost" : { "gold" : 500 },
+		"aiValue" : 770,
+		"fightValue" : 540,
+		"advMapAmount" : { "min" : 8, "max" : 12 },
+		"shots" : 24,
+		"abilities" : { "shooter" : { "type" : "SHOOTER" }, "noDistancePenalty" : { "type" : "NO_DISTANCE_PENALTY" }, "noWallPenalty" : { "type" : "NO_WALL_PENALTY" } },
+		"graphics" : {
+			"animation" : "hiveArmada/battleDroid/battle",
+			"map" : "hiveArmada/battleDroid/map",
+			"mapAttackFromLeft" : "hiveArmada/battleDroid/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/battleDroid/map_attack_right.png",
+			"iconLarge" : "hiveArmada/battleDroid/icon_large.png",
+			"iconSmall" : "hiveArmada/battleDroid/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.45, "idle" : 10.0, "attack" : 1.0 },
+			"missile" : {
+				"projectile" : "hiveArmada/projectiles/plasma_heavy",
+				"frameAngles" : [ 90.0, 80.0, 70.0, 60.0, 50.0, 40.0, 30.0, 20.0, 10.0, 0.0, -10.0, -20.0, -30.0, -40.0, -50.0, -60.0, -70.0, -80.0, -90.0 ],
+				"offset" : { "upperX" : 34, "upperY" : -65, "middleX" : 41, "middleY" : -47, "lowerX" : 39, "lowerY" : -32 },
+				"attackClimaxFrame" : 4
+			}
+		},
+		"sound" : { "attack" : "hiveArmada/battleDroid/attack.ogg", "defend" : "hiveArmada/battleDroid/defend.ogg", "killed" : "hiveArmada/battleDroid/killed.ogg", "move" : "hiveArmada/battleDroid/move.wav", "shoot" : "hiveArmada/battleDroid/shoot.ogg", "wince" : "hiveArmada/battleDroid/wince.ogg" }
+	}
+}

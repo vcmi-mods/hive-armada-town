@@ -1,0 +1,11 @@
+{
+ "basepath": "hiveArmada/terrain/obstacles/",
+ "sequences": [
+  {
+   "group": 0,
+   "frames": [
+    "deadTree.png"
+   ]
+  }
+ ]
+}

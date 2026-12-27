@@ -1,0 +1,53 @@
+// Our own town art, cut from the painting by source/town/cut_town.py, moved by source/town/animate_town.py. Still stock Dungeon: the campaignBonus pictures.
+{
+	"hive-armada" : {
+		"town" : {
+			"structures" : {
+				// Moving scenery, not buildings: always visible, cannot be clicked
+				"scenePoolBig" : { "animation" : "hiveArmada/town/buildings/scenePoolBig", "x" : 232, "y" : 349, "z" : -19 },
+				"sceneSlime" : { "animation" : "hiveArmada/town/buildings/sceneSlime", "x" : 116, "y" : 266, "z" : -20 },
+				"scenePoolSmall" : { "animation" : "hiveArmada/town/buildings/scenePoolSmall", "x" : 20, "y" : 352, "z" : -18 },
+				"sceneMist" : { "animation" : "hiveArmada/town/buildings/sceneMist", "x" : 376, "y" : 256, "z" : -17 },
+				"sceneMistFar" : { "animation" : "hiveArmada/town/buildings/sceneMistFar", "x" : 560, "y" : 129, "z" : -16 },
+				"sceneHullSparks" : { "animation" : "hiveArmada/town/buildings/sceneHullSparks", "x" : 347, "y" : 178, "z" : -14 },
+				"sceneWreckSmoke" : { "animation" : "hiveArmada/town/buildings/sceneWreckSmoke", "x" : 273, "y" : 85, "z" : -15 },
+				"mageGuild1" : { "animation" : "hiveArmada/town/buildings/mageGuild1", "x" : 180, "y" : 91, "z" : -8, "campaignBonus" : "BoDmage1.pcx", "border" : "hiveArmada/town/buildings/mageGuild1_border.png", "area" : "hiveArmada/town/buildings/mageGuild1_area.png" },
+				"mageGuild2" : { "animation" : "hiveArmada/town/buildings/mageGuild2", "x" : 180, "y" : 73, "z" : -8, "campaignBonus" : "BoDmage2.pcx", "border" : "hiveArmada/town/buildings/mageGuild2_border.png", "area" : "hiveArmada/town/buildings/mageGuild2_area.png" },
+				"mageGuild3" : { "animation" : "hiveArmada/town/buildings/mageGuild3", "x" : 180, "y" : 54, "z" : -8, "campaignBonus" : "BoDmage3.pcx", "border" : "hiveArmada/town/buildings/mageGuild3_border.png", "area" : "hiveArmada/town/buildings/mageGuild3_area.png" },
+				"mageGuild4" : { "animation" : "hiveArmada/town/buildings/mageGuild4", "x" : 180, "y" : 37, "z" : -8, "campaignBonus" : "BoDmage4.pcx", "border" : "hiveArmada/town/buildings/mageGuild4_border.png", "area" : "hiveArmada/town/buildings/mageGuild4_area.png" },
+				"mageGuild5" : { "animation" : "hiveArmada/town/buildings/mageGuild5", "x" : 180, "y" : 17, "z" : -8, "campaignBonus" : "BoDmage5.pcx", "border" : "hiveArmada/town/buildings/mageGuild5_border.png", "area" : "hiveArmada/town/buildings/mageGuild5_area.png" },
+				"tavern" : { "animation" : "hiveArmada/town/buildings/tavern", "x" : 273, "y" : 276, "z" : 4, "campaignBonus" : "BoDtav.pcx", "border" : "hiveArmada/town/buildings/tavern_border.png", "area" : "hiveArmada/town/buildings/tavern_area.png" },
+				"fort" : { "animation" : "hiveArmada/town/buildings/fort", "x" : 432, "y" : 58, "z" : -4, "campaignBonus" : "BoDcas1.pcx", "border" : "hiveArmada/town/buildings/fort_border.png", "area" : "hiveArmada/town/buildings/fort_area.png" },
+				"citadel" : { "animation" : "hiveArmada/town/buildings/citadel", "x" : 432, "y" : 44, "z" : -4, "campaignBonus" : "BoDcas2.pcx", "border" : "hiveArmada/town/buildings/citadel_border.png", "area" : "hiveArmada/town/buildings/citadel_area.png" },
+				"castle" : { "animation" : "hiveArmada/town/buildings/castle", "x" : 432, "y" : 44, "z" : -4, "campaignBonus" : "BoDcas3.pcx", "border" : "hiveArmada/town/buildings/castle_border.png", "area" : "hiveArmada/town/buildings/castle_area.png" },
+				"villageHall" : { "animation" : "hiveArmada/town/buildings/villageHall", "x" : 373, "y" : 231, "z" : 2, "campaignBonus" : "BoDhall1.pcx", "border" : "hiveArmada/town/buildings/villageHall_border.png", "area" : "hiveArmada/town/buildings/villageHall_area.png" },
+				"townHall" : { "animation" : "hiveArmada/town/buildings/townHall", "x" : 434, "y" : 195, "z" : 2, "campaignBonus" : "BoDhall2.pcx", "border" : "hiveArmada/town/buildings/townHall_border.png", "area" : "hiveArmada/town/buildings/townHall_area.png" },
+				"cityHall" : { "animation" : "hiveArmada/town/buildings/cityHall", "x" : 434, "y" : 170, "z" : 2, "campaignBonus" : "BoDhall3.pcx", "border" : "hiveArmada/town/buildings/cityHall_border.png", "area" : "hiveArmada/town/buildings/cityHall_area.png" },
+				"capitol" : { "animation" : "hiveArmada/town/buildings/capitol", "x" : 438, "y" : 150, "z" : 2, "campaignBonus" : "BoDhall4.pcx", "border" : "hiveArmada/town/buildings/capitol_border.png", "area" : "hiveArmada/town/buildings/capitol_area.png" },
+				"marketplace" : { "animation" : "hiveArmada/town/buildings/marketplace", "x" : 341, "y" : 322, "z" : 8, "campaignBonus" : "BoDmark1.pcx", "border" : "hiveArmada/town/buildings/marketplace_border.png", "area" : "hiveArmada/town/buildings/marketplace_area.png" },
+				"resourceSilo" : { "animation" : "hiveArmada/town/buildings/resourceSilo", "x" : 722, "y" : 171, "z" : 1, "campaignBonus" : "BoDmark2.pcx", "border" : "hiveArmada/town/buildings/resourceSilo_border.png", "area" : "hiveArmada/town/buildings/resourceSilo_area.png" },
+				"blacksmith" : { "animation" : "hiveArmada/town/buildings/blacksmith", "x" : 220, "y" : 117, "z" : -7, "campaignBonus" : "BoDsmith.pcx", "border" : "hiveArmada/town/buildings/blacksmith_border.png", "area" : "hiveArmada/town/buildings/blacksmith_area.png" },
+				"special1" : { "animation" : "hiveArmada/town/buildings/special1", "x" : 278, "y" : 209, "z" : -2, "campaignBonus" : "BoDmarkA.pcx", "border" : "hiveArmada/town/buildings/special1_border.png", "area" : "hiveArmada/town/buildings/special1_area.png" },
+				"horde1" : { "animation" : "hiveArmada/town/buildings/horde1", "x" : 6, "y" : 276, "z" : 7, "campaignBonus" : "BoDtrogH.pcx", "hidden" : true, "border" : "hiveArmada/town/buildings/horde1_border.png", "area" : "hiveArmada/town/buildings/horde1_area.png" },
+				"horde1Upgr" : { "animation" : "hiveArmada/town/buildings/horde1Upgr", "x" : 5, "y" : 273, "z" : 7, "campaignBonus" : "BoDtrogH.pcx", "hidden" : true, "builds" : "horde1", "border" : "hiveArmada/town/buildings/horde1Upgr_border.png", "area" : "hiveArmada/town/buildings/horde1Upgr_area.png" },
+				"special3" : { "animation" : "hiveArmada/town/buildings/special3", "x" : 119, "y" : 182, "z" : -1, "campaignBonus" : "BoDport.pcx", "border" : "hiveArmada/town/buildings/special3_border.png", "area" : "hiveArmada/town/buildings/special3_area.png" },
+				"special4" : { "animation" : "hiveArmada/town/buildings/special4", "x" : 642, "y" : 275, "z" : 5, "campaignBonus" : "BoDacad.pcx", "border" : "hiveArmada/town/buildings/special4_border.png", "area" : "hiveArmada/town/buildings/special4_area.png" },
+				"grail" : { "animation" : "hiveArmada/town/buildings/grail", "x" : 197, "y" : 0, "z" : -9, "campaignBonus" : "BoDholy.pcx", "border" : "hiveArmada/town/buildings/grail_border.png", "area" : "hiveArmada/town/buildings/grail_area.png" },
+				"dwellingLvl1" : { "animation" : "hiveArmada/town/buildings/dwellingLvl1", "x" : 30, "y" : 276, "z" : 7, "campaignBonus" : "BoDtrog1.pcx", "border" : "hiveArmada/town/buildings/dwellingLvl1_border.png", "area" : "hiveArmada/town/buildings/dwellingLvl1_area.png" },
+				"dwellingLvl2" : { "animation" : "hiveArmada/town/buildings/dwellingLvl2", "x" : 526, "y" : 285, "z" : 3, "campaignBonus" : "BoDharp1.pcx", "border" : "hiveArmada/town/buildings/dwellingLvl2_border.png", "area" : "hiveArmada/town/buildings/dwellingLvl2_area.png" },
+				"dwellingLvl3" : { "animation" : "hiveArmada/town/buildings/dwellingLvl3", "x" : 164, "y" : 271, "z" : 6, "campaignBonus" : "BoDbeh1.pcx", "border" : "hiveArmada/town/buildings/dwellingLvl3_border.png", "area" : "hiveArmada/town/buildings/dwellingLvl3_area.png" },
+				"dwellingLvl4" : { "animation" : "hiveArmada/town/buildings/dwellingLvl4", "x" : 612, "y" : 89, "z" : -5, "campaignBonus" : "BoDmedu1.pcx", "border" : "hiveArmada/town/buildings/dwellingLvl4_border.png", "area" : "hiveArmada/town/buildings/dwellingLvl4_area.png" },
+				"dwellingLvl5" : { "animation" : "hiveArmada/town/buildings/dwellingLvl5", "x" : 580, "y" : 184, "z" : 0, "campaignBonus" : "BoDmino1.pcx", "border" : "hiveArmada/town/buildings/dwellingLvl5_border.png", "area" : "hiveArmada/town/buildings/dwellingLvl5_area.png" },
+				"dwellingLvl6" : { "animation" : "hiveArmada/town/buildings/dwellingLvl6", "x" : 357, "y" : 7, "z" : -3, "campaignBonus" : "BoDmant1.pcx", "border" : "hiveArmada/town/buildings/dwellingLvl6_border.png", "area" : "hiveArmada/town/buildings/dwellingLvl6_area.png" },
+				"dwellingLvl7" : { "animation" : "hiveArmada/town/buildings/dwellingLvl7", "x" : 0, "y" : 157, "z" : -6, "campaignBonus" : "BoDdrag1.pcx", "border" : "hiveArmada/town/buildings/dwellingLvl7_border.png", "area" : "hiveArmada/town/buildings/dwellingLvl7_area.png" },
+				"dwellingUpLvl1" : { "animation" : "hiveArmada/town/buildings/dwellingUpLvl1", "x" : 3, "y" : 273, "z" : 7, "campaignBonus" : "BoDtrog2.pcx", "border" : "hiveArmada/town/buildings/dwellingUpLvl1_border.png", "area" : "hiveArmada/town/buildings/dwellingUpLvl1_area.png" },
+				"dwellingUpLvl2" : { "animation" : "hiveArmada/town/buildings/dwellingUpLvl2", "x" : 527, "y" : 249, "z" : 3, "campaignBonus" : "BoDharp2.pcx", "border" : "hiveArmada/town/buildings/dwellingUpLvl2_border.png", "area" : "hiveArmada/town/buildings/dwellingUpLvl2_area.png" },
+				"dwellingUpLvl3" : { "animation" : "hiveArmada/town/buildings/dwellingUpLvl3", "x" : 160, "y" : 261, "z" : 6, "campaignBonus" : "BoDbeh2.pcx", "border" : "hiveArmada/town/buildings/dwellingUpLvl3_border.png", "area" : "hiveArmada/town/buildings/dwellingUpLvl3_area.png" },
+				"dwellingUpLvl4" : { "animation" : "hiveArmada/town/buildings/dwellingUpLvl4", "x" : 584, "y" : 51, "z" : -5, "campaignBonus" : "BoDmedu2.pcx", "border" : "hiveArmada/town/buildings/dwellingUpLvl4_border.png", "area" : "hiveArmada/town/buildings/dwellingUpLvl4_area.png" },
+				"dwellingUpLvl5" : { "animation" : "hiveArmada/town/buildings/dwellingUpLvl5", "x" : 585, "y" : 164, "z" : 0, "campaignBonus" : "BoDmino2.pcx", "border" : "hiveArmada/town/buildings/dwellingUpLvl5_border.png", "area" : "hiveArmada/town/buildings/dwellingUpLvl5_area.png" },
+				"dwellingUpLvl6" : { "animation" : "hiveArmada/town/buildings/dwellingUpLvl6", "x" : 359, "y" : 7, "z" : -3, "campaignBonus" : "BoDmant2.pcx", "border" : "hiveArmada/town/buildings/dwellingUpLvl6_border.png", "area" : "hiveArmada/town/buildings/dwellingUpLvl6_area.png" },
+				"dwellingUpLvl7" : { "animation" : "hiveArmada/town/buildings/dwellingUpLvl7", "x" : 0, "y" : 115, "z" : -6, "campaignBonus" : "BoDdrag2.pcx", "border" : "hiveArmada/town/buildings/dwellingUpLvl7_border.png", "area" : "hiveArmada/town/buildings/dwellingUpLvl7_area.png" }
+			}
+		}
+	}
+}

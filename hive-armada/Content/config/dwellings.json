@@ -1,0 +1,49 @@
+// The picture is 3 tiles wide, but only 2x2 tiles may be solid, or the engine refuses the dwelling as a "random dwelling".
+{
+	"core:creatureGeneratorCommon" : {
+		"types" : {
+			"larvaPit" : {
+				"name" : "Larva Pit",
+				"creatures" : [ [ "parasiteLarva" ] ],
+				"sounds" : { "ambient" : [ "hiveArmada/dwellings/larvaPit" ] },
+				"templates" : { "default" : { "animation" : "hiveArmada/dwellings/larvaPit", "mask" : [ "VVV", "VBB", "VAB" ], "visitableFrom" : [ "---", "+++", "+++" ] } }
+			},
+			"crewBarracks" : {
+				"name" : "Crew Barracks",
+				"creatures" : [ [ "trooper" ] ],
+				"sounds" : { "ambient" : [ "hiveArmada/dwellings/crewBarracks" ] },
+				"templates" : { "default" : { "animation" : "hiveArmada/dwellings/crewBarracks", "mask" : [ "VVV", "VBB", "VAB" ], "visitableFrom" : [ "---", "+++", "+++" ] } }
+			},
+			"slugDen" : {
+				"name" : "Slug Den",
+				"creatures" : [ [ "bigSlug" ] ],
+				"sounds" : { "ambient" : [ "hiveArmada/dwellings/slugDen" ] },
+				"templates" : { "default" : { "animation" : "hiveArmada/dwellings/slugDen", "mask" : [ "VVV", "VBB", "VAB" ], "visitableFrom" : [ "---", "+++", "+++" ] } }
+			},
+			"huntersCamp" : {
+				"name" : "Hunters' Camp",
+				"creatures" : [ [ "cloakedHunter" ] ],
+				"sounds" : { "ambient" : [ "hiveArmada/dwellings/huntersCamp" ] },
+				"templates" : { "default" : { "animation" : "hiveArmada/dwellings/huntersCamp", "mask" : [ "VVV", "VBB", "VBA" ], "visitableFrom" : [ "---", "+++", "+++" ] } }
+			},
+			"droidBay" : {
+				"name" : "Droid Bay",
+				"creatures" : [ [ "droid" ] ],
+				"sounds" : { "ambient" : [ "hiveArmada/dwellings/droidBay" ] },
+				"templates" : { "default" : { "animation" : "hiveArmada/dwellings/droidBay", "mask" : [ "VVV", "VBB", "VAB" ], "visitableFrom" : [ "---", "+++", "+++" ] } }
+			},
+			"jetHangar" : {
+				"name" : "Jet Hangar",
+				"creatures" : [ [ "jetTrooper" ] ],
+				"sounds" : { "ambient" : [ "hiveArmada/dwellings/jetHangar" ] },
+				"templates" : { "default" : { "animation" : "hiveArmada/dwellings/jetHangar", "mask" : [ "VVV", "VBB", "VAB" ], "visitableFrom" : [ "---", "+++", "+++" ] } }
+			},
+			"queensChamber" : {
+				"name" : "Queen's Chamber",
+				"creatures" : [ [ "hiveQueen" ] ],
+				"sounds" : { "ambient" : [ "hiveArmada/dwellings/queensChamber" ] },
+				"templates" : { "default" : { "animation" : "hiveArmada/dwellings/queensChamber", "mask" : [ "VVV", "VBB", "VAB" ], "visitableFrom" : [ "---", "+++", "+++" ] } }
+			}
+		}
+	}
+}

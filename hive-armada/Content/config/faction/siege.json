@@ -1,0 +1,49 @@
+// Own art (source/town/siege_scene.py). The three "creature" places fit the pictures of wallCannon only.
+{
+	"hive-armada" : {
+		"town" : {
+			"siege" : {
+				"towerIconLarge" : "hiveArmada/wallCannon/icon_large.png",
+				"towerIconSmall" : "hiveArmada/wallCannon/icon_small.png",
+				"shooter" : "wallCannon",
+				"imagePrefix" : "hiveArmada/town/siege/",
+				"gate" : {
+					"arch" : { "x" : 471, "y" : 169 },
+					"gate" : { "x" : 390, "y" : 241 }
+				},
+				"moat" : {
+					"bank" : { "x" : 413, "y" : 86 },
+					"moat" : { "x" : 423, "y" : 97 }
+				},
+				"static" : {
+					"background" : { "x" : 605, "y" : 60 },
+					"bottom" : { "x" : 520, "y" : 378 },
+					"top" : { "x" : 521, "y" : 115 }
+				},
+				"towers" : {
+					"bottom" : {
+						"battlement" : { "x" : 593, "y" : 505 },
+						"creature" : { "x" : 412, "y" : 333 },
+						"tower" : { "x" : 593, "y" : 505 }
+					},
+					"keep" : {
+						"battlement" : { "x" : 722, "y" : 182 },
+						"creature" : { "x" : 562, "y" : 13 },
+						"tower" : { "x" : 722, "y" : 182 }
+					},
+					"top" : {
+						"battlement" : { "x" : 560, "y" : 31 },
+						"creature" : { "x" : 380, "y" : -141 },
+						"tower" : { "x" : 560, "y" : 31 }
+					}
+				},
+				"walls" : {
+					"bottom" : { "x" : 547, "y" : 449 },
+					"bottomMid" : { "x" : 476, "y" : 325 },
+					"upper" : { "x" : 531, "y" : 75 },
+					"upperMid" : { "x" : 474, "y" : 164 }
+				}
+			}
+		}
+	}
+}

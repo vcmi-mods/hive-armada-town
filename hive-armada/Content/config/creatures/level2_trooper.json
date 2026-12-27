@@ -1,0 +1,98 @@
+{
+	"trooper" : {
+		"name" : { "singular" : "Trooper", "plural" : "Troopers" },
+		"description" : "The wrecked ship's crew, in worn flight armour and with green parasite veins under the skin.",
+		"faction" : "hive-armada",
+		"level" : 2,
+		"attack" : 6,
+		"defense" : 3,
+		"damage" : { "min" : 2, "max" : 3 },
+		"hitPoints" : 10,
+		"speed" : 4,
+		"growth" : 9,
+		"cost" : { "gold" : 100 },
+		"aiValue" : 126,
+		"fightValue" : 115,
+		"advMapAmount" : { "min" : 16, "max" : 30 },
+		"upgrades" : [ "shockTrooper" ],
+		"shots" : 12,
+		"abilities" : { "shooter" : { "type" : "SHOOTER" } },
+		"graphics" : {
+			"animation" : "hiveArmada/trooper/battle",
+			"map" : "hiveArmada/trooper/map",
+			"mapAttackFromLeft" : "hiveArmada/trooper/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/trooper/map_attack_right.png",
+			"iconLarge" : "hiveArmada/trooper/icon_large.png",
+			"iconSmall" : "hiveArmada/trooper/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.0, "idle" : 10.0, "attack" : 1.0 },
+			"missile" : {
+				"ray" : [
+					{ "start" : [ 30, 150, 30, 255 ], "end" : [ 30, 150, 30, 64 ] },
+					{ "start" : [ 90, 255, 60, 255 ], "end" : [ 90, 255, 60, 128 ] },
+					{ "start" : [ 172, 255, 157, 255 ], "end" : [ 172, 255, 157, 255 ] },
+					{ "start" : [ 90, 255, 60, 255 ], "end" : [ 90, 255, 60, 128 ] },
+					{ "start" : [ 30, 150, 30, 255 ], "end" : [ 30, 150, 30, 64 ] }
+				],
+				"frameAngles" : [ 90.0, 72.0, 45.0, 27.0, 0.0, -27.0, -45.0, -72.0, -90.0 ],
+				"offset" : { "upperX" : 21, "upperY" : -73, "middleX" : 27, "middleY" : -55, "lowerX" : 27, "lowerY" : -43 },
+				"attackClimaxFrame" : 5
+			}
+		},
+		"sound" : { "attack" : "hiveArmada/trooper/attack.ogg", "defend" : "hiveArmada/trooper/defend.ogg", "killed" : "hiveArmada/trooper/killed.ogg", "move" : "hiveArmada/trooper/move.wav", "shoot" : "hiveArmada/trooper/shoot.ogg", "wince" : "hiveArmada/trooper/wince.ogg" }
+	},
+	"shockTrooper" : {
+		"name" : { "singular" : "Shock Trooper", "plural" : "Shock Troopers" },
+		"description" : "Veteran crew in closed helmets and heavy shoulder plates, with twin-barrel rifles that can split a shot between two targets.",
+		"faction" : "hive-armada",
+		"level" : 2,
+		"attack" : 6,
+		"defense" : 4,
+		"damage" : { "min" : 3, "max" : 4 },
+		"hitPoints" : 12,
+		"speed" : 6,
+		"growth" : 9,
+		"cost" : { "gold" : 150 },
+		"aiValue" : 138,
+		"fightValue" : 115,
+		"advMapAmount" : { "min" : 16, "max" : 25 },
+		"shots" : 24,
+		"abilities" : {
+			"shooter" : { "type" : "SHOOTER" },
+			"splitShot" : { "type" : "SPELLCASTER", "subtype" : "spell.splitShot", "val" : 0, "icon" : "hiveArmada/abilities/splitShot.png", "description" : "{Split Shot}\nHits two enemies with one shot, for 60% damage each." },
+			"casts" : { "type" : "CASTS", "val" : 99 },
+			"split" : {
+				"type" : "ON_COMBAT_EVENT",
+				"subtype" : "combatEventCast",
+				"addInfo" : { "effect" : [
+					{ "action" : "bonus", "targetEnemy" : false, "bonus" : { "type" : "SPELL_LIKE_ATTACK", "subtype" : "spell.splitShotHit", "val" : 0, "duration" : [ "UNTIL_AFTER_ATTACK_SEQUENCE", "N_TURNS" ], "turns" : 1 } },
+					{ "action" : "bonus", "targetEnemy" : false, "bonus" : { "type" : "GENERAL_ATTACK_REDUCTION", "val" : 40, "stacking" : "splitShot", "effectRange" : "ONLY_DISTANCE_FIGHT", "duration" : [ "UNTIL_AFTER_ATTACK_SEQUENCE", "N_TURNS" ], "turns" : 1 } },
+					{ "action" : "bonus", "targetEnemy" : false, "bonus" : { "type" : "SPELL_BEFORE_ATTACK", "subtype" : "spell.splitShotFocus", "val" : 100, "stacking" : "splitShot", "addInfo" : [ 0, 1, -1 ], "duration" : [ "UNTIL_AFTER_ATTACK_SEQUENCE", "N_TURNS" ], "turns" : 1 } }
+				] }
+			}
+		},
+		"graphics" : {
+			"animation" : "hiveArmada/shockTrooper/battle",
+			"map" : "hiveArmada/shockTrooper/map",
+			"mapAttackFromLeft" : "hiveArmada/shockTrooper/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/shockTrooper/map_attack_right.png",
+			"iconLarge" : "hiveArmada/shockTrooper/icon_large.png",
+			"iconSmall" : "hiveArmada/shockTrooper/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.0, "idle" : 10.0, "attack" : 1.0 },
+			"missile" : {
+				"ray" : [
+					{ "start" : [ 30, 150, 30, 255 ], "end" : [ 30, 150, 30, 64 ] },
+					{ "start" : [ 90, 255, 60, 255 ], "end" : [ 90, 255, 60, 128 ] },
+					{ "start" : [ 172, 255, 157, 255 ], "end" : [ 172, 255, 157, 255 ] },
+					{ "start" : [ 90, 255, 60, 255 ], "end" : [ 90, 255, 60, 128 ] },
+					{ "start" : [ 30, 150, 30, 255 ], "end" : [ 30, 150, 30, 64 ] }
+				],
+				"frameAngles" : [ 90.0, 72.0, 45.0, 27.0, 0.0, -27.0, -45.0, -72.0, -90.0 ],
+				"offset" : { "upperX" : 21, "upperY" : -73, "middleX" : 27, "middleY" : -54, "lowerX" : 27, "lowerY" : -43 },
+				"attackClimaxFrame" : 5
+			}
+		},
+		"sound" : { "attack" : "hiveArmada/shockTrooper/attack.ogg", "defend" : "hiveArmada/shockTrooper/defend.ogg", "killed" : "hiveArmada/shockTrooper/killed.ogg", "move" : "hiveArmada/shockTrooper/move.wav", "shoot" : "hiveArmada/shockTrooper/shoot.ogg", "wince" : "hiveArmada/shockTrooper/wince.ogg" }
+	}
+}

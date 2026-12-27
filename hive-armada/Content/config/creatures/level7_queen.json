@@ -1,0 +1,71 @@
+{
+	"hiveQueen" : {
+		"name" : { "singular" : "Hive Queen", "plural" : "Hive Queens" },
+		"description" : "A towering crested queen with an egg sac and a second inner jaw. Once per battle she hatches a brood of larvae.",
+		"faction" : "hive-armada",
+		"level" : 7,
+		"attack" : 19,
+		"defense" : 20,
+		"damage" : { "min" : 40, "max" : 50 },
+		"hitPoints" : 200,
+		"speed" : 7,
+		"growth" : 1,
+		"cost" : { "crystal" : 1, "gold" : 3000 },
+		"aiValue" : 4900,
+		"fightValue" : 3900,
+		"advMapAmount" : { "min" : 4, "max" : 10 },
+		"upgrades" : [ "hiveEmpress" ],
+		"doubleWide" : true,
+		"abilities" : {
+			"spawnsBrood" : { "type" : "SPELLCASTER", "subtype" : "spell.spawnBroodLarvae", "val" : 1, "icon" : "hiveArmada/abilities/spawnLarvae.png", "description" : "{Spawn Brood}\nOnce per battle, hatches 12 Parasite Larvae for each queen." },
+			"broodPower" : { "type" : "CREATURE_SPELL_POWER", "val" : 100 },
+			"broodOncePerBattle" : { "type" : "CASTS", "val" : 1 },
+			"KING_2" : { "type" : "KING", "val" : 2 }
+		},
+		"graphics" : {
+			"animation" : "hiveArmada/queen/battle",
+			"map" : "hiveArmada/queen/map",
+			"mapAttackFromLeft" : "hiveArmada/queen/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/queen/map_attack_right.png",
+			"iconLarge" : "hiveArmada/queen/icon_large.png",
+			"iconSmall" : "hiveArmada/queen/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.17, "idle" : 10.0, "attack" : 1.0 }
+		},
+		"sound" : { "attack" : "hiveArmada/hiveQueen/attack.ogg", "defend" : "hiveArmada/hiveQueen/defend.ogg", "killed" : "hiveArmada/hiveQueen/killed.ogg", "move" : "hiveArmada/hiveQueen/move.wav", "wince" : "hiveArmada/hiveQueen/wince.ogg" }
+	},
+	"hiveEmpress" : {
+		"name" : { "singular" : "Hive Empress", "plural" : "Hive Empresses" },
+		"description" : "The oldest queen of the hive. Once per battle she hatches a brood of Burrowers.",
+		"faction" : "hive-armada",
+		"level" : 7,
+		"attack" : 25,
+		"defense" : 26,
+		"damage" : { "min" : 45, "max" : 55 },
+		"hitPoints" : 300,
+		"speed" : 9,
+		"growth" : 1,
+		"cost" : { "crystal" : 2, "gold" : 4500 },
+		"aiValue" : 8300,
+		"fightValue" : 6300,
+		"advMapAmount" : { "min" : 3, "max" : 8 },
+		"doubleWide" : true,
+		"abilities" : {
+			"spawnsBrood" : { "type" : "SPELLCASTER", "subtype" : "spell.spawnBroodBurrowers", "val" : 1, "icon" : "hiveArmada/abilities/spawnBurrowers.png", "description" : "{Spawn Brood}\nOnce per battle, hatches 12 Burrowers for each queen." },
+			"broodPower" : { "type" : "CREATURE_SPELL_POWER", "val" : 100 },
+			"broodOncePerBattle" : { "type" : "CASTS", "val" : 1 },
+			"KING_2" : { "type" : "KING", "val" : 2 }
+		},
+		"graphics" : {
+			"animation" : "hiveArmada/empress/battle",
+			"map" : "hiveArmada/empress/map",
+			"mapAttackFromLeft" : "hiveArmada/empress/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/empress/map_attack_right.png",
+			"iconLarge" : "hiveArmada/empress/icon_large.png",
+			"iconSmall" : "hiveArmada/empress/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.17, "idle" : 10.0, "attack" : 1.0 }
+		},
+		"sound" : { "attack" : "hiveArmada/hiveEmpress/attack.ogg", "defend" : "hiveArmada/hiveEmpress/defend.ogg", "killed" : "hiveArmada/hiveEmpress/killed.ogg", "move" : "hiveArmada/hiveEmpress/move.wav", "wince" : "hiveArmada/hiveEmpress/wince.ogg" }
+	}
+}

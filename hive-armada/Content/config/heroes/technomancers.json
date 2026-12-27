@@ -1,0 +1,138 @@
+{
+	"ilsaVenn" : {
+		"class" : "technomancer",
+		"female" : true,
+		"spellbook" : [ "shield" ],
+		"skills" : [ { "skill" : "wisdom", "level" : "basic" }, { "skill" : "intelligence", "level" : "basic" } ],
+		"specialty" : { "creature" : "droid" },
+		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"battleImage" : "hiveArmada/heroes/ilsaVenn/battle",
+		"images" : { "large" : "hiveArmada/heroes/ilsaVenn/portrait_large.png", "small" : "hiveArmada/heroes/ilsaVenn/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/specialties/droid_large.png", "specialtySmall" : "hiveArmada/droid/icon_small.png" },
+		"texts" : {
+			"name" : "Ilsa Venn",
+			"biography" : "Chief engineer Ilsa Venn was welding a pressure door shut when the hull tore open and took her arm. She built the new one from a broken loader droid before she let anyone look at the wound. Half of Crashfall runs on her repairs. The droids still salute her, although no one ever taught them to.",
+			"specialty" : {
+				"name" : "Droids",
+				"description" : "{Droids}\n\nIncreases the speed of Droids and Battle Droids by 1, and their attack and defense as the hero gains levels.",
+				"tooltip" : "Specialty: Droids"
+			}
+		}
+	},
+	"orenPike" : {
+		"class" : "technomancer",
+		"spellbook" : [ "stoneSkin" ],
+		"skills" : [ { "skill" : "wisdom", "level" : "basic" }, { "skill" : "earthMagic", "level" : "basic" } ],
+		"specialty" : { "creature" : "parasiteLarva" },
+		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"battleImage" : "hiveArmada/heroes/orenPike/battle",
+		"images" : { "large" : "hiveArmada/heroes/orenPike/portrait_large.png", "small" : "hiveArmada/heroes/orenPike/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/specialties/larva_large.png", "specialtySmall" : "hiveArmada/larva/icon_small.png" },
+		"texts" : {
+			"name" : "Oren Pike",
+			"biography" : "Oren Pike was the first to study the parasites and the first to be chosen by them. One half of him still writes careful notes in a clean hand. The other half corrects them. He no longer asks which of the two is right.",
+			"specialty" : {
+				"name" : "Larvae",
+				"description" : "{Larvae}\n\nIncreases the speed of Parasite Larvae and Burrowers by 1, and their attack and defense as the hero gains levels.",
+				"tooltip" : "Specialty: Larvae"
+			}
+		}
+	},
+	"seraph9" : {
+		"class" : "technomancer",
+		"female" : true,
+		"spellbook" : [ "slow" ],
+		"skills" : [ { "skill" : "wisdom", "level" : "basic" }, { "skill" : "sorcery", "level" : "basic" } ],
+		"specialty" : { "bonuses" : { "main" : { "type" : "SPECIAL_ADD_VALUE_ENCHANT", "subtype" : "spell.slow", "addInfo" : -10 } } },
+		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"battleImage" : "hiveArmada/heroes/seraph9/battle",
+		"images" : { "large" : "hiveArmada/heroes/seraph9/portrait_large.png", "small" : "hiveArmada/heroes/seraph9/portrait_small.png", "specialtyLarge" : "UN44.DEF:0:124", "specialtySmall" : "UN32.DEF:0:124" },
+		"texts" : {
+			"name" : "Seraph-9",
+			"biography" : "Seraph-9 guided the Armada across the dark for two hundred years without an error. In the last eleven seconds before the crash it made one. It has calculated that moment four million times since, and slowed it down a little more each time, as if the ship could still be saved.",
+			"specialty" : { "name" : "Slow", "description" : "{Slow}\n\nSlow cast by the hero takes a further 10% off the target's speed.", "tooltip" : "Specialty: Slow" }
+		}
+	},
+	"captainHalden" : {
+		"class" : "technomancer",
+		"spellbook" : [ "haste" ],
+		"skills" : [ { "skill" : "leadership", "level" : "basic" }, { "skill" : "wisdom", "level" : "basic" } ],
+		"specialty" : { "creature" : "trooper" },
+		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"battleImage" : "hiveArmada/heroes/captainHalden/battle",
+		"images" : { "large" : "hiveArmada/heroes/captainHalden/portrait_large.png", "small" : "hiveArmada/heroes/captainHalden/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/specialties/trooper_large.png", "specialtySmall" : "hiveArmada/trooper/icon_small.png" },
+		"texts" : {
+			"name" : "Captain Halden",
+			"biography" : "Captain Halden refused to leave his bridge, and the hive grew around him. When he speaks today, thousands of small voices breathe with him. His crew followed him into the fall and follows him still. No one dares to ask who is giving the orders.",
+			"specialty" : {
+				"name" : "Troopers",
+				"description" : "{Troopers}\n\nIncreases the speed of Troopers and Shock Troopers by 1, and their attack and defense as the hero gains levels.",
+				"tooltip" : "Specialty: Troopers"
+			}
+		}
+	},
+	"motherYsolde" : {
+		"class" : "technomancer",
+		"female" : true,
+		"spellbook" : [ "bloodlust" ],
+		"battleImage" : "hiveArmada/heroes/motherYsolde/battle",
+		"skills" : [ { "skill" : "wisdom", "level" : "basic" }, { "skill" : "mysticism", "level" : "basic" } ],
+		"specialty" : { "creature" : "hiveQueen" },
+		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"images" : { "large" : "hiveArmada/heroes/motherYsolde/portrait_large.png", "small" : "hiveArmada/heroes/motherYsolde/portrait_small.png", "specialtyLarge" : "hiveArmada/heroes/specialties/queen_large.png", "specialtySmall" : "hiveArmada/queen/icon_small.png" },
+		"texts" : {
+			"name" : "Mother Ysolde",
+			"biography" : "Mother Ysolde was a passenger, old and nearly blind, when she wandered into the first brood chamber. The larvae did not touch her. She sang to them, and the queen listened. She wears the shells of the first hatching, and the hive has not forgotten the song.",
+			"specialty" : {
+				"name" : "Hive Queens",
+				"description" : "{Hive Queens}\n\nIncreases the speed of Hive Queens and Hive Empresses by 1, and their attack and defense as the hero gains levels.",
+				"tooltip" : "Specialty: Hive Queens"
+			}
+		}
+	},
+	"junoArc" : {
+		"class" : "technomancer",
+		"female" : true,
+		"spellbook" : [ "lightningBolt" ],
+		"battleImage" : "hiveArmada/heroes/junoArc/battle",
+		"skills" : [ { "skill" : "airMagic", "level" : "basic" }, { "skill" : "sorcery", "level" : "basic" } ],
+		"specialty" : { "bonuses" : { "main" : { "type" : "SPECIAL_SPELL_LEV", "subtype" : "spell.lightningBolt", "updater" : "TIMES_HERO_LEVEL", "val" : 3 } } },
+		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"images" : { "large" : "hiveArmada/heroes/junoArc/portrait_large.png", "small" : "hiveArmada/heroes/junoArc/portrait_small.png", "specialtyLarge" : "UN44.DEF:0:45", "specialtySmall" : "UN32.DEF:0:45" },
+		"texts" : {
+			"name" : "Juno Arc",
+			"biography" : "When the reactor broke, Juno Arc was the youngest technician on shift and the only one standing close enough to close it. It should have killed her. Now the lamps burn brighter when she is angry, and the crew has learned to keep metal away from her when she sleeps.",
+			"specialty" : {
+				"name" : "Lightning Bolt",
+				"description" : "{Lightning Bolt}\n\nCasts Lightning Bolt with increased effect, based on hero level compared to the level of the target unit.",
+				"tooltip" : "Specialty: Lightning Bolt"
+			}
+		}
+	},
+	"docMarrow" : {
+		"class" : "technomancer",
+		"spellbook" : [ "cure" ],
+		"skills" : [ { "skill" : "firstAid", "level" : "basic" }, { "skill" : "wisdom", "level" : "basic" } ],
+		"specialty" : { "secondary" : "firstAid" },
+		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"battleImage" : "hiveArmada/heroes/docMarrow/battle",
+		"images" : { "large" : "hiveArmada/heroes/docMarrow/portrait_large.png", "small" : "hiveArmada/heroes/docMarrow/portrait_small.png", "specialtyLarge" : "UN44.DEF:0:27", "specialtySmall" : "UN32.DEF:0:27" },
+		"texts" : {
+			"name" : "Doc Marrow",
+			"biography" : "Doc Marrow has not slept a whole night since the crash. He ran out of medicine in a month and out of thread in two, and learned what hive resin can hold together. He keeps a list of everyone he could not save. It is shorter than it should be, and he is proud of nothing else.",
+			"specialty" : { "name" : "First Aid", "description" : "{First Aid}\n\nReceives a 5% per level bonus to the First Aid skill.", "tooltip" : "Specialty: First Aid" }
+		}
+	},
+	"ketch" : {
+		"class" : "technomancer",
+		"spellbook" : [ "magicArrow" ],
+		"skills" : [ { "skill" : "intelligence", "level" : "basic" }, { "skill" : "earthMagic", "level" : "basic" } ],
+		"specialty" : { "bonuses" : { "main" : { "type" : "GENERATE_RESOURCE", "subtype" : "resource.crystal", "val" : 1 } } },
+		"army" : [ { "creature" : "parasiteLarva", "min" : 12, "max" : 22 }, { "creature" : "trooper", "min" : 4, "max" : 7 }, { "creature" : "bigSlug", "min" : 2, "max" : 3 } ],
+		"battleImage" : "hiveArmada/heroes/ketch/battle",
+		"images" : { "large" : "hiveArmada/heroes/ketch/portrait_large.png", "small" : "hiveArmada/heroes/ketch/portrait_small.png", "specialtyLarge" : "UN44.DEF:0:94", "specialtySmall" : "UN32.DEF:0:94" },
+		"texts" : {
+			"name" : "Ketch",
+			"biography" : "Ketch lives deeper in the wreck than anyone else dares to go. Where the drive once stood, crystals now grow out of the walls, and only he knows how to cut them without waking what sleeps behind. He counts them every night. Lately there are more of them than he left.",
+			"specialty" : { "name" : "Crystal", "description" : "{Crystal}\n\nIncreases the kingdom's crystal production by 1 per day.", "tooltip" : "Specialty: Crystal" }
+		}
+	}
+}

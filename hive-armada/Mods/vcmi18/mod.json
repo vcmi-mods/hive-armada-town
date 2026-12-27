@@ -1,0 +1,29 @@
+{
+	"name": "Hive Armada for VCMI 1.8",
+	"description": "Adapts Hive Armada to VCMI 1.8.0 and newer. Loaded only there.",
+	"author": "ArkadiDoktor",
+	"version": "1.0.0",
+	"modType": "Compatibility",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"creatures": [
+		"config/creatures18.json"
+	],
+	"spells": [
+		"config/spells18.json"
+	],
+	"factions": [
+		"config/faction18.json"
+	],
+	"terrains": [
+		"config/terrain18.json"
+	],
+	"russian": {
+		"name": "Армада Улья для VCMI 1.8",
+		"description": "Приспосабливает Армаду Улья к VCMI 1.8.0 и новее. Загружается только там.",
+		"translations": [
+			"translation/vcmi18/russian.json"
+		]
+	}
+}

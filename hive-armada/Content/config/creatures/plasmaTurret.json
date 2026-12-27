@@ -1,0 +1,36 @@
+{
+	"plasmaTurret" : {
+		"name" : { "singular" : "Plasma Turret", "plural" : "Plasma Turrets" },
+		"description" : "A salvaged ship turret on three legs of scrap metal. Works like a Ballista, including with the Artillery skill.",
+		"faction" : "hive-armada",
+		"special" : true,
+		"level" : 5,
+		"attack" : 10,
+		"defense" : 10,
+		"damage" : { "min" : 2, "max" : 3 },
+		"hitPoints" : 250,
+		"speed" : 0,
+		"growth" : 0,
+		"cost" : { "gold" : 2500 },
+		"aiValue" : 600,
+		"fightValue" : 650,
+		"advMapAmount" : { "min" : 0, "max" : 0 },
+		"doubleWide" : true,
+		"shots" : 24,
+		"abilities" : { "siegeWeapon" : { "type" : "SIEGE_WEAPON" }, "shooter" : { "type" : "SHOOTER" }, "cpuControlled" : { "type" : "CPU_CONTROLLED" } },
+		"graphics" : {
+			"animation" : "hiveArmada/plasmaTurret/battle",
+			"iconLarge" : "hiveArmada/plasmaTurret/icon_large.png",
+			"iconSmall" : "hiveArmada/plasmaTurret/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : { "walk" : 1.0, "idle" : 10.0, "attack" : 1.0 },
+			"missile" : {
+				"projectile" : "hiveArmada/projectiles/plasma_cannon",
+				"frameAngles" : [ 90.0, 80.0, 70.0, 60.0, 50.0, 40.0, 30.0, 20.0, 10.0, 0.0, -10.0, -20.0, -30.0, -40.0, -50.0, -60.0, -70.0, -80.0, -90.0 ],
+				"offset" : { "upperX" : 71, "upperY" : -67, "middleX" : 78, "middleY" : -41, "lowerX" : 73, "lowerY" : -17 },
+				"attackClimaxFrame" : 5
+			}
+		},
+		"sound" : { "killed" : "hiveArmada/plasmaTurret/killed.wav", "shoot" : "hiveArmada/plasmaTurret/shoot.wav", "wince" : "hiveArmada/plasmaTurret/wince.wav" }
+	}
+}

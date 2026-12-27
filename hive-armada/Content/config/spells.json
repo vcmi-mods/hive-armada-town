@@ -1,0 +1,607 @@
+{
+	"spawnBroodLarvae" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Spawn Brood",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : { "cast" : "hiveArmada/hiveQueen/spawn.ogg" },
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/spawn_larvae.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Spawn Brood}\n\nOnce per battle, hatches one stack of Parasite Larvae: 12 for each queen in the stack. They are gone when the battle ends.",
+				"cost" : 0,
+				"power" : 12,
+				"range" : "X",
+				"battleEffects" : {
+					"brood" : {
+						"type" : "core:summon",
+						"id" : "parasiteLarva",
+						"permanent" : false,
+						"exclusive" : false,
+						"summonSameUnit" : false
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"indifferent" : true
+		}
+	},
+	"spawnBroodBurrowers" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Spawn Brood",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : { "cast" : "hiveArmada/hiveEmpress/spawn.ogg" },
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/spawn_burrowers.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Spawn Brood}\n\nOnce per battle, hatches one stack of Burrowers: 12 for each queen in the stack. They are gone when the battle ends.",
+				"cost" : 0,
+				"power" : 12,
+				"range" : "X",
+				"battleEffects" : {
+					"brood" : {
+						"type" : "core:summon",
+						"id" : "burrower",
+						"permanent" : false,
+						"exclusive" : false,
+						"summonSameUnit" : false
+					}
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"indifferent" : true
+		}
+	},
+	"splitShot" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Split Shot",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"canCastWithoutSkip" : true,
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/split_shot.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Split Shot}\n\nPick the first target. This does not end the turn. The next shot then hits both that enemy and the one you shoot at, for 60% damage each. Shoot the same enemy again to hit it alone for full damage.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"mark" : {
+								"type" : "STACKS_SPEED",
+								"val" : 0,
+								"duration" : [
+									"UNTIL_TAKING_INDIRECT_DAMAGE",
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 1
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"negative" : true,
+			"nonMagical" : true
+		}
+	},
+	"splitShotHit" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Split Shot",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"affect" : [
+				"hiveArmada/spells/shot_flash"
+			]
+		},
+		"sounds" : {},
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/split_shot.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Split Shot}\n\nThe next shot also hits the first target. Each takes 60% damage.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"chainLength" : 2,
+						"bonus" : {
+							"mark" : {
+								"type" : "STACKS_SPEED",
+								"val" : 0,
+								"duration" : [
+									"UNTIL_TAKING_INDIRECT_DAMAGE",
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 1
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"negative" : true,
+			"nonMagical" : true
+		},
+		"targetCondition" : {
+			"allOf" : {
+				"spell.splitShot" : "absolute"
+			}
+		}
+	},
+	"splitShotFocus" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Focused Shot",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/split_shot.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Focused Shot}\n\nBoth barrels hit the same enemy: one shot at full damage.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"full" : {
+								"type" : "GENERAL_DAMAGE_REDUCTION",
+								"subtype" : "damageTypeAll",
+								"val" : -67,
+								"duration" : [
+									"UNTIL_BEING_ATTACKED",
+									"N_TURNS"
+								],
+								"turns" : 1
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"negative" : true,
+			"nonMagical" : true
+		},
+		"targetCondition" : {
+			"allOf" : {
+				"spell.splitShot" : "absolute"
+			}
+		}
+	},
+	"armRockets" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Rockets",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"canCastWithoutSkip" : true,
+		"animation" : {},
+		"sounds" : { "cast" : "hiveArmada/voidBlade/arm.ogg" },
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/rockets.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Rockets}\n\nSwitches from the blade to rockets for this turn. Firing one rocket ends the turn, just like an attack or a move.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "X",
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"armed" : {
+								"type" : "STACKS_SPEED",
+								"val" : 0,
+								"duration" : "N_TURNS",
+								"turns" : 1
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"positive" : true,
+			"nonMagical" : true
+		},
+		"targetCondition" : {
+			"allOf" : {
+				"creature.voidBlade" : "absolute"
+			}
+		}
+	},
+	"burrow" : {
+		"type" : "ability",
+		"targetType" : "NO_TARGET",
+		"name" : "Burrow",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"canCastWithoutSkip" : true,
+		"animation" : {},
+		"sounds" : { "cast" : "hiveArmada/burrower/burrow.ogg" },
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/burrow.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Burrow}\n\nMoves underground this turn: under obstacles and units, but 2 hexes less far than walking.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "X",
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"burrowed" : {
+								"type" : "STACKS_SPEED",
+								"val" : 0,
+								"duration" : "N_TURNS",
+								"turns" : 1
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"positive" : true,
+			"nonMagical" : true
+		},
+		"targetCondition" : {
+			"allOf" : {
+				"creature.burrower" : "absolute"
+			}
+		}
+	},
+	"huntersCloak" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Cloak",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {
+			"affect" : [
+				{
+					"effectName" : "huntersCloak"
+				}
+			]
+		},
+		"sounds" : { "cast" : "hiveArmada/cloakedHunter/cloak.ogg" },
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/hunters_cloak.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Cloak}\n\nHidden by a light-bending cloak: enemies cannot attack, shoot or curse this unit, or strike back at it. The cloak drops after its first attack, or at the end of the 3rd round.",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"unseen" : {
+								"type" : "BLOCKS_RETALIATION",
+								"duration" : [
+									"UNTIL_OWN_ATTACK",
+									"N_TURNS"
+								],
+								"turns" : 4
+							},
+							"untouchable" : {
+								"type" : "INVINCIBLE",
+								"duration" : [
+									"UNTIL_OWN_ATTACK",
+									"N_TURNS"
+								],
+								"turns" : 4
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : false
+				}
+			},
+			"none" : {},
+			"basic" : {
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"unseen" : {
+								"type" : "BLOCKS_RETALIATION",
+								"duration" : [
+									"UNTIL_OWN_ATTACK",
+									"N_TURNS"
+								],
+								"turns" : 1
+							},
+							"untouchable" : {
+								"type" : "INVINCIBLE",
+								"duration" : [
+									"UNTIL_OWN_ATTACK",
+									"N_TURNS"
+								],
+								"turns" : 1
+							}
+						}
+					}
+				}
+			},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"positive" : true,
+			"nonMagical" : true,
+			"persistent" : true
+		},
+		"targetCondition" : {
+			"anyOf" : {
+				"creature.cloakedHunter" : "absolute",
+				"creature.elderHunter" : "absolute"
+			}
+		}
+	},
+	"huntersCloakUsed" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Cloak used",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/hunters_cloak.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Cloak used}",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"used" : {
+								"type" : "NONE",
+								"duration" : "ONE_BATTLE"
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"positive" : true,
+			"nonMagical" : true,
+			"persistent" : true
+		},
+		"targetCondition" : {
+			"anyOf" : {
+				"creature.cloakedHunter" : "absolute",
+				"creature.elderHunter" : "absolute"
+			}
+		}
+	},
+	"huntersCloakSpent" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Cloak used",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/hunters_cloak.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Cloak used}",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"battleEffects" : {
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"used" : {
+								"type" : "NONE",
+								"duration" : "ONE_BATTLE"
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"positive" : true,
+			"nonMagical" : true
+		},
+		"targetCondition" : {
+			"anyOf" : {
+				"creature.cloakedHunter" : "absolute",
+				"creature.elderHunter" : "absolute"
+			}
+		}
+	},
+	"huntersCloakFaded" : {
+		"type" : "ability",
+		"targetType" : "CREATURE",
+		"name" : "Cloak faded",
+		"school" : {},
+		"level" : 0,
+		"power" : 0,
+		"defaultGainChance" : 0,
+		"gainChance" : {},
+		"animation" : {},
+		"sounds" : {},
+		"graphics" : {
+			"iconEffect" : "hiveArmada/spells/hunters_cloak.png"
+		},
+		"levels" : {
+			"base" : {
+				"description" : "{Cloak faded}",
+				"cost" : 0,
+				"power" : 0,
+				"range" : "0",
+				"battleEffects" : {
+					"clearLook" : {
+						"type" : "core:damage"
+					},
+					"main" : {
+						"type" : "core:timed",
+						"bonus" : {
+							"used" : {
+								"type" : "NONE",
+								"duration" : "ONE_BATTLE"
+							}
+						}
+					}
+				},
+				"targetModifier" : {
+					"smart" : true
+				}
+			},
+			"none" : {},
+			"basic" : {},
+			"advanced" : {},
+			"expert" : {}
+		},
+		"flags" : {
+			"positive" : true,
+			"nonMagical" : true,
+			"persistent" : true
+		},
+		"targetCondition" : {
+			"anyOf" : {
+				"creature.cloakedHunter" : "absolute",
+				"creature.elderHunter" : "absolute"
+			}
+		}
+	}
+}

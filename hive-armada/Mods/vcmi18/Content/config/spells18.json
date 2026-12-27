@@ -1,0 +1,20 @@
+{
+	"hive-armada:huntersCloak": {
+		"levels": {
+			"base": {
+				"battleEffects": {
+					"main": {
+						"bonus": {
+							"unseen": {
+								"turns": 3
+							},
+							"untouchable": {
+								"turns": 3
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
