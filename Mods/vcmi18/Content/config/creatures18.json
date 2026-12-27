@@ -1,5 +1,5 @@
 {
-	"hive-armada:plasmaTurret" : {
+	"hive-armada-town:plasmaTurret" : {
 		"abilities" : {
 			"heroAttackDamage" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
@@ -8,66 +8,66 @@
 			}
 		}
 	},
-	"hive-armada:cloakedHunter" : {
+	"hive-armada-town:cloakedHunter" : {
 		"abilities" : {
 			"cloak" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
-					"spell" : "hive-armada:huntersCloak"
+					"spell" : "hive-armada-town:huntersCloak"
 				}
 			},
 			"cloakUsed" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
-					"spell" : "hive-armada:huntersCloakUsed"
+					"spell" : "hive-armada-town:huntersCloakUsed"
 				}
 			},
 			"cloakFaded" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
-					"spell" : "hive-armada:huntersCloakFaded"
+					"spell" : "hive-armada-town:huntersCloakFaded"
 				}
 			},
 			"cloakSpent" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
-					"spell" : "hive-armada:huntersCloakSpent"
+					"spell" : "hive-armada-town:huntersCloakSpent"
 				}
 			}
 		}
 	},
-	"hive-armada:elderHunter" : {
+	"hive-armada-town:elderHunter" : {
 		"abilities" : {
 			"cloak" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
-					"spell" : "hive-armada:huntersCloak"
+					"spell" : "hive-armada-town:huntersCloak"
 				}
 			},
 			"cloakUsed" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
-					"spell" : "hive-armada:huntersCloakUsed"
+					"spell" : "hive-armada-town:huntersCloakUsed"
 				}
 			},
 			"cloakFaded" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
-					"spell" : "hive-armada:huntersCloakFaded"
+					"spell" : "hive-armada-town:huntersCloakFaded"
 				}
 			},
 			"cloakSpent" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "enchanted",
 				"addInfo" : {
-					"spell" : "hive-armada:huntersCloakSpent"
+					"spell" : "hive-armada-town:huntersCloakSpent"
 				}
 			}
 		}
