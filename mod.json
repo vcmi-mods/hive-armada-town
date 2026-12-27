@@ -1,27 +1,27 @@
 {
-	"name": "Hive Armada",
-	"description": "A crashed star-armada and the alien hive that grew around it: crew, hive and hunters under one banner.\n\nNew town with an animated screen, its own music, siege and Grail building. 14 creatures with active abilities: Burrow, Split Shot, Rockets, Spawn Brood, cloaked Hunters. 17 heroes in two classes. The Plasma Turret instead of the Ballista. Its own ground, Crash Canyon, also on random maps. English and Russian. Tested with VCMI 1.7.5 and 1.8.0.\n\nMade with AI, openly: ideas, story and design decisions are human; code, 3D scripts, texts and translation were made with Claude, portraits and the town painting with Gemini.\n\nCredits: Hive Queen and Hive Empress are adapted from 'Vampirical Blight Queen' and 'Fireborne Blight Queen' by HighPolyDensity (sketchfab.com/HighPolyDensity), CC BY 4.0 (creativecommons.org/licenses/by/4.0), modified. All sources in CREDITS.md.",
-	"russian": {
-		"name": "Армада Улья",
-		"description": "Разбившаяся звёздная армада и инопланетный улей, выросший вокруг неё: экипаж, улей и охотники под одним знаменем.\n\nНовый город с анимированным экраном, своей музыкой, осадой и постройкой Грааля. 14 существ с активными способностями: рытьё, двойной выстрел, ракеты, призыв выводка, невидимые охотники. 17 героев двух классов. Плазменная турель вместо баллисты. Собственная земля, Каньон Крушения, в том числе на случайных картах. Английский и русский языки. Проверено с VCMI 1.7.5 и 1.8.0.\n\nСделано с помощью ИИ, и мы этого не скрываем: идеи, история и решения принадлежат человеку; код, 3D-скрипты, тексты и перевод сделаны с помощью Claude, портреты и картина города с помощью Gemini.\n\nАвторы моделей: Королева и Императрица улья сделаны на основе 'Vampirical Blight Queen' и 'Fireborne Blight Queen', автор HighPolyDensity (sketchfab.com/HighPolyDensity), CC BY 4.0 (creativecommons.org/licenses/by/4.0), изменено. Все источники в CREDITS.md.",
-		"translations": [
+	"name" : "Hive Armada",
+	"description" : "A crashed star-armada and the alien hive that grew around it: crew, hive and hunters under one banner.\n\nNew town with an animated screen, its own music, siege and Grail building. 14 creatures with active abilities: Burrow, Split Shot, Rockets, Spawn Brood, cloaked Hunters. 17 heroes in two classes. The Plasma Turret instead of the Ballista. Its own ground, Crash Canyon, also on random maps. English and Russian. Tested with VCMI 1.7.5 and 1.8.0.\n\nMade with AI, openly: ideas, story and design decisions are human; code, 3D scripts, texts and translation were made with Claude, portraits and the town painting with Gemini.\n\nCredits: Hive Queen and Hive Empress are adapted from 'Vampirical Blight Queen' and 'Fireborne Blight Queen' by HighPolyDensity (sketchfab.com/HighPolyDensity), CC BY 4.0 (creativecommons.org/licenses/by/4.0), modified. All sources in CREDITS.md.",
+	"russian" : {
+		"name" : "Армада Улья",
+		"description" : "Разбившаяся звёздная армада и инопланетный улей, выросший вокруг неё: экипаж, улей и охотники под одним знаменем.\n\nНовый город с анимированным экраном, своей музыкой, осадой и постройкой Грааля. 14 существ с активными способностями: рытьё, двойной выстрел, ракеты, призыв выводка, невидимые охотники. 17 героев двух классов. Плазменная турель вместо баллисты. Собственная земля, Каньон Крушения, в том числе на случайных картах. Английский и русский языки. Проверено с VCMI 1.7.5 и 1.8.0.\n\nСделано с помощью ИИ, и мы этого не скрываем: идеи, история и решения принадлежат человеку; код, 3D-скрипты, тексты и перевод сделаны с помощью Claude, портреты и картина города с помощью Gemini.\n\nАвторы моделей: Королева и Императрица улья сделаны на основе 'Vampirical Blight Queen' и 'Fireborne Blight Queen', автор HighPolyDensity (sketchfab.com/HighPolyDensity), CC BY 4.0 (creativecommons.org/licenses/by/4.0), изменено. Все источники в CREDITS.md.",
+		"translations" : [
 			"translation/russian.json"
 		]
 	},
-	"author": "ArkadiDoktor",
-	"version": "1.0.0",
-	"modType": "Town",
-	"compatibility": {
-		"min": "1.7.0"
+	"author" : "ArkadiDoktor",
+	"version" : "1.0.0",
+	"modType" : "Town",
+	"compatibility" : {
+		"min" : "1.7.0"
 	},
-	"factions": [
+	"factions" : [
 		"config/faction/buildings.json",
 		"config/faction/faction.json",
 		"config/faction/puzzleMap.json",
 		"config/faction/siege.json",
 		"config/faction/structures.json"
 	],
-	"creatures": [
+	"creatures" : [
 		"config/creatures/level1_larva.json",
 		"config/creatures/level2_trooper.json",
 		"config/creatures/level3_slug.json",
@@ -32,101 +32,101 @@
 		"config/creatures/plasmaTurret.json",
 		"config/creatures/wallCannon.json"
 	],
-	"artifacts": [
+	"artifacts" : [
 		"config/artifacts.json"
 	],
-	"spells": [
+	"spells" : [
 		"config/spells.json"
 	],
-	"skills": [
+	"skills" : [
 		"config/skills.json"
 	],
-	"heroClasses": [
+	"heroClasses" : [
 		"config/heroClasses.json"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/heroes/hunters.json",
 		"config/heroes/technomancers.json"
 	],
-	"objects": [
+	"objects" : [
 		"config/dwellings.json",
 		"config/terrain/mapObjects.json",
 		"config/terrain/stockObjects.json"
 	],
-	"terrains": [
+	"terrains" : [
 		"config/terrain/terrain.json"
 	],
-	"battlefields": [
+	"battlefields" : [
 		"config/terrain/battlefields.json"
 	],
-	"obstacles": [
+	"obstacles" : [
 		"config/terrain/obstacles.json",
 		"config/terrain/obstacles2.json"
 	],
-	"biomes": [
+	"biomes" : [
 		"config/terrain/biomes.json"
 	],
-	"changelog": {
-		"1.0.0": [
+	"changelog" : {
+		"1.0.0" : [
 			"First public version",
 			"Works with VCMI 1.7.5 and 1.8.0"
 		]
 	},
-	"scripts": {
+	"scripts" : {
 		"split" : {
-			"implements": "battleEvent",
-			"script": "battleEvent/split",
-			"patches": [],
-			"priority": 0,
-			"schema": {
-				"properties": {},
-				"additionalProperties": false
+			"implements" : "battleEvent",
+			"script" : "battleEvent/split",
+			"patches" : [],
+			"priority" : 0,
+			"schema" : {
+				"properties" : {},
+				"additionalProperties" : false
 			},
-			"description": "{Split Shot}\nFires at two targets for 60% damage each."
+			"description" : "{Split Shot}\nFires at two targets for 60% damage each."
 		},
 		"burrowed" : {
-			"implements": "battleEvent",
-			"script": "battleEvent/burrowed",
-			"patches": [],
-			"priority": 0,
-			"schema": {
-				"properties": {},
-				"additionalProperties": false
+			"implements" : "battleEvent",
+			"script" : "battleEvent/burrowed",
+			"patches" : [],
+			"priority" : 0,
+			"schema" : {
+				"properties" : {},
+				"additionalProperties" : false
 			},
-			"description": "{Burrow}\nGrants teleporting movement and reduces speed by 2 for one turn after casting."
+			"description" : "{Burrow}\nGrants teleporting movement and reduces speed by 2 for one turn after casting."
 		},
-		"cloakLastStrike": {
-			"implements": "battleEvent",
-			"script": "battleEvent/cloakLastStrike",
-			"patches": [],
-			"priority": 0,
-			"schema": {
-				"properties": {},
-				"additionalProperties": false
+		"cloakLastStrike" : {
+			"implements" : "battleEvent",
+			"script" : "battleEvent/cloakLastStrike",
+			"patches" : [],
+			"priority" : 0,
+			"schema" : {
+				"properties" : {},
+				"additionalProperties" : false
 			},
-			"description": "{Cloak last strike}\nBlocks retaliation and marks the cloak as faded on attack."
+			"description" : "{Cloak last strike}\nBlocks retaliation and marks the cloak as faded on attack."
 		},
-		"backAttack": {
-			"implements": "battleEvent",
-			"script": "battleEvent/backAttack",
-			"patches": [],
-			"priority": 0,
-			"schema": {
-				"properties": {},
-				"additionalProperties": false
+		"backAttack" : {
+			"implements" : "battleEvent",
+			"script" : "battleEvent/backAttack",
+			"patches" : [],
+			"priority" : 0,
+			"schema" : {
+				"properties" : {},
+				"additionalProperties" : false
 			},
-			"description": "{Back attack}\nDeals 50% more damage when attacking from behind."
+			"description" : "{Back attack}\nDeals 50% more damage when attacking from behind."
 		},
-		"armed": {
-			"implements": "battleEvent",
-			"script": "battleEvent/armed",
-			"patches": [],
-			"priority": 0,
-			"schema": {
-				"properties": {},
-				"additionalProperties": false
+		"armed" : {
+			"implements" : "battleEvent",
+			"script" : "battleEvent/armed",
+			"patches" : [],
+			"priority" : 0,
+			"schema" : {
+				"properties" : {},
+				"additionalProperties" : false
 			},
-			"description": "{Arm rockets}\nTemporarily enables ranged attacks after casting."
+			"description" : "{Arm rockets}\nTemporarily enables ranged attacks after casting."
 		}
 	}
 }

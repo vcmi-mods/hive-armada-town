@@ -4,7 +4,9 @@
 		"name" : "Hive Armada",
 		"description" : "A huge starship crashed on a planet full of hunters. Alien parasites took over the ship's crew and are building a hive around the wreck. The hunters stalk the wreck for worthy prey.",
 		"alignment" : "neutral",
-		"nativeTerrain" : [ "crashCanyon" ],
+		"nativeTerrain" : [
+			"crashCanyon"
+		],
 		"boat" : "boatFortress",
 		"creatureBackground" : {
 			"120px" : "hiveArmada/town/windows/creature_120.png",

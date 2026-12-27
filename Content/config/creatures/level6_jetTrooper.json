@@ -1,137 +1,137 @@
 {
-	"jetTrooper": {
-		"name": {
-			"singular": "Jet Trooper",
-			"plural": "Jet Troopers"
+	"jetTrooper" : {
+		"name" : {
+			"singular" : "Jet Trooper",
+			"plural" : "Jet Troopers"
 		},
-		"description": "A jetpack warrior in battered alloy armour, with a dark energy blade.",
-		"faction": "hive-armada",
-		"level": 6,
-		"attack": 15,
-		"defense": 14,
-		"damage": {
-			"min": 15,
-			"max": 23
+		"description" : "A jetpack warrior in battered alloy armour, with a dark energy blade.",
+		"faction" : "hive-armada",
+		"level" : 6,
+		"attack" : 15,
+		"defense" : 14,
+		"damage" : {
+			"min" : 15,
+			"max" : 23
 		},
-		"hitPoints": 100,
-		"speed": 9,
-		"growth": 2,
-		"cost": {
-			"gold": 950
+		"hitPoints" : 100,
+		"speed" : 9,
+		"growth" : 2,
+		"cost" : {
+			"gold" : 950
 		},
-		"aiValue": 1900,
-		"fightValue": 1650,
-		"advMapAmount": {
-			"min": 5,
-			"max": 12
+		"aiValue" : 1900,
+		"fightValue" : 1650,
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 12
 		},
-		"upgrades": [
+		"upgrades" : [
 			"voidBlade"
 		],
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			}
 		},
-		"graphics": {
-			"animation": "hiveArmada/jetTrooper/battle",
-			"map": "hiveArmada/jetTrooper/map",
-			"mapAttackFromLeft": "hiveArmada/jetTrooper/map_attack_left.png",
-			"mapAttackFromRight": "hiveArmada/jetTrooper/map_attack_right.png",
-			"iconLarge": "hiveArmada/jetTrooper/icon_large.png",
-			"iconSmall": "hiveArmada/jetTrooper/icon_small.png",
-			"timeBetweenFidgets": 1.0,
-			"animationTime": {
-				"walk": 0.82,
-				"idle": 10.0,
-				"attack": 1.0
+		"graphics" : {
+			"animation" : "hiveArmada/jetTrooper/battle",
+			"map" : "hiveArmada/jetTrooper/map",
+			"mapAttackFromLeft" : "hiveArmada/jetTrooper/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/jetTrooper/map_attack_right.png",
+			"iconLarge" : "hiveArmada/jetTrooper/icon_large.png",
+			"iconSmall" : "hiveArmada/jetTrooper/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 0.82,
+				"idle" : 10.0,
+				"attack" : 1.0
 			}
 		},
-		"sound": {
-			"attack": "hiveArmada/jetTrooper/attack.ogg",
-			"defend": "hiveArmada/jetTrooper/defend.ogg",
-			"killed": "hiveArmada/jetTrooper/killed.ogg",
-			"move": "hiveArmada/jetTrooper/move.wav",
-			"wince": "hiveArmada/jetTrooper/wince.ogg",
-			"startMoving": "hiveArmada/jetTrooper/startMoving.ogg",
-			"endMoving": "hiveArmada/jetTrooper/endMoving.ogg"
+		"sound" : {
+			"attack" : "hiveArmada/jetTrooper/attack.ogg",
+			"defend" : "hiveArmada/jetTrooper/defend.ogg",
+			"killed" : "hiveArmada/jetTrooper/killed.ogg",
+			"move" : "hiveArmada/jetTrooper/move.wav",
+			"wince" : "hiveArmada/jetTrooper/wince.ogg",
+			"startMoving" : "hiveArmada/jetTrooper/startMoving.ogg",
+			"endMoving" : "hiveArmada/jetTrooper/endMoving.ogg"
 		}
 	},
-	"voidBlade": {
-		"name": {
-			"singular": "Void Blade",
-			"plural": "Void Blades"
+	"voidBlade" : {
+		"name" : {
+			"singular" : "Void Blade",
+			"plural" : "Void Blades"
 		},
-		"description": "An elite jet trooper. Fights with the blade, and can switch to one of two rockets.",
-		"faction": "hive-armada",
-		"level": 6,
-		"attack": 16,
-		"defense": 15,
-		"damage": {
-			"min": 18,
-			"max": 24
+		"description" : "An elite jet trooper. Fights with the blade, and can switch to one of two rockets.",
+		"faction" : "hive-armada",
+		"level" : 6,
+		"attack" : 16,
+		"defense" : 15,
+		"damage" : {
+			"min" : 18,
+			"max" : 24
 		},
-		"hitPoints": 105,
-		"speed": 11,
-		"growth": 2,
-		"cost": {
-			"gold": 1250
+		"hitPoints" : 105,
+		"speed" : 11,
+		"growth" : 2,
+		"cost" : {
+			"gold" : 1250
 		},
-		"aiValue": 2350,
-		"fightValue": 1850,
-		"advMapAmount": {
-			"min": 5,
-			"max": 10
+		"aiValue" : 2350,
+		"fightValue" : 1850,
+		"advMapAmount" : {
+			"min" : 5,
+			"max" : 10
 		},
-		"shots": 2,
-		"abilities": {
-			"canFly": {
-				"type": "FLYING"
+		"shots" : 2,
+		"abilities" : {
+			"canFly" : {
+				"type" : "FLYING"
 			},
-			"armRockets": {
-				"type": "SPELLCASTER",
-				"subtype": "spell.armRockets",
-				"val": 0,
-				"icon": "hiveArmada/abilities/rockets.png",
-				"description": "{Rockets}\nTwo rockets per battle. Each also hits the hexes around its target."
+			"armRockets" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.armRockets",
+				"val" : 0,
+				"icon" : "hiveArmada/abilities/rockets.png",
+				"description" : "{Rockets}\nTwo rockets per battle. Each also hits the hexes around its target."
 			},
-			"casts": {
-				"type": "CASTS",
-				"val": 99
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 99
 			},
-			"noDefaultCast": {
-				"type": "NO_SPELLCAST_BY_DEFAULT"
+			"noDefaultCast" : {
+				"type" : "NO_SPELLCAST_BY_DEFAULT"
 			},
-			"armed": {
-				"type": "BATTLE_EVENT_TRIGGER",
-				"subtype": "armed",
-				"val": 1
+			"armed" : {
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "armed",
+				"val" : 1
 			},
-			"noMeleePenalty": {
-				"type": "NO_MELEE_PENALTY"
+			"noMeleePenalty" : {
+				"type" : "NO_MELEE_PENALTY"
 			},
-			"rockets": {
-				"type": "SPELL_LIKE_ATTACK",
-				"subtype": "spell.fireball",
-				"hidden": true
+			"rockets" : {
+				"type" : "SPELL_LIKE_ATTACK",
+				"subtype" : "spell.fireball",
+				"hidden" : true
 			}
 		},
-		"graphics": {
-			"animation": "hiveArmada/voidBlade/battle",
-			"map": "hiveArmada/voidBlade/map",
-			"mapAttackFromLeft": "hiveArmada/voidBlade/map_attack_left.png",
-			"mapAttackFromRight": "hiveArmada/voidBlade/map_attack_right.png",
-			"iconLarge": "hiveArmada/voidBlade/icon_large.png",
-			"iconSmall": "hiveArmada/voidBlade/icon_small.png",
-			"timeBetweenFidgets": 1.0,
-			"animationTime": {
-				"walk": 1.0,
-				"idle": 10.0,
-				"attack": 1.0
+		"graphics" : {
+			"animation" : "hiveArmada/voidBlade/battle",
+			"map" : "hiveArmada/voidBlade/map",
+			"mapAttackFromLeft" : "hiveArmada/voidBlade/map_attack_left.png",
+			"mapAttackFromRight" : "hiveArmada/voidBlade/map_attack_right.png",
+			"iconLarge" : "hiveArmada/voidBlade/icon_large.png",
+			"iconSmall" : "hiveArmada/voidBlade/icon_small.png",
+			"timeBetweenFidgets" : 1.0,
+			"animationTime" : {
+				"walk" : 1.0,
+				"idle" : 10.0,
+				"attack" : 1.0
 			},
-			"missile": {
-				"projectile": "hiveArmada/projectiles/rocket",
-				"frameAngles": [
+			"missile" : {
+				"projectile" : "hiveArmada/projectiles/rocket",
+				"frameAngles" : [
 					90.0,
 					80.0,
 					70.0,
@@ -152,26 +152,26 @@
 					-80.0,
 					-90.0
 				],
-				"offset": {
-					"upperX": 4,
-					"upperY": -91,
-					"middleX": 8,
-					"middleY": -85,
-					"lowerX": 9,
-					"lowerY": -81
+				"offset" : {
+					"upperX" : 4,
+					"upperY" : -91,
+					"middleX" : 8,
+					"middleY" : -85,
+					"lowerX" : 9,
+					"lowerY" : -81
 				},
-				"attackClimaxFrame": 5
+				"attackClimaxFrame" : 5
 			}
 		},
-		"sound": {
-			"attack": "hiveArmada/voidBlade/attack.ogg",
-			"defend": "hiveArmada/voidBlade/defend.ogg",
-			"killed": "hiveArmada/voidBlade/killed.ogg",
-			"move": "hiveArmada/voidBlade/move.wav",
-			"shoot": "hiveArmada/voidBlade/shoot.ogg",
-			"wince": "hiveArmada/voidBlade/wince.ogg",
-			"startMoving": "hiveArmada/voidBlade/startMoving.ogg",
-			"endMoving": "hiveArmada/voidBlade/endMoving.ogg"
+		"sound" : {
+			"attack" : "hiveArmada/voidBlade/attack.ogg",
+			"defend" : "hiveArmada/voidBlade/defend.ogg",
+			"killed" : "hiveArmada/voidBlade/killed.ogg",
+			"move" : "hiveArmada/voidBlade/move.wav",
+			"shoot" : "hiveArmada/voidBlade/shoot.ogg",
+			"wince" : "hiveArmada/voidBlade/wince.ogg",
+			"startMoving" : "hiveArmada/voidBlade/startMoving.ogg",
+			"endMoving" : "hiveArmada/voidBlade/endMoving.ogg"
 		}
 	}
 }

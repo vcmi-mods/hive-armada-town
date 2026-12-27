@@ -10,11 +10,13 @@
 				},
 				"turretAttacks" : {
 					"type" : "ADDITIONAL_ATTACK",
-					"limiters" : [{
-						"type" : "CREATURE_TYPE_LIMITER",
-						"creature" : "hive-armada-town:plasmaTurret",
-						"includeUpgrades" : false
-					}],
+					"limiters" : [
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hive-armada-town:plasmaTurret",
+							"includeUpgrades" : false
+						}
+					],
 					"valueType" : "BASE_NUMBER"
 				},
 				"turretControl" : {

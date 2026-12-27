@@ -125,7 +125,9 @@
 				"main" : {
 					"type" : "SPECIAL_PECULIAR_ENCHANT",
 					"subtype" : "spell.slow",
-					"addInfo" : [-10]
+					"addInfo" : [
+						-10
+					]
 				}
 			}
 		},
@@ -290,7 +292,7 @@
 				"main" : {
 					"type" : "SPECIAL_SPELL_SCALING",
 					"subtype" : "spell.lightningBolt",
-										"val" : 3
+					"val" : 3
 				}
 			}
 		},
