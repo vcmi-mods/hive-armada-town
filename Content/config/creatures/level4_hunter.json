@@ -30,9 +30,10 @@
 		],
 		"abilities" : {
 			"cloak" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.huntersCloak",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 0,
+				"addInfo" : {"spell" : "hive-armada:huntersCloak"},
 				"icon" : "hiveArmada/abilities/cloak.png",
 				"description" : "{Cloak}\nCannot be attacked or cursed. Ends after its first attack, or after 3 rounds.",
 				"limiters" : [
@@ -55,15 +56,17 @@
 				]
 			},
 			"cloakUsed" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.huntersCloakUsed",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 0,
+				"addInfo" : {"spell" : "hive-armada:huntersCloakUsed"},
 				"hidden" : true
 			},
 			"cloakFaded" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.huntersCloakFaded",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 0,
+				"addInfo" : {"spell" : "hive-armada:huntersCloakFaded"},
 				"hidden" : true,
 				"limiters" : [
 					"allOf",
@@ -93,9 +96,10 @@
 				]
 			},
 			"cloakSpent" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.huntersCloakSpent",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 0,
+				"addInfo" : {"spell" : "hive-armada:huntersCloakSpent"},
 				"hidden" : true
 			},
 			"cloakLastStrike" : {
@@ -198,9 +202,10 @@
 		},
 		"abilities" : {
 			"cloak" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.huntersCloak",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 0,
+				"addInfo" : {"spell" : "hive-armada:huntersCloak"},
 				"icon" : "hiveArmada/abilities/cloak.png",
 				"description" : "{Cloak}\nCannot be attacked or cursed. Ends after its first attack, or after 3 rounds.",
 				"limiters" : [
@@ -223,15 +228,17 @@
 				]
 			},
 			"cloakUsed" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.huntersCloakUsed",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 0,
+				"addInfo" : {"spell" : "hive-armada:huntersCloakUsed"},
 				"hidden" : true
 			},
 			"cloakFaded" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.huntersCloakFaded",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 0,
+				"addInfo" : {"spell" : "hive-armada:huntersCloakFaded"},
 				"hidden" : true,
 				"limiters" : [
 					"allOf",
@@ -261,9 +268,10 @@
 				]
 			},
 			"cloakSpent" : {
-				"type" : "ENCHANTED",
-				"subtype" : "spell.huntersCloakSpent",
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "enchanted",
 				"val" : 0,
+				"addInfo" : {"spell" : "hive-armada:huntersCloakSpent"},
 				"hidden" : true
 			},
 			"cloakLastStrike" : {
