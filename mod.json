@@ -73,6 +73,28 @@
 		]
 	},
 	"scripts": {
+		"split" : {
+			"implements": "battleEvent",
+			"script": "battleEvent/split",
+			"patches": [],
+			"priority": 0,
+			"schema": {
+				"properties": {},
+				"additionalProperties": false
+			},
+			"description": "{Split Shot}\nFires at two targets for 60% damage each."
+		},
+		"burrowed" : {
+			"implements": "battleEvent",
+			"script": "battleEvent/burrowed",
+			"patches": [],
+			"priority": 0,
+			"schema": {
+				"properties": {},
+				"additionalProperties": false
+			},
+			"description": "{Burrow}\nGrants teleporting movement and reduces speed by 2 for one turn after casting."
+		},
 		"cloakLastStrike": {
 			"implements": "battleEvent",
 			"script": "battleEvent/cloakLastStrike",

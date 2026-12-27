@@ -194,61 +194,10 @@
 				"val" : 99
 			},
 			"split" : {
-				"type" : "ON_COMBAT_EVENT",
-				"subtype" : "combatEventCast",
-				"addInfo" : {
-					"effect" : [
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "SPELL_LIKE_ATTACK",
-								"subtype" : "spell.splitShotHit",
-								"val" : 0,
-								"duration" : [
-									"UNTIL_AFTER_ATTACK_SEQUENCE",
-									"N_TURNS"
-								],
-								"turns" : 1
-							}
-						},
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "GENERAL_ATTACK_REDUCTION",
-								"val" : 40,
-								"stacking" : "splitShot",
-								"effectRange" : "ONLY_DISTANCE_FIGHT",
-								"duration" : [
-									"UNTIL_AFTER_ATTACK_SEQUENCE",
-									"N_TURNS"
-								],
-								"turns" : 1
-							}
-						},
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "SPELL_BEFORE_ATTACK",
-								"subtype" : "spell.splitShotFocus",
-								"val" : 100,
-								"stacking" : "splitShot",
-								"addInfo" : [
-									0,
-									1,
-									-1
-								],
-								"duration" : [
-									"UNTIL_AFTER_ATTACK_SEQUENCE",
-									"N_TURNS"
-								],
-								"turns" : 1
-							}
-						}
-					]
-				}
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "split",
+				"val" : 0,
+				"hidden" : true
 			}
 		},
 		"graphics" : {
