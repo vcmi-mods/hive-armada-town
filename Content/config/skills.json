@@ -9,8 +9,12 @@
 					"valueType" : "BASE_NUMBER"
 				},
 				"turretAttacks" : {
-					"type" : "HERO_GRANTS_ATTACKS",
-					"subtype" : "creature.plasmaTurret",
+					"type" : "ADDITIONAL_ATTACK",
+					"limiters" : [{
+						"type" : "CREATURE_TYPE_LIMITER",
+						"creature" : "hive-armada-town:plasmaTurret",
+						"includeUpgrades" : false
+					}],
 					"valueType" : "BASE_NUMBER"
 				},
 				"turretControl" : {
