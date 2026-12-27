@@ -1,369 +1,317 @@
 {
-	"cloakedHunter" : {
-		"name" : {
-			"singular" : "Cloaked Hunter",
-			"plural" : "Cloaked Hunters"
+	"cloakedHunter": {
+		"name": {
+			"singular": "Cloaked Hunter",
+			"plural": "Cloaked Hunters"
 		},
-		"description" : "A tall armoured hunter in a tusked mask, hidden by a light-bending cloak. Until it strikes, or for 3 rounds, no enemy can attack it.",
-		"faction" : "hive-armada",
-		"level" : 4,
-		"attack" : 11,
-		"defense" : 9,
-		"damage" : {
-			"min" : 6,
-			"max" : 9
+		"description": "A tall armoured hunter in a tusked mask, hidden by a light-bending cloak. Until it strikes, or for 3 rounds, no enemy can attack it.",
+		"faction": "hive-armada",
+		"level": 4,
+		"attack": 11,
+		"defense": 9,
+		"damage": {
+			"min": 6,
+			"max": 9
 		},
-		"hitPoints" : 32,
-		"speed" : 6,
-		"growth" : 4,
-		"cost" : {
-			"gold" : 330
+		"hitPoints": 32,
+		"speed": 6,
+		"growth": 4,
+		"cost": {
+			"gold": 330
 		},
-		"aiValue" : 500,
-		"fightValue" : 455,
-		"advMapAmount" : {
-			"min" : 10,
-			"max" : 20
+		"aiValue": 500,
+		"fightValue": 455,
+		"advMapAmount": {
+			"min": 10,
+			"max": 20
 		},
-		"upgrades" : [
+		"upgrades": [
 			"elderHunter"
 		],
-		"abilities" : {
-			"cloak" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"val" : 0,
-				"addInfo" : {"spell" : "hive-armada-town:huntersCloak"},
-				"icon" : "hiveArmada/abilities/cloak.png",
-				"description" : "{Cloak}\nCannot be attacked or cursed. Ends after its first attack, or after 3 rounds.",
-				"limiters" : [
+		"abilities": {
+			"cloak": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 0,
+				"addInfo": {
+					"spell": "hive-armada-town:huntersCloak"
+				},
+				"icon": "hiveArmada/abilities/cloak.png",
+				"description": "{Cloak}\nCannot be attacked or cursed. Ends after its first attack, or after 3 rounds.",
+				"limiters": [
 					"noneOf",
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.huntersCloakUsed"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.huntersCloakUsed"
 					},
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.huntersCloakSpent"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.huntersCloakSpent"
 					},
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.clone"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.clone"
 					}
 				]
 			},
-			"cloakUsed" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"val" : 0,
-				"addInfo" : {"spell" : "hive-armada-town:huntersCloakUsed"},
-				"hidden" : true
+			"cloakUsed": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 0,
+				"addInfo": {
+					"spell": "hive-armada-town:huntersCloakUsed"
+				},
+				"hidden": true
 			},
-			"cloakFaded" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"val" : 0,
-				"addInfo" : {"spell" : "hive-armada-town:huntersCloakFaded"},
-				"hidden" : true,
-				"limiters" : [
+			"cloakFaded": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 0,
+				"addInfo": {
+					"spell": "hive-armada-town:huntersCloakFaded"
+				},
+				"hidden": true,
+				"limiters": [
 					"allOf",
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.huntersCloakSpent"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.huntersCloakSpent"
 					},
 					[
 						"noneOf",
 						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusSourceType" : "SPELL_EFFECT",
-							"bonusSourceID" : "spell.huntersCloak"
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType": "SPELL_EFFECT",
+							"bonusSourceID": "spell.huntersCloak"
 						},
 						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusSourceType" : "SPELL_EFFECT",
-							"bonusSourceID" : "spell.huntersCloakFaded"
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType": "SPELL_EFFECT",
+							"bonusSourceID": "spell.huntersCloakFaded"
 						},
 						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusSourceType" : "SPELL_EFFECT",
-							"bonusSourceID" : "spell.clone"
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType": "SPELL_EFFECT",
+							"bonusSourceID": "spell.clone"
 						}
 					]
 				]
 			},
-			"cloakSpent" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"val" : 0,
-				"addInfo" : {"spell" : "hive-armada-town:huntersCloakSpent"},
-				"hidden" : true
-			},
-			"cloakLastStrike" : {
-				"type" : "ON_COMBAT_EVENT",
-				"subtype" : "combatEventBeforeAttack",
-				"hidden" : true,
-				"addInfo" : {
-					"effect" : [
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "BLOCKS_RETALIATION",
-								"duration" : [
-									"STACK_GETS_TURN",
-									"N_TURNS"
-								],
-								"turns" : 1,
-								"hidden" : true
-							}
-						},
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "STACKS_SPEED",
-								"val" : 0,
-								"duration" : "ONE_BATTLE",
-								"sourceType" : "SPELL_EFFECT",
-								"sourceID" : "spell.huntersCloakFaded",
-								"hidden" : true
-							}
-						}
-					]
+			"cloakSpent": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 0,
+				"addInfo": {
+					"spell": "hive-armada-town:huntersCloakSpent"
 				},
-				"limiters" : [
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.huntersCloak"
-					}
-				]
+				"hidden": true
 			},
-			"cloakShownAtStart" : {
-				"type" : "OPENING_BATTLE_SPELL",
-				"subtype" : "spell.huntersCloak",
-				"val" : 1,
-				"addInfo" : 1,
-				"propagator" : "BATTLE_WIDE",
-				"hidden" : true
+			"cloakLastStrike": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "cloakLastStrike",
+				"hidden": true,
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.huntersCloak"
+					}
+				],
+				"val": 1
+			},
+			"cloakShownAtStart": {
+				"type": "OPENING_BATTLE_SPELL",
+				"subtype": "spell.huntersCloak",
+				"val": 1,
+				"addInfo": 1,
+				"propagator": "BATTLE_WIDE",
+				"hidden": true
 			}
 		},
-		"graphics" : {
-			"animation" : "hiveArmada/cloakedHunter/battle",
-			"map" : "hiveArmada/cloakedHunter/map",
-			"mapAttackFromLeft" : "hiveArmada/cloakedHunter/map_attack_left.png",
-			"mapAttackFromRight" : "hiveArmada/cloakedHunter/map_attack_right.png",
-			"iconLarge" : "hiveArmada/cloakedHunter/icon_large.png",
-			"iconSmall" : "hiveArmada/cloakedHunter/icon_small.png",
-			"timeBetweenFidgets" : 1.0,
-			"animationTime" : {
-				"walk" : 1.05,
-				"idle" : 10.0,
-				"attack" : 1.0
+		"graphics": {
+			"animation": "hiveArmada/cloakedHunter/battle",
+			"map": "hiveArmada/cloakedHunter/map",
+			"mapAttackFromLeft": "hiveArmada/cloakedHunter/map_attack_left.png",
+			"mapAttackFromRight": "hiveArmada/cloakedHunter/map_attack_right.png",
+			"iconLarge": "hiveArmada/cloakedHunter/icon_large.png",
+			"iconSmall": "hiveArmada/cloakedHunter/icon_small.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.05,
+				"idle": 10.0,
+				"attack": 1.0
 			}
 		},
-		"sound" : {
-			"attack" : "hiveArmada/cloakedHunter/attack.ogg",
-			"defend" : "hiveArmada/cloakedHunter/defend.ogg",
-			"killed" : "hiveArmada/cloakedHunter/killed.ogg",
-			"move" : "hiveArmada/cloakedHunter/move.wav",
-			"wince" : "hiveArmada/cloakedHunter/wince.ogg"
+		"sound": {
+			"attack": "hiveArmada/cloakedHunter/attack.ogg",
+			"defend": "hiveArmada/cloakedHunter/defend.ogg",
+			"killed": "hiveArmada/cloakedHunter/killed.ogg",
+			"move": "hiveArmada/cloakedHunter/move.wav",
+			"wince": "hiveArmada/cloakedHunter/wince.ogg"
 		}
 	},
-	"elderHunter" : {
-		"name" : {
-			"singular" : "Elder Hunter",
-			"plural" : "Elder Hunters"
+	"elderHunter": {
+		"name": {
+			"singular": "Elder Hunter",
+			"plural": "Elder Hunters"
 		},
-		"description" : "A veteran of a hundred hunts, hung with trophy skulls. Cloaked until its first strike, or for 3 rounds. Deadliest when it strikes from behind.",
-		"faction" : "hive-armada",
-		"level" : 4,
-		"attack" : 13,
-		"defense" : 11,
-		"damage" : {
-			"min" : 7,
-			"max" : 10
+		"description": "A veteran of a hundred hunts, hung with trophy skulls. Cloaked until its first strike, or for 3 rounds. Deadliest when it strikes from behind.",
+		"faction": "hive-armada",
+		"level": 4,
+		"attack": 13,
+		"defense": 11,
+		"damage": {
+			"min": 7,
+			"max": 10
 		},
-		"hitPoints" : 37,
-		"speed" : 7,
-		"growth" : 4,
-		"cost" : {
-			"gold" : 450
+		"hitPoints": 37,
+		"speed": 7,
+		"growth": 4,
+		"cost": {
+			"gold": 450
 		},
-		"aiValue" : 700,
-		"fightValue" : 600,
-		"advMapAmount" : {
-			"min" : 10,
-			"max" : 16
+		"aiValue": 700,
+		"fightValue": 600,
+		"advMapAmount": {
+			"min": 10,
+			"max": 16
 		},
-		"abilities" : {
-			"cloak" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"val" : 0,
-				"addInfo" : {"spell" : "hive-armada-town:huntersCloak"},
-				"icon" : "hiveArmada/abilities/cloak.png",
-				"description" : "{Cloak}\nCannot be attacked or cursed. Ends after its first attack, or after 3 rounds.",
-				"limiters" : [
+		"abilities": {
+			"cloak": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 0,
+				"addInfo": {
+					"spell": "hive-armada-town:huntersCloak"
+				},
+				"icon": "hiveArmada/abilities/cloak.png",
+				"description": "{Cloak}\nCannot be attacked or cursed. Ends after its first attack, or after 3 rounds.",
+				"limiters": [
 					"noneOf",
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.huntersCloakUsed"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.huntersCloakUsed"
 					},
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.huntersCloakSpent"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.huntersCloakSpent"
 					},
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.clone"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.clone"
 					}
 				]
 			},
-			"cloakUsed" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"val" : 0,
-				"addInfo" : {"spell" : "hive-armada-town:huntersCloakUsed"},
-				"hidden" : true
+			"cloakUsed": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 0,
+				"addInfo": {
+					"spell": "hive-armada-town:huntersCloakUsed"
+				},
+				"hidden": true
 			},
-			"cloakFaded" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"val" : 0,
-				"addInfo" : {"spell" : "hive-armada-town:huntersCloakFaded"},
-				"hidden" : true,
-				"limiters" : [
+			"cloakFaded": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 0,
+				"addInfo": {
+					"spell": "hive-armada-town:huntersCloakFaded"
+				},
+				"hidden": true,
+				"limiters": [
 					"allOf",
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.huntersCloakSpent"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.huntersCloakSpent"
 					},
 					[
 						"noneOf",
 						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusSourceType" : "SPELL_EFFECT",
-							"bonusSourceID" : "spell.huntersCloak"
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType": "SPELL_EFFECT",
+							"bonusSourceID": "spell.huntersCloak"
 						},
 						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusSourceType" : "SPELL_EFFECT",
-							"bonusSourceID" : "spell.huntersCloakFaded"
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType": "SPELL_EFFECT",
+							"bonusSourceID": "spell.huntersCloakFaded"
 						},
 						{
-							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"bonusSourceType" : "SPELL_EFFECT",
-							"bonusSourceID" : "spell.clone"
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusSourceType": "SPELL_EFFECT",
+							"bonusSourceID": "spell.clone"
 						}
 					]
 				]
 			},
-			"cloakSpent" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"val" : 0,
-				"addInfo" : {"spell" : "hive-armada-town:huntersCloakSpent"},
-				"hidden" : true
-			},
-			"cloakLastStrike" : {
-				"type" : "ON_COMBAT_EVENT",
-				"subtype" : "combatEventBeforeAttack",
-				"icon" : "hiveArmada/abilities/backAttack.png",
-				"description" : "{Back attack}\nDeals 50% more damage when attacking from behind.",
-				"addInfo" : {
-					"effect" : [
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "BLOCKS_RETALIATION",
-								"duration" : [
-									"STACK_GETS_TURN",
-									"N_TURNS"
-								],
-								"turns" : 1,
-								"hidden" : true
-							}
-						},
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "STACKS_SPEED",
-								"val" : 0,
-								"duration" : "ONE_BATTLE",
-								"sourceType" : "SPELL_EFFECT",
-								"sourceID" : "spell.huntersCloakFaded",
-								"hidden" : true
-							}
-						}
-					]
+			"cloakSpent": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "enchanted",
+				"val": 0,
+				"addInfo": {
+					"spell": "hive-armada-town:huntersCloakSpent"
 				},
-				"limiters" : [
+				"hidden": true
+			},
+			"cloakLastStrike": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "cloakLastStrike",
+				"icon": "hiveArmada/abilities/backAttack.png",
+				"description": "{Back attack}\nDeals 50% more damage when attacking from behind.",
+				"limiters": [
 					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusSourceType" : "SPELL_EFFECT",
-						"bonusSourceID" : "spell.huntersCloak"
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusSourceType": "SPELL_EFFECT",
+						"bonusSourceID": "spell.huntersCloak"
 					}
-				]
+				],
+				"val": 1
 			},
-			"cloakShownAtStart" : {
-				"type" : "OPENING_BATTLE_SPELL",
-				"subtype" : "spell.huntersCloak",
-				"val" : 1,
-				"addInfo" : 1,
-				"propagator" : "BATTLE_WIDE",
-				"hidden" : true
+			"cloakShownAtStart": {
+				"type": "OPENING_BATTLE_SPELL",
+				"subtype": "spell.huntersCloak",
+				"val": 1,
+				"addInfo": 1,
+				"propagator": "BATTLE_WIDE",
+				"hidden": true
 			},
-			"backAttack" : {
-				"type" : "ON_COMBAT_EVENT",
-				"subtype" : "combatEventBeforeAttack",
-				"icon" : "hiveArmada/abilities/backAttack.png",
-				"description" : "{Back attack}\nDeals 50% more damage when attacking from behind.",
-				"addInfo" : {
-					"effect" : [
-						{
-							"action" : "bonus",
-							"targetEnemy" : true,
-							"bonus" : {
-								"type" : "VULNERABLE_FROM_BACK",
-								"val" : 50,
-								"duration" : "UNTIL_BEING_ATTACKED"
-							}
-						}
-					]
-				}
+			"backAttack": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "backAttack",
+				"icon": "hiveArmada/abilities/backAttack.png",
+				"description": "{Back attack}\nDeals 50% more damage when attacking from behind.",
+				"val": 50
 			}
 		},
-		"graphics" : {
-			"animation" : "hiveArmada/elderHunter/battle",
-			"map" : "hiveArmada/elderHunter/map",
-			"mapAttackFromLeft" : "hiveArmada/elderHunter/map_attack_left.png",
-			"mapAttackFromRight" : "hiveArmada/elderHunter/map_attack_right.png",
-			"iconLarge" : "hiveArmada/elderHunter/icon_large.png",
-			"iconSmall" : "hiveArmada/elderHunter/icon_small.png",
-			"timeBetweenFidgets" : 1.0,
-			"animationTime" : {
-				"walk" : 1.05,
-				"idle" : 10.0,
-				"attack" : 1.0
+		"graphics": {
+			"animation": "hiveArmada/elderHunter/battle",
+			"map": "hiveArmada/elderHunter/map",
+			"mapAttackFromLeft": "hiveArmada/elderHunter/map_attack_left.png",
+			"mapAttackFromRight": "hiveArmada/elderHunter/map_attack_right.png",
+			"iconLarge": "hiveArmada/elderHunter/icon_large.png",
+			"iconSmall": "hiveArmada/elderHunter/icon_small.png",
+			"timeBetweenFidgets": 1.0,
+			"animationTime": {
+				"walk": 1.05,
+				"idle": 10.0,
+				"attack": 1.0
 			}
 		},
-		"sound" : {
-			"attack" : "hiveArmada/elderHunter/attack.ogg",
-			"defend" : "hiveArmada/elderHunter/defend.ogg",
-			"killed" : "hiveArmada/elderHunter/killed.ogg",
-			"move" : "hiveArmada/elderHunter/move.wav",
-			"wince" : "hiveArmada/elderHunter/wince.ogg"
+		"sound": {
+			"attack": "hiveArmada/elderHunter/attack.ogg",
+			"defend": "hiveArmada/elderHunter/defend.ogg",
+			"killed": "hiveArmada/elderHunter/killed.ogg",
+			"move": "hiveArmada/elderHunter/move.wav",
+			"wince": "hiveArmada/elderHunter/wince.ogg"
 		}
 	}
 }
