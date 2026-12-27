@@ -274,7 +274,8 @@
 						"bonusSourceID" : "spell.huntersCloak"
 					}
 				],
-				"val" : 1
+				"val" : 1,
+				"hidden" : true
 			},
 			"cloakShownAtStart" : {
 				"type" : "OPENING_BATTLE_SPELL",

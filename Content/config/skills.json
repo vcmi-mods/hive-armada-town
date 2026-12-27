@@ -39,7 +39,8 @@
 					"val" : 50
 				},
 				"turretAttacks" : {
-					"val" : 0
+					"val" : 0,
+					"hidden" : true
 				}
 			}
 		},
