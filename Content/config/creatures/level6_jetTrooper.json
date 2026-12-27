@@ -105,7 +105,8 @@
 			"armed" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "armed",
-				"val" : 1
+				"val" : 1,
+				"hidden" : true
 			},
 			"noMeleePenalty" : {
 				"type" : "NO_MELEE_PENALTY"

@@ -194,13 +194,13 @@
 							"type" : "CREATURE_GROWTH",
 							"subtype" : "creatureLevel1",
 							"val" : 5,
-							"description" : "@building.hive-armada.hive-armada.special3.name"
+							"description" : "@building.hive-armada-town.hive-armada.special3.name"
 						},
 						{
 							"type" : "CREATURE_GROWTH",
 							"subtype" : "creatureLevel2",
 							"val" : 3,
-							"description" : "@building.hive-armada.hive-armada.special3.name"
+							"description" : "@building.hive-armada-town.hive-armada.special3.name"
 						}
 					]
 				},
