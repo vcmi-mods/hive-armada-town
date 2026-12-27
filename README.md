@@ -6,10 +6,6 @@ A huge starship crashed on a planet full of hunters. Alien parasites took over t
 
 **Version 1.0.0**, the first public one. Tested with VCMI 1.7.5 and 1.8.0, in English and Russian. Reports about bugs and balance are very welcome.
 
-![town](screenshots/01-town.png)
-![big battle](screenshots/02-big-battle.png)
-![adventure map](screenshots/03-adventure-map.png)
-
 ## What is in it
 - a town with its own animated screen, music, siege battlefield and buildings
 - 14 creatures on 7 levels
@@ -64,7 +60,7 @@ A few things are not our own yet. The mod only names them, and your own copy of 
 The ideas, the story, the design decisions and the endless picky feedback are human. Almost everything else was made with AI tools: Claude (Anthropic) wrote the configuration, the scripts that build and animate the 3D figures, the texts and the Russian translation; Gemini (Google) painted the hero portraits and the town after our own design. Some creatures start from free 3D models, all named in CREDITS.md. The music and sounds are made by our own code, some sounds with free CC0 samples, without an AI music generator. If you do not like AI in mods, this one is not for you, and that is fine.
 
 ## Credits
-The Hive Queen and the Hive Empress are adapted from models by [HighPolyDensity](https://sketchfab.com/HighPolyDensity), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified. All sources and licences are in [CREDITS.md](hive-armada/CREDITS.md). Heroes of Might and Magic III belongs to its owners.
+The Hive Queen and the Hive Empress are adapted from models by [HighPolyDensity](https://sketchfab.com/HighPolyDensity), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), modified. All sources and licences are in [CREDITS.md](CREDITS.md). Heroes of Might and Magic III belongs to its owners.
 
 ## Licence
-Our own work in this mod is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): you may share and change it if you name **ArkadiDoktor** and keep the same licence. The full text is in [LICENSE](LICENSE). Outside models and sounds keep their own licences, see [CREDITS.md](hive-armada/CREDITS.md). The licence does not cover anything that belongs to Heroes of Might and Magic III.
+Our own work in this mod is licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): you may share and change it if you name **ArkadiDoktor** and keep the same licence. The full text is in [LICENSE](LICENSE). Outside models and sounds keep their own licences, see [CREDITS.md](CREDITS.md). The licence does not cover anything that belongs to Heroes of Might and Magic III.
