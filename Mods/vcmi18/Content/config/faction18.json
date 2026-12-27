@@ -1,7 +1,7 @@
 {
-	"hive-armada:hive-armada" : {
+	"hive-armada-town:hive-armada" : {
 		"nativeTerrain" : [
-			"hive-armada:crashCanyon"
+			"hive-armada-town:crashCanyon"
 		]
 	}
 }

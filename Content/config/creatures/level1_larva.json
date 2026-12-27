@@ -94,33 +94,10 @@
 				"type" : "NO_SPELLCAST_BY_DEFAULT"
 			},
 			"burrowed" : {
-				"type" : "ON_COMBAT_EVENT",
-				"subtype" : "combatEventCast",
-				"addInfo" : {
-					"effect" : [
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "FLYING",
-								"subtype" : "movementTeleporting",
-								"duration" : "N_TURNS",
-								"turns" : 1
-							}
-						},
-						{
-							"action" : "bonus",
-							"targetEnemy" : false,
-							"bonus" : {
-								"type" : "STACKS_SPEED",
-								"val" : -2,
-								"stacking" : "burrowed",
-								"duration" : "N_TURNS",
-								"turns" : 1
-							}
-						}
-					]
-				}
+				"type" : "BATTLE_EVENT_TRIGGER",
+				"subtype" : "burrowed",
+				"val" : 0,
+				"hidden" : true
 			}
 		},
 		"graphics" : {

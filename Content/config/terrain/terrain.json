@@ -1,6 +1,7 @@
 {
 	"crashCanyon" : {
 		"text" : "Crash Canyon",
+		"grailRumor" : "in the shadow of a crashed ship",
 		"shortIdentifier" : "cc",
 		"moveCost" : 175,
 		"minimapUnblocked" : [

@@ -123,9 +123,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"main" : {
-					"type" : "SPECIAL_ADD_VALUE_ENCHANT",
+					"type" : "SPECIAL_PECULIAR_ENCHANT",
 					"subtype" : "spell.slow",
-					"addInfo" : -10
+					"addInfo" : [-10]
 				}
 			}
 		},
@@ -288,10 +288,9 @@
 		"specialty" : {
 			"bonuses" : {
 				"main" : {
-					"type" : "SPECIAL_SPELL_LEV",
+					"type" : "SPECIAL_SPELL_SCALING",
 					"subtype" : "spell.lightningBolt",
-					"updater" : "TIMES_HERO_LEVEL",
-					"val" : 3
+										"val" : 3
 				}
 			}
 		},
